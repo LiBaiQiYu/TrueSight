@@ -152,12 +152,11 @@
   "complexity": 1,
   "complexity_cn": "简单",
   "stratz_hero_id": 8,
-  "ability_count": 6,
+  "ability_count": 5,
   "abilities": [
    "juggernaut_blade_fury",
    "juggernaut_healing_ward",
    "juggernaut_blade_dance",
-   "juggernaut_swift_slash",
    "juggernaut_bladeform",
    "juggernaut_omni_slash"
   ]
@@ -754,7 +753,7 @@
    "beastmaster_summon_razorback",
    "beastmaster_summon_raptor",
    "beastmaster_inner_beast",
-   "beastmaster_drums_of_slom",
+   "beastmaster_summon_thunderhide",
    "beastmaster_primal_roar"
   ]
  },
@@ -994,11 +993,12 @@
   "complexity": 1,
   "complexity_cn": "简单",
   "stratz_hero_id": 50,
-  "ability_count": 5,
+  "ability_count": 6,
   "abilities": [
    "dazzle_poison_touch",
    "dazzle_shallow_grave",
    "dazzle_shadow_wave",
+   "dazzle_through_the_realm",
    "dazzle_innate_weave",
    "dazzle_nothl_projection"
   ]
@@ -1265,11 +1265,12 @@
   "complexity": 2,
   "complexity_cn": "中等",
   "stratz_hero_id": 63,
-  "ability_count": 5,
+  "ability_count": 6,
   "abilities": [
    "weaver_the_swarm",
    "weaver_shukuchi",
    "weaver_geminate_attack",
+   "weaver_time_lapse_ally",
    "weaver_time_lapse",
    "weaver_threads_of_fate"
   ]
@@ -1564,7 +1565,7 @@
    "lycan_howl",
    "lycan_feral_impulse",
    "lycan_wolf_bite",
-   "lycan_apex_predator",
+   "lycan_pack_hunter",
    "lycan_shapeshift"
   ]
  },
@@ -1640,13 +1641,14 @@
   "complexity": 1,
   "complexity_cn": "简单",
   "stratz_hero_id": 81,
-  "ability_count": 5,
+  "ability_count": 6,
   "abilities": [
    "chaos_knight_chaos_bolt",
    "chaos_knight_reality_rift",
    "chaos_knight_chaos_strike",
-   "chaos_knight_fundamental_forging",
-   "chaos_knight_phantasm"
+   "chaos_knight_armageddon",
+   "chaos_knight_phantasm",
+   "chaos_knight_armageddons_flank_end"
   ]
  },
  {
@@ -1656,20 +1658,19 @@
   "en": "Meepo",
   "en_od": "Meepo",
   "cn": "米波",
-  "primary_attr": "敏捷",
+  "primary_attr": "全才",
   "complexity": 3,
   "complexity_cn": "困难",
   "stratz_hero_id": 82,
-  "ability_count": 8,
+  "ability_count": 7,
   "abilities": [
    "meepo_earthbind",
    "meepo_poof",
    "meepo_ransack",
    "meepo_petrify",
-   "meepo_megameepo",
-   "meepo_divided_we_stand",
    "meepo_geomancy",
-   "meepo_megameepo_fling"
+   "meepo_divided_we_stand",
+   "meepo_fling_release"
   ]
  },
  {
@@ -1726,11 +1727,12 @@
   "complexity": 1,
   "complexity_cn": "简单",
   "stratz_hero_id": 85,
-  "ability_count": 5,
+  "ability_count": 6,
   "abilities": [
    "undying_decay",
    "undying_soul_rip",
    "undying_tombstone",
+   "undying_bite",
    "undying_ceaseless_dirge",
    "undying_flesh_golem"
   ]
@@ -1793,7 +1795,7 @@
    "nyx_assassin_jolt",
    "nyx_assassin_spiked_carapace",
    "nyx_assassin_burrow",
-   "nyx_assassin_neuro_sting",
+   "nyx_assassin_scarab_metabolism",
    "nyx_assassin_vendetta"
   ]
  },

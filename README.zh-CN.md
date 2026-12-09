@@ -306,7 +306,7 @@ powershell -ExecutionPolicy Bypass -File tools\desktop\fix-integrity.ps1
 ### 本地图片
 
 - 位置：`ui/public/assets/`（英雄头像、英雄小图标、技能图标、装备图标）。
-- 当前快照：2026-11-10，**1407 个 PNG，约 43.7 MB**。
+- 当前快照：2026-12-09（7.42 版本），**1430 个 PNG，约 44.1 MB**。
 - `ui/public/assets/manifest.json` 记录生成时间、文件数与失败列表；「关于」页会读取显示。
 - 所有图纸共用 `recipe.png`。
 - 少数先天技能官方 CDN 没有独立图标，使用对应英雄小图标占位。

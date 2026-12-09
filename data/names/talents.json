@@ -1,7 +1,7 @@
 [
  {
-  "id": 1495,
-  "key": "special_bonus_hp_regen_3",
+  "id": 1935,
+  "key": "special_bonus_unique_antimage_counterspell_reflect_duration",
   "hero_id": 1,
   "hero_key": "npc_dota_hero_antimage",
   "tier": 1,
@@ -13,18 +13,18 @@
    27
   ],
   "index": 0,
-  "en": "+3 Health Regen",
-  "cn": "+3 生命恢复",
-  "en_template": "+{s:value} Health Regen",
-  "cn_template": "+{s:value} 生命恢复",
+  "en": "+25% Counterspell Reflected Spell Debuff Duration",
+  "cn": "+25% 法术反制反弹技能减益持续时间",
+  "en_template": "+{s:bonus_reflected_debuff_duration_pct}% Counterspell Reflected Spell Debuff Duration",
+  "cn_template": "+{s:bonus_reflected_debuff_duration_pct}% 法术反制反弹技能减益持续时间",
   "values": {
-   "value": 3
+   "bonus_reflected_debuff_duration_pct": 25
   },
   "resolved": true
  },
  {
-  "id": 966,
-  "key": "special_bonus_unique_antimage_manavoid_aoe",
+  "id": 1936,
+  "key": "special_bonus_unique_antimage_mana_break_damage",
   "hero_id": 1,
   "hero_key": "npc_dota_hero_antimage",
   "tier": 1,
@@ -36,12 +36,12 @@
    27
   ],
   "index": 1,
-  "en": "+200 Mana Void Radius",
-  "cn": "+200 法力虚空范围",
-  "en_template": "+{s:bonus_mana_void_aoe_radius} Mana Void Radius",
-  "cn_template": "+{s:bonus_mana_void_aoe_radius} 法力虚空范围",
+  "en": "+10% Mana Break Mana Burned As Damage",
+  "cn": "+10% 法力损毁魔法值伤害系数",
+  "en_template": "+{s:bonus_percent_damage_per_burn}% Mana Break Mana Burned As Damage",
+  "cn_template": "+{s:bonus_percent_damage_per_burn}% 法力损毁魔法值伤害系数",
   "values": {
-   "bonus_mana_void_aoe_radius": 200
+   "bonus_percent_damage_per_burn": 10
   },
   "resolved": true
  },
@@ -70,8 +70,8 @@
   "resolved": true
  },
  {
-  "id": 665,
-  "key": "special_bonus_unique_antimage_6",
+  "id": 6607,
+  "key": "special_bonus_unique_antimage_4",
   "hero_id": 1,
   "hero_key": "npc_dota_hero_antimage",
   "tier": 2,
@@ -83,12 +83,12 @@
    28
   ],
   "index": 3,
-  "en": "+0.2 Mana Void Damage Multiplier",
-  "cn": "+0.2 法力虚空伤害系数",
-  "en_template": "+{s:bonus_mana_void_damage_per_mana} Mana Void Damage Multiplier",
-  "cn_template": "+{s:bonus_mana_void_damage_per_mana} 法力虚空伤害系数",
+  "en": "+10% Counterspell Magic Resistance",
+  "cn": "+10% 法术反制魔法抗性",
+  "en_template": "+{s:bonus_magic_resistance}% Counterspell Magic Resistance",
+  "cn_template": "+{s:bonus_magic_resistance}% 法术反制魔法抗性",
   "values": {
-   "bonus_mana_void_damage_per_mana": 0.2
+   "bonus_magic_resistance": 10
   },
   "resolved": true
  },
@@ -336,12 +336,12 @@
    30
   ],
   "index": 6,
-  "en": "+85 Berserker's Call AoE",
-  "cn": "+85 狂战士之吼范围",
+  "en": "+70 Berserker's Call AoE",
+  "cn": "+70 狂战士之吼范围",
   "en_template": "+{s:bonus_radius} Berserker's Call AoE",
   "cn_template": "+{s:bonus_radius} 狂战士之吼范围",
   "values": {
-   "bonus_radius": 85
+   "bonus_radius": 70
   },
   "resolved": true
  },
@@ -865,12 +865,12 @@
    29
   ],
   "index": 5,
-  "en": "+50 Freezing Field Damage",
-  "cn": "+50 极寒领域伤害",
+  "en": "+45 Freezing Field Damage",
+  "cn": "+45 极寒领域伤害",
   "en_template": "+{s:bonus_damage} Freezing Field Damage",
   "cn_template": "+{s:bonus_damage} 极寒领域伤害",
   "values": {
-   "bonus_damage": 50
+   "bonus_damage": 45
   },
   "resolved": true
  },
@@ -1210,12 +1210,12 @@
    29
   ],
   "index": 4,
-  "en": "+50 Echo Damage",
-  "cn": "+50 回音击回音伤害",
+  "en": "+45 Echo Damage",
+  "cn": "+45 回音击回音伤害",
   "en_template": "+{s:bonus_echo_slam_echo_damage} Echo Damage",
   "cn_template": "+{s:bonus_echo_slam_echo_damage} 回音击回音伤害",
   "values": {
-   "bonus_echo_slam_echo_damage": 50
+   "bonus_echo_slam_echo_damage": 45
   },
   "resolved": true
  },
@@ -1404,8 +1404,8 @@
   "resolved": true
  },
  {
-  "id": 6105,
-  "key": "special_bonus_unique_juggernaut",
+  "id": 1150,
+  "key": "special_bonus_unique_juggernaut_blade_fury_cooldown",
   "hero_id": 8,
   "hero_key": "npc_dota_hero_juggernaut",
   "tier": 3,
@@ -1417,12 +1417,12 @@
    29
   ],
   "index": 5,
-  "en": "+120 Blade Fury Damage Per Second",
-  "cn": "+120 剑刃风暴每秒伤害",
-  "en_template": "+{s:bonus_blade_fury_damage} Blade Fury Damage Per Second",
-  "cn_template": "+{s:bonus_blade_fury_damage} 剑刃风暴每秒伤害",
+  "en": "-3s Blade Fury Cooldown",
+  "cn": "-3秒 剑刃风暴冷却",
+  "en_template": "-{s:bonus_AbilityCooldown}s Blade Fury Cooldown",
+  "cn_template": "-{s:bonus_AbilityCooldown}秒 剑刃风暴冷却",
   "values": {
-   "bonus_blade_fury_damage": 120
+   "bonus_AbilityCooldown": 3
   },
   "resolved": true
  },
@@ -1578,12 +1578,12 @@
    29
   ],
   "index": 4,
-  "en": "+200 Starstorm Damage",
-  "cn": "+200 群星风暴伤害",
+  "en": "+150 Starstorm Damage",
+  "cn": "+150 群星风暴伤害",
   "en_template": "+{s:bonus_damage} Starstorm Damage",
   "cn_template": "+{s:bonus_damage} 群星风暴伤害",
   "values": {
-   "bonus_damage": 200
+   "bonus_damage": 150
   },
   "resolved": true
  },
@@ -1864,8 +1864,8 @@
   "resolved": true
  },
  {
-  "id": 6876,
-  "key": "special_bonus_unique_nevermore_4",
+  "id": 1789,
+  "key": "special_bonus_unique_nevermore_frenzy_max_collection_count",
   "hero_id": 11,
   "hero_key": "npc_dota_hero_nevermore",
   "tier": 1,
@@ -1877,12 +1877,12 @@
    27
   ],
   "index": 1,
-  "en": "+30 Feast of Souls Attack Speed",
-  "cn": "+30 灵魂盛宴攻击速度",
-  "en_template": "+{s:bonus_bonus_attack_speed} Feast of Souls Attack Speed",
-  "cn_template": "+{s:bonus_bonus_attack_speed} 灵魂盛宴攻击速度",
+  "en": "+2 Feast of Souls Souls Collected Per Hero",
+  "cn": "+2 灵魂盛宴每名英雄收集灵魂",
+  "en_template": "+{s:bonus_soul_collection_per_hero} Feast of Souls Souls Collected Per Hero",
+  "cn_template": "+{s:bonus_soul_collection_per_hero} 灵魂盛宴每名英雄收集灵魂",
   "values": {
-   "bonus_bonus_attack_speed": 30
+   "bonus_soul_collection_per_hero": 2
   },
   "resolved": true
  },
@@ -1900,18 +1900,19 @@
    28
   ],
   "index": 2,
-  "en": "+1.5 Presence Armor Reduction",
-  "cn": "+1.5 魔王降临降低护甲",
-  "en_template": "+{s:bonus_presence_armor_reduction} Presence Armor Reduction",
-  "cn_template": "+{s:bonus_presence_armor_reduction} 魔王降临降低护甲",
+  "en": "+1/2% Presence Armor/Resist Reduction",
+  "cn": "+1/2% 魔王降临降低护甲/魔抗",
+  "en_template": "+{s:bonus_presence_armor_reduction}/{s:bonus_presence_magic_resistance_reduction}% Presence Armor/Resist Reduction",
+  "cn_template": "+{s:bonus_presence_armor_reduction}/{s:bonus_presence_magic_resistance_reduction}% 魔王降临降低护甲/魔抗",
   "values": {
-   "bonus_presence_armor_reduction": 1.5
+   "bonus_presence_armor_reduction": 1,
+   "bonus_presence_magic_resistance_reduction": 2
   },
   "resolved": true
  },
  {
-  "id": 1789,
-  "key": "special_bonus_unique_nevermore_frenzy_max_collection_count",
+  "id": 1922,
+  "key": "special_bonus_unique_nevermore_frenzy_heal_per_soul",
   "hero_id": 11,
   "hero_key": "npc_dota_hero_nevermore",
   "tier": 2,
@@ -1923,12 +1924,12 @@
    28
   ],
   "index": 3,
-  "en": "+2 Feast of Souls Souls Collected Per Hero",
-  "cn": "+2 灵魂盛宴每名英雄收集灵魂",
-  "en_template": "+{s:bonus_soul_collection_per_hero} Feast of Souls Souls Collected Per Hero",
-  "cn_template": "+{s:bonus_soul_collection_per_hero} 灵魂盛宴每名英雄收集灵魂",
+  "en": "Feast of Souls Heals 25 HP Per Soul",
+  "cn": "灵魂盛宴治疗25点生命/灵魂",
+  "en_template": "Feast of Souls Heals {s:bonus_heal_per_soul} HP Per Soul",
+  "cn_template": "灵魂盛宴治疗{s:bonus_heal_per_soul}点生命/灵魂",
   "values": {
-   "bonus_soul_collection_per_hero": 2
+   "bonus_heal_per_soul": 25
   },
   "resolved": true
  },
@@ -1969,12 +1970,12 @@
    29
   ],
   "index": 5,
-  "en": "+0.2s Requiem Fear per line",
-  "cn": "+0.2秒 魂之挽歌每道恐惧",
-  "en_template": "+{s:bonus_requiem_slow_duration}s Requiem Fear per line",
-  "cn_template": "+{s:bonus_requiem_slow_duration}秒 魂之挽歌每道恐惧",
+  "en": "+0.5s Requiem Fear and Slow Duration",
+  "cn": "+0.5秒 魂之挽歌恐惧和减速",
+  "en_template": "+{s:bonus_requiem_fear_duration}s Requiem Fear and Slow Duration",
+  "cn_template": "+{s:bonus_requiem_fear_duration}秒 魂之挽歌恐惧和减速",
   "values": {
-   "bonus_requiem_slow_duration": 0.2
+   "bonus_requiem_fear_duration": 0.5
   },
   "resolved": true
  },
@@ -2046,8 +2047,8 @@
   "resolved": true
  },
  {
-  "id": 1695,
-  "key": "special_bonus_unique_phantom_lancer_juxtapose_illusio_proc_chance",
+  "id": 1697,
+  "key": "special_bonus_unique_phantom_lancer_doppelwalk_cast_range",
   "hero_id": 12,
   "hero_key": "npc_dota_hero_phantom_lancer",
   "tier": 1,
@@ -2059,52 +2060,6 @@
    27
   ],
   "index": 1,
-  "en": "+3% Juxtapose Illusion Trigger Chance",
-  "cn": "+3% 并列幻象触发几率",
-  "en_template": "+{s:bonus_illusion_proc_chance_pct}% Juxtapose Illusion Trigger Chance",
-  "cn_template": "+{s:bonus_illusion_proc_chance_pct}% 并列幻象触发几率",
-  "values": {
-   "bonus_illusion_proc_chance_pct": 3
-  },
-  "resolved": true
- },
- {
-  "id": 1696,
-  "key": "special_bonus_unique_phantom_lancer_illusion_lances",
-  "hero_id": 12,
-  "hero_key": "npc_dota_hero_phantom_lancer",
-  "tier": 2,
-  "tier_source": "opendota",
-  "od_tier": 2,
-  "replaced": null,
-  "unlock_levels": [
-   15,
-   28
-  ],
-  "index": 2,
-  "en": "50% Illusion Spirit Lance Damage",
-  "cn": "50% 幻象灵魂之矛伤害",
-  "en_template": "{s:bonus_illusion_lance_damage_pct}% Illusion Spirit Lance Damage",
-  "cn_template": "{s:bonus_illusion_lance_damage_pct}% 幻象灵魂之矛伤害",
-  "values": {
-   "bonus_illusion_lance_damage_pct": 50
-  },
-  "resolved": true
- },
- {
-  "id": 1697,
-  "key": "special_bonus_unique_phantom_lancer_doppelwalk_cast_range",
-  "hero_id": 12,
-  "hero_key": "npc_dota_hero_phantom_lancer",
-  "tier": 2,
-  "tier_source": "opendota",
-  "od_tier": 2,
-  "replaced": null,
-  "unlock_levels": [
-   15,
-   28
-  ],
-  "index": 3,
   "en": "+125 Doppelganger Cast Range",
   "cn": "+125 神行百变施法距离",
   "en_template": "+{s:bonus_AbilityCastRange} Doppelganger Cast Range",
@@ -2119,6 +2074,52 @@
   "key": "special_bonus_unique_phantom_lancer_lance_damage",
   "hero_id": 12,
   "hero_key": "npc_dota_hero_phantom_lancer",
+  "tier": 2,
+  "tier_source": "opendota",
+  "od_tier": 2,
+  "replaced": null,
+  "unlock_levels": [
+   15,
+   28
+  ],
+  "index": 2,
+  "en": "+80 Spirit Lance Damage",
+  "cn": "+80 灵魂之矛伤害",
+  "en_template": "+{s:bonus_lance_damage} Spirit Lance Damage",
+  "cn_template": "+{s:bonus_lance_damage} 灵魂之矛伤害",
+  "values": {
+   "bonus_lance_damage": 80
+  },
+  "resolved": true
+ },
+ {
+  "id": 1695,
+  "key": "special_bonus_unique_phantom_lancer_juxtapose_illusio_proc_chance",
+  "hero_id": 12,
+  "hero_key": "npc_dota_hero_phantom_lancer",
+  "tier": 2,
+  "tier_source": "opendota",
+  "od_tier": 2,
+  "replaced": null,
+  "unlock_levels": [
+   15,
+   28
+  ],
+  "index": 3,
+  "en": "+4% Juxtapose Illusion Trigger Chance",
+  "cn": "+4% 并列幻象触发几率",
+  "en_template": "+{s:bonus_illusion_proc_chance_pct}% Juxtapose Illusion Trigger Chance",
+  "cn_template": "+{s:bonus_illusion_proc_chance_pct}% 并列幻象触发几率",
+  "values": {
+   "bonus_illusion_proc_chance_pct": 4
+  },
+  "resolved": true
+ },
+ {
+  "id": 1696,
+  "key": "special_bonus_unique_phantom_lancer_illusion_lances",
+  "hero_id": 12,
+  "hero_key": "npc_dota_hero_phantom_lancer",
   "tier": 3,
   "tier_source": "opendota",
   "od_tier": 3,
@@ -2128,12 +2129,12 @@
    29
   ],
   "index": 4,
-  "en": "+100 Spirit Lance Damage",
-  "cn": "+100 灵魂之矛伤害",
-  "en_template": "+{s:bonus_lance_damage} Spirit Lance Damage",
-  "cn_template": "+{s:bonus_lance_damage} 灵魂之矛伤害",
+  "en": "40% Illusion Spirit Lance Damage",
+  "cn": "40% 幻象灵魂之矛伤害",
+  "en_template": "{s:bonus_illusion_lance_damage_pct}% Illusion Spirit Lance Damage",
+  "cn_template": "{s:bonus_illusion_lance_damage_pct}% 幻象灵魂之矛伤害",
   "values": {
-   "bonus_lance_damage": 100
+   "bonus_illusion_lance_damage_pct": 40
   },
   "resolved": true
  },
@@ -2174,12 +2175,12 @@
    30
   ],
   "index": 6,
-  "en": "-4s Doppelganger Cooldown",
-  "cn": "-4秒 神行百变冷却",
+  "en": "-3s Doppelganger Cooldown",
+  "cn": "-3秒 神行百变冷却",
   "en_template": "-{s:bonus_AbilityCooldown}s Doppelganger Cooldown",
   "cn_template": "-{s:bonus_AbilityCooldown}秒 神行百变冷却",
   "values": {
-   "bonus_AbilityCooldown": 4
+   "bonus_AbilityCooldown": 3
   },
   "resolved": true
  },
@@ -2257,13 +2258,13 @@
   "key": "special_bonus_unique_puck_5",
   "hero_id": 13,
   "hero_key": "npc_dota_hero_puck",
-  "tier": 4,
+  "tier": 2,
   "tier_source": "opendota",
-  "od_tier": 4,
+  "od_tier": 2,
   "replaced": null,
   "unlock_levels": [
-   25,
-   30
+   15,
+   28
   ],
   "index": 2,
   "en": "+2% Puckish Health and Mana Restoration",
@@ -2312,12 +2313,12 @@
    29
   ],
   "index": 4,
-  "en": "-2.5s Waning Rift Cooldown",
-  "cn": "-2.5秒 新月之痕冷却",
+  "en": "-2s Waning Rift Cooldown",
+  "cn": "-2秒 新月之痕冷却",
   "en_template": "-{s:bonus_AbilityCooldown}s Waning Rift Cooldown",
   "cn_template": "-{s:bonus_AbilityCooldown}秒 新月之痕冷却",
   "values": {
-   "bonus_AbilityCooldown": 2.5
+   "bonus_AbilityCooldown": 2
   },
   "resolved": true
  },
@@ -2349,13 +2350,13 @@
   "key": "special_bonus_unique_puck",
   "hero_id": 13,
   "hero_key": "npc_dota_hero_puck",
-  "tier": 2,
+  "tier": 4,
   "tier_source": "opendota",
-  "od_tier": 2,
+  "od_tier": 4,
   "replaced": null,
   "unlock_levels": [
-   15,
-   28
+   25,
+   30
   ],
   "index": 6,
   "en": "-30s Dream Coil Cooldown",
@@ -2771,9 +2772,9 @@
   ],
   "index": 0,
   "en": "+12% Stinger Slow",
-  "cn": "+12% 尾刺减速",
+  "cn": "+12% 尾螫减速",
   "en_template": "+{s:bonus_strike_slow}% Stinger Slow",
-  "cn_template": "+{s:bonus_strike_slow}% 尾刺减速",
+  "cn_template": "+{s:bonus_strike_slow}% 尾螫减速",
   "values": {
    "bonus_strike_slow": 12
   },
@@ -2839,12 +2840,12 @@
    28
   ],
   "index": 3,
-  "en": "+200 Burrowstrike Cast Range",
-  "cn": "+200 掘地穿刺施法距离",
-  "en_template": "+{s:bonus_AbilityCastRange} Burrowstrike Cast Range",
-  "cn_template": "+{s:bonus_AbilityCastRange} 掘地穿刺施法距离",
+  "en": "-15s Epicenter Cooldown",
+  "cn": "-15秒 地震冷却",
+  "en_template": "-{s:bonus_AbilityCooldown}s Epicenter Cooldown",
+  "cn_template": "-{s:bonus_AbilityCooldown}秒 地震冷却",
   "values": {
-   "bonus_AbilityCastRange": 200
+   "bonus_AbilityCooldown": 15
   },
   "resolved": true
  },
@@ -2909,9 +2910,9 @@
   ],
   "index": 6,
   "en": "+125 Stinger Damage",
-  "cn": "+125 尾刺伤害",
+  "cn": "+125 尾螫伤害",
   "en_template": "+{s:bonus_attack_damage} Stinger Damage",
-  "cn_template": "+{s:bonus_attack_damage} 尾刺伤害",
+  "cn_template": "+{s:bonus_attack_damage} 尾螫伤害",
   "values": {
    "bonus_attack_damage": 125
   },
@@ -2941,8 +2942,8 @@
   "resolved": true
  },
  {
-  "id": 1187,
-  "key": "special_bonus_unique_storm_spirit_overload_aspd",
+  "id": 6034,
+  "key": "special_bonus_hp_175",
   "hero_id": 17,
   "hero_key": "npc_dota_hero_storm_spirit",
   "tier": 1,
@@ -2954,12 +2955,12 @@
    27
   ],
   "index": 0,
-  "en": "+25/25% Overload Attack/Movement Speed Slow",
-  "cn": "+25/25% 超负荷降低攻速/移速",
-  "en_template": "+{s:bonus_overload_move_slow}/{s:bonus_overload_move_slow}% Overload Attack/Movement Speed Slow",
-  "cn_template": "+{s:bonus_overload_move_slow}/{s:bonus_overload_move_slow}% 超负荷降低攻速/移速",
+  "en": "+175 Health",
+  "cn": "+175 生命",
+  "en_template": "+{s:value} Health",
+  "cn_template": "+{s:value} 生命",
   "values": {
-   "bonus_overload_move_slow": 25
+   "value": 175
   },
   "resolved": true
  },
@@ -2987,8 +2988,8 @@
   "resolved": true
  },
  {
-  "id": 5903,
-  "key": "special_bonus_hp_250",
+  "id": 1187,
+  "key": "special_bonus_unique_storm_spirit_overload_aspd",
   "hero_id": 17,
   "hero_key": "npc_dota_hero_storm_spirit",
   "tier": 2,
@@ -3000,12 +3001,13 @@
    28
   ],
   "index": 2,
-  "en": "+250 Health",
-  "cn": "+250 生命",
-  "en_template": "+{s:value} Health",
-  "cn_template": "+{s:value} 生命",
+  "en": "+60/25% Overload Attack/Movement Speed Slow",
+  "cn": "+60/25% 超负荷降低攻速/移速",
+  "en_template": "+{s:bonus_overload_attack_slow}/{s:bonus_overload_move_slow}% Overload Attack/Movement Speed Slow",
+  "cn_template": "+{s:bonus_overload_attack_slow}/{s:bonus_overload_move_slow}% 超负荷降低攻速/移速",
   "values": {
-   "value": 250
+   "bonus_overload_attack_slow": 60,
+   "bonus_overload_move_slow": 25
   },
   "resolved": true
  },
@@ -3138,12 +3140,12 @@
    27
   ],
   "index": 0,
-  "en": "+5s Warcry Duration",
-  "cn": "+5秒 战吼持续时间",
+  "en": "+3.5s Warcry Duration",
+  "cn": "+3.5秒 战吼持续时间",
   "en_template": "+{s:bonus_duration}s Warcry Duration",
   "cn_template": "+{s:bonus_duration}秒 战吼持续时间",
   "values": {
-   "bonus_duration": 5
+   "bonus_duration": 3.5
   },
   "resolved": true
  },
@@ -3336,21 +3338,21 @@
   "key": "special_bonus_unique_tiny_6",
   "hero_id": 19,
   "hero_key": "npc_dota_hero_tiny",
-  "tier": 2,
+  "tier": 1,
   "tier_source": "opendota",
-  "od_tier": 2,
+  "od_tier": 1,
   "replaced": null,
   "unlock_levels": [
-   15,
-   28
+   10,
+   27
   ],
   "index": 1,
-  "en": "+2 Tree Grab Attacks",
-  "cn": "+2 抓树攻击次数",
+  "en": "+3 Tree Grab Attacks",
+  "cn": "+3 抓树攻击次数",
   "en_template": "+{s:bonus_attack_count} Tree Grab Attacks",
   "cn_template": "+{s:bonus_attack_count} 抓树攻击次数",
   "values": {
-   "bonus_attack_count": 2
+   "bonus_attack_count": 3
   },
   "resolved": true
  },
@@ -3359,13 +3361,13 @@
   "key": "special_bonus_strength_10",
   "hero_id": 19,
   "hero_key": "npc_dota_hero_tiny",
-  "tier": 1,
-  "tier_source": "inferred",
-  "od_tier": null,
-  "replaced": "special_bonus_strength_8",
+  "tier": 2,
+  "tier_source": "opendota",
+  "od_tier": 2,
+  "replaced": null,
   "unlock_levels": [
-   10,
-   27
+   15,
+   28
   ],
   "index": 2,
   "en": "+10 Strength",
@@ -3803,12 +3805,12 @@
    29
   ],
   "index": 5,
-  "en": "-10% Focus Fire Damage Reduction",
-  "cn": "-10% 集中火力降低攻击力",
+  "en": "-8% Focus Fire Damage Reduction",
+  "cn": "-8% 集中火力降低攻击力",
   "en_template": "-{s:bonus_focusfire_damage_reduction}% Focus Fire Damage Reduction",
   "cn_template": "-{s:bonus_focusfire_damage_reduction}% 集中火力降低攻击力",
   "values": {
-   "bonus_focusfire_damage_reduction": 10
+   "bonus_focusfire_damage_reduction": 8
   },
   "resolved": true
  },
@@ -3918,12 +3920,12 @@
    28
   ],
   "index": 2,
-  "en": "+75 Thundergod's Wrath Damage",
-  "cn": "+75 雷神之怒伤害",
+  "en": "+65 Thundergod's Wrath Damage",
+  "cn": "+65 雷神之怒伤害",
   "en_template": "+{s:bonus_damage} Thundergod's Wrath Damage",
   "cn_template": "+{s:bonus_damage} 雷神之怒伤害",
   "values": {
-   "bonus_damage": 75
+   "bonus_damage": 65
   },
   "resolved": true
  },
@@ -4126,12 +4128,12 @@
    28
   ],
   "index": 3,
-  "en": "+75 Tidebringer Damage",
-  "cn": "+75 潮汐使者攻击力",
+  "en": "+80 Tidebringer Damage",
+  "cn": "+80 潮汐使者攻击力",
   "en_template": "+{s:bonus_damage_bonus} Tidebringer Damage",
   "cn_template": "+{s:bonus_damage_bonus} 潮汐使者攻击力",
   "values": {
-   "bonus_damage_bonus": 75
+   "bonus_damage_bonus": 80
   },
   "resolved": true
  },
@@ -4182,8 +4184,8 @@
   "resolved": true
  },
  {
-  "id": 1446,
-  "key": "special_bonus_spell_aoe_100",
+  "id": 1445,
+  "key": "special_bonus_spell_aoe_75",
   "hero_id": 23,
   "hero_key": "npc_dota_hero_kunkka",
   "tier": 4,
@@ -4195,12 +4197,12 @@
    30
   ],
   "index": 6,
-  "en": "+100 Spell Area of Effect",
-  "cn": "+100 技能作用范围",
+  "en": "+75 Spell Area of Effect",
+  "cn": "+75 技能作用范围",
   "en_template": "+{s:value} Spell Area of Effect",
   "cn_template": "+{s:value} 技能作用范围",
   "values": {
-   "value": 100
+   "value": 75
   },
   "resolved": true
  },
@@ -4228,8 +4230,8 @@
   "resolved": true
  },
  {
-  "id": 6009,
-  "key": "special_bonus_attack_damage_25",
+  "id": 6509,
+  "key": "special_bonus_unique_lina_4",
   "hero_id": 25,
   "hero_key": "npc_dota_hero_lina",
   "tier": 1,
@@ -4241,12 +4243,12 @@
    27
   ],
   "index": 0,
-  "en": "+25 Damage",
-  "cn": "+25 攻击力",
-  "en_template": "+{s:value} Damage",
-  "cn_template": "+{s:value} 攻击力",
+  "en": "+100 Light Strike Array Cast Range",
+  "cn": "+100 光击阵施法距离",
+  "en_template": "+{s:bonus_AbilityCastRange} Light Strike Array Cast Range",
+  "cn_template": "+{s:bonus_AbilityCastRange} 光击阵施法距离",
   "values": {
-   "value": 25
+   "bonus_AbilityCastRange": 100
   },
   "resolved": true
  },
@@ -4274,8 +4276,8 @@
   "resolved": true
  },
  {
-  "id": 6509,
-  "key": "special_bonus_unique_lina_4",
+  "id": 5939,
+  "key": "special_bonus_attack_damage_30",
   "hero_id": 25,
   "hero_key": "npc_dota_hero_lina",
   "tier": 2,
@@ -4287,12 +4289,12 @@
    28
   ],
   "index": 2,
-  "en": "5% Fiery Soul Magic Resist Per Stack",
-  "cn": "5% 炽魂每次叠加魔抗",
-  "en_template": "{s:bonus_fiery_soul_magic_resist}% Fiery Soul Magic Resist Per Stack",
-  "cn_template": "{s:bonus_fiery_soul_magic_resist}% 炽魂每次叠加魔抗",
+  "en": "+30 Damage",
+  "cn": "+30 攻击力",
+  "en_template": "+{s:value} Damage",
+  "cn_template": "+{s:value} 攻击力",
   "values": {
-   "bonus_fiery_soul_magic_resist": 5
+   "value": 30
   },
   "resolved": true
  },
@@ -4495,12 +4497,12 @@
    28
   ],
   "index": 3,
-  "en": "+15% To Hell And Back Debuff/Spell Amp",
-  "cn": "+15% 下地狱再上来负面状态/技能增强",
-  "en_template": "+{s:bonus_spell_amp}% To Hell And Back Debuff/Spell Amp",
-  "cn_template": "+{s:bonus_spell_amp}% 下地狱再上来负面状态/技能增强",
+  "en": "+45 Mana Drain Mana Per Second",
+  "cn": "+45 法力吸取每秒魔法",
+  "en_template": "+{s:bonus_mana_per_second} Mana Drain Mana Per Second",
+  "cn_template": "+{s:bonus_mana_per_second} 法力吸取每秒魔法",
   "values": {
-   "bonus_spell_amp": 15
+   "bonus_mana_per_second": 45
   },
   "resolved": true
  },
@@ -4800,8 +4802,8 @@
   "resolved": true
  },
  {
-  "id": 6889,
-  "key": "special_bonus_unique_slardar_2",
+  "id": 6034,
+  "key": "special_bonus_hp_175",
   "hero_id": 28,
   "hero_key": "npc_dota_hero_slardar",
   "tier": 1,
@@ -4813,18 +4815,18 @@
    27
   ],
   "index": 1,
-  "en": "+30 Bash of the Deep Damage",
-  "cn": "+30 深海重击伤害",
-  "en_template": "+{s:bonus_bonus_damage} Bash of the Deep Damage",
-  "cn_template": "+{s:bonus_bonus_damage} 深海重击伤害",
+  "en": "+175 Health",
+  "cn": "+175 生命",
+  "en_template": "+{s:value} Health",
+  "cn_template": "+{s:value} 生命",
   "values": {
-   "bonus_bonus_damage": 30
+   "value": 175
   },
   "resolved": true
  },
  {
-  "id": 5903,
-  "key": "special_bonus_hp_250",
+  "id": 7871,
+  "key": "special_bonus_unique_slardar_4",
   "hero_id": 28,
   "hero_key": "npc_dota_hero_slardar",
   "tier": 2,
@@ -4836,12 +4838,12 @@
    28
   ],
   "index": 2,
-  "en": "+250 Health",
-  "cn": "+250 生命",
-  "en_template": "+{s:value} Health",
-  "cn_template": "+{s:value} 生命",
+  "en": "-1.5s Slithereen Crush Cooldown",
+  "cn": "-1.5秒 鱼人碎击冷却",
+  "en_template": "-{s:bonus_AbilityCooldown}s Slithereen Crush Cooldown",
+  "cn_template": "-{s:bonus_AbilityCooldown}秒 鱼人碎击冷却",
   "values": {
-   "value": 250
+   "bonus_AbilityCooldown": 1.5
   },
   "resolved": true
  },
@@ -4915,8 +4917,8 @@
   "resolved": true
  },
  {
-  "id": 7871,
-  "key": "special_bonus_unique_slardar_4",
+  "id": 6889,
+  "key": "special_bonus_unique_slardar_2",
   "hero_id": 28,
   "hero_key": "npc_dota_hero_slardar",
   "tier": 4,
@@ -4928,12 +4930,12 @@
    30
   ],
   "index": 6,
-  "en": "-3s Slithereen Crush Cooldown",
-  "cn": "-3秒 鱼人碎击冷却",
-  "en_template": "-{s:bonus_AbilityCooldown}s Slithereen Crush Cooldown",
-  "cn_template": "-{s:bonus_AbilityCooldown}秒 鱼人碎击冷却",
+  "en": "+200 Bash of the Deep Damage",
+  "cn": "+200 深海重击伤害",
+  "en_template": "+{s:bonus_bonus_damage} Bash of the Deep Damage",
+  "cn_template": "+{s:bonus_bonus_damage} 深海重击伤害",
   "values": {
-   "bonus_AbilityCooldown": 3
+   "bonus_bonus_damage": 200
   },
   "resolved": true
  },
@@ -5162,8 +5164,8 @@
   "resolved": true
  },
  {
-  "id": 5959,
-  "key": "special_bonus_hp_200",
+  "id": 6034,
+  "key": "special_bonus_hp_175",
   "hero_id": 30,
   "hero_key": "npc_dota_hero_witch_doctor",
   "tier": 1,
@@ -5175,12 +5177,12 @@
    27
   ],
   "index": 1,
-  "en": "+200 Health",
-  "cn": "+200 生命",
+  "en": "+175 Health",
+  "cn": "+175 生命",
   "en_template": "+{s:value} Health",
   "cn_template": "+{s:value} 生命",
   "values": {
-   "value": 200
+   "value": 175
   },
   "resolved": true
  },
@@ -5314,12 +5316,12 @@
    30
   ],
   "index": 7,
-  "en": "+40 Death Ward Damage",
-  "cn": "+40 死亡守卫攻击力",
+  "en": "+35 Death Ward Damage",
+  "cn": "+35 死亡守卫攻击力",
   "en_template": "+{s:bonus_damage} Death Ward Damage",
   "cn_template": "+{s:bonus_damage} 死亡守卫攻击力",
   "values": {
-   "bonus_damage": 40
+   "bonus_damage": 35
   },
   "resolved": true
  },
@@ -5724,12 +5726,12 @@
    27
   ],
   "index": 1,
-  "en": "+50 Black Hole Damage Per Second",
-  "cn": "+50 黑洞每秒伤害",
+  "en": "+40 Black Hole Damage Per Second",
+  "cn": "+40 黑洞每秒伤害",
   "en_template": "+{s:bonus_damage} Black Hole Damage Per Second",
   "cn_template": "+{s:bonus_damage} 黑洞每秒伤害",
   "values": {
-   "bonus_damage": 50
+   "bonus_damage": 40
   },
   "resolved": true
  },
@@ -5816,12 +5818,12 @@
    29
   ],
   "index": 5,
-  "en": "+30 Eidolon Damage",
-  "cn": "+30 虚灵攻击力",
+  "en": "+25 Eidolon Damage",
+  "cn": "+25 虚灵攻击力",
   "en_template": "+{s:bonus_eidolon_bonus_damage} Eidolon Damage",
   "cn_template": "+{s:bonus_eidolon_bonus_damage} 虚灵攻击力",
   "values": {
-   "bonus_eidolon_bonus_damage": 30
+   "bonus_eidolon_bonus_damage": 25
   },
   "resolved": true
  },
@@ -5977,12 +5979,12 @@
    29
   ],
   "index": 4,
-  "en": "+60 Deploy Turrets Missile Damage",
-  "cn": "+60 部署炮塔导弹伤害",
+  "en": "+45 Deploy Turrets Missile Damage",
+  "cn": "+45 部署炮塔导弹伤害",
   "en_template": "+{s:bonus_missile_damage} Deploy Turrets Missile Damage",
   "cn_template": "+{s:bonus_missile_damage} 部署炮塔导弹伤害",
   "values": {
-   "bonus_missile_damage": 60
+   "bonus_missile_damage": 45
   },
   "resolved": true
  },
@@ -6021,12 +6023,12 @@
    30
   ],
   "index": 6,
-  "en": "250 AoE Laser",
-  "cn": "250 范围型激光",
+  "en": "300 AoE Laser",
+  "cn": "300 范围型激光",
   "en_template": "{s:bonus_radius_explosion} AoE Laser",
   "cn_template": "{s:bonus_radius_explosion} 范围型激光",
   "values": {
-   "bonus_radius_explosion": 250
+   "bonus_radius_explosion": 300
   },
   "resolved": true
  },
@@ -6330,8 +6332,8 @@
   "resolved": true
  },
  {
-  "id": 1445,
-  "key": "special_bonus_spell_aoe_75",
+  "id": 1444,
+  "key": "special_bonus_spell_aoe_50",
   "hero_id": 36,
   "hero_key": "npc_dota_hero_necrolyte",
   "tier": 3,
@@ -6343,12 +6345,12 @@
    29
   ],
   "index": 4,
-  "en": "+75 Spell Area of Effect",
-  "cn": "+75 技能作用范围",
+  "en": "+50 Spell Area of Effect",
+  "cn": "+50 技能作用范围",
   "en_template": "+{s:value} Spell Area of Effect",
   "cn_template": "+{s:value} 技能作用范围",
   "values": {
-   "value": 75
+   "value": 50
   },
   "resolved": true
  },
@@ -6445,8 +6447,8 @@
   "resolved": true
  },
  {
-  "id": 1038,
-  "key": "special_bonus_unique_warlock_upheaval_aoe",
+  "id": 764,
+  "key": "special_bonus_unique_warlock_7",
   "hero_id": 37,
   "hero_key": "npc_dota_hero_warlock",
   "tier": 1,
@@ -6458,12 +6460,12 @@
    27
   ],
   "index": 1,
-  "en": "+50 Upheaval Radius",
-  "cn": "+50 剧变作用范围",
-  "en_template": "+{s:bonus_aoe} Upheaval Radius",
-  "cn_template": "+{s:bonus_aoe} 剧变作用范围",
+  "en": "Shadow Word Increases Movespeed by 8%",
+  "cn": "暗言术提升8% 移速",
+  "en_template": "Shadow Word Increases Movespeed by {s:bonus_shard_movement_speed_pct}%",
+  "cn_template": "暗言术提升{s:bonus_shard_movement_speed_pct}% 移速",
   "values": {
-   "bonus_aoe": 50
+   "bonus_shard_movement_speed_pct": 8
   },
   "resolved": true
  },
@@ -6491,8 +6493,8 @@
   "resolved": true
  },
  {
-  "id": 764,
-  "key": "special_bonus_unique_warlock_7",
+  "id": 1928,
+  "key": "special_bonus_unique_warlock_shadow_word_damage",
   "hero_id": 37,
   "hero_key": "npc_dota_hero_warlock",
   "tier": 2,
@@ -6504,12 +6506,12 @@
    28
   ],
   "index": 3,
-  "en": "+150 Shadow Word AoE",
-  "cn": "+150 暗言术范围",
-  "en_template": "+{s:bonus_spell_aoe} Shadow Word AoE",
-  "cn_template": "+{s:bonus_spell_aoe} 暗言术范围",
+  "en": "+15 Shadow Word Damage/Heal",
+  "cn": "+15 暗言术伤害/治疗",
+  "en_template": "+{s:bonus_damage} Shadow Word Damage/Heal",
+  "cn_template": "+{s:bonus_damage} 暗言术伤害/治疗",
   "values": {
-   "bonus_spell_aoe": 150
+   "bonus_damage": 15
   },
   "resolved": true
  },
@@ -6550,12 +6552,12 @@
    29
   ],
   "index": 5,
-  "en": "+45 Upheaval Damage",
-  "cn": "+45 剧变伤害",
+  "en": "+50 Upheaval Damage",
+  "cn": "+50 剧变伤害",
   "en_template": "+{s:bonus_base_damage} Upheaval Damage",
   "cn_template": "+{s:bonus_base_damage} 剧变伤害",
   "values": {
-   "bonus_base_damage": 45
+   "bonus_base_damage": 50
   },
   "resolved": true
  },
@@ -6609,9 +6611,9 @@
   "hero_id": 38,
   "hero_key": "npc_dota_hero_beastmaster",
   "tier": 1,
-  "tier_source": "inferred",
-  "od_tier": null,
-  "replaced": "special_bonus_armor_5",
+  "tier_source": "opendota",
+  "od_tier": 1,
+  "replaced": null,
   "unlock_levels": [
    10,
    27
@@ -6707,12 +6709,12 @@
    29
   ],
   "index": 4,
-  "en": "+25 Damage to Beastmaster and his summons",
-  "cn": "兽王及其召唤物+25 攻击力",
+  "en": "+30 Damage to Beastmaster and his summons",
+  "cn": "兽王及其召唤物+30 攻击力",
   "en_template": "+{s:bonus_boar_bonus_damage} Damage to Beastmaster and his summons",
   "cn_template": "兽王及其召唤物+{s:bonus_boar_bonus_damage} 攻击力",
   "values": {
-   "bonus_boar_bonus_damage": 25
+   "bonus_boar_bonus_damage": 30
   },
   "resolved": true
  },
@@ -6851,8 +6853,8 @@
   "resolved": true
  },
  {
-  "id": 5939,
-  "key": "special_bonus_attack_damage_30",
+  "id": 6164,
+  "key": "special_bonus_attack_damage_35",
   "hero_id": 39,
   "hero_key": "npc_dota_hero_queenofpain",
   "tier": 2,
@@ -6864,12 +6866,12 @@
    28
   ],
   "index": 3,
-  "en": "+30 Damage",
-  "cn": "+30 攻击力",
+  "en": "+35 Damage",
+  "cn": "+35 攻击力",
   "en_template": "+{s:value} Damage",
   "cn_template": "+{s:value} 攻击力",
   "values": {
-   "value": 30
+   "value": 35
   },
   "resolved": true
  },
@@ -6887,12 +6889,12 @@
    29
   ],
   "index": 4,
-  "en": "+115 Scream of Pain Damage",
-  "cn": "+115 痛苦尖叫伤害",
+  "en": "+100 Scream of Pain Damage",
+  "cn": "+100 痛苦尖叫伤害",
   "en_template": "+{s:bonus_damage} Scream of Pain Damage",
   "cn_template": "+{s:bonus_damage} 痛苦尖叫伤害",
   "values": {
-   "bonus_damage": 115
+   "bonus_damage": 100
   },
   "resolved": true
  },
@@ -6910,12 +6912,12 @@
    29
   ],
   "index": 5,
-  "en": "-45s Sonic Wave Cooldown",
-  "cn": "-45秒 超声冲击波冷却",
+  "en": "-40s Sonic Wave Cooldown",
+  "cn": "-40秒 超声冲击波冷却",
   "en_template": "-{s:bonus_AbilityCooldown}s Sonic Wave Cooldown",
   "cn_template": "-{s:bonus_AbilityCooldown}秒 超声冲击波冷却",
   "values": {
-   "bonus_AbilityCooldown": 45
+   "bonus_AbilityCooldown": 40
   },
   "resolved": true
  },
@@ -6956,12 +6958,12 @@
    30
   ],
   "index": 7,
-  "en": "+250 Sonic Wave Damage",
-  "cn": "+250 超声冲击波伤害",
+  "en": "+215 Sonic Wave Damage",
+  "cn": "+215 超声冲击波伤害",
   "en_template": "+{s:bonus_damage} Sonic Wave Damage",
   "cn_template": "+{s:bonus_damage} 超声冲击波伤害",
   "values": {
-   "bonus_damage": 250
+   "bonus_damage": 215
   },
   "resolved": true
  },
@@ -7058,8 +7060,8 @@
   "resolved": true
  },
  {
-  "id": 6980,
-  "key": "special_bonus_unique_venomancer_4",
+  "id": 6981,
+  "key": "special_bonus_unique_venomancer_5",
   "hero_id": 40,
   "hero_key": "npc_dota_hero_venomancer",
   "tier": 3,
@@ -7071,13 +7073,11 @@
    29
   ],
   "index": 4,
-  "en": "+100 Snakebite Initial Damage",
-  "cn": "+100 毒蛇撕咬初始伤害",
-  "en_template": "+{s:bonus_base_damage} Snakebite Initial Damage",
-  "cn_template": "+{s:bonus_base_damage} 毒蛇撕咬初始伤害",
-  "values": {
-   "bonus_base_damage": 100
-  },
+  "en": "Snakebite Undispellable",
+  "cn": "毒蛇撕咬不可驱散",
+  "en_template": "Snakebite Undispellable",
+  "cn_template": "毒蛇撕咬不可驱散",
+  "values": {},
   "resolved": true
  },
  {
@@ -7104,8 +7104,8 @@
   "resolved": true
  },
  {
-  "id": 6981,
-  "key": "special_bonus_unique_venomancer_5",
+  "id": 1902,
+  "key": "special_bonus_unique_venomancer_plague_damage",
   "hero_id": 40,
   "hero_key": "npc_dota_hero_venomancer",
   "tier": 4,
@@ -7117,11 +7117,13 @@
    30
   ],
   "index": 6,
-  "en": "Snakebite Undispellable",
-  "cn": "毒蛇撕咬不可驱散",
-  "en_template": "Snakebite Undispellable",
-  "cn_template": "毒蛇撕咬不可驱散",
-  "values": {},
+  "en": "+2% Noxious Plague Max Health Damage",
+  "cn": "+2% 恶性瘟疫最大生命值伤害",
+  "en_template": "+{s:bonus_damage_per_second}% Noxious Plague Max Health Damage",
+  "cn_template": "+{s:bonus_damage_per_second}% 恶性瘟疫最大生命值伤害",
+  "values": {
+   "bonus_damage_per_second": 2
+  },
   "resolved": true
  },
  {
@@ -7322,12 +7324,12 @@
    30
   ],
   "index": 7,
-  "en": "+140 Chronosphere AoE",
-  "cn": "+140 时间结界范围",
+  "en": "+125 Chronosphere AoE",
+  "cn": "+125 时间结界范围",
   "en_template": "+{s:bonus_radius} Chronosphere AoE",
   "cn_template": "+{s:bonus_radius} 时间结界范围",
   "values": {
-   "bonus_radius": 140
+   "bonus_radius": 125
   },
   "resolved": true
  },
@@ -7391,12 +7393,12 @@
    28
   ],
   "index": 2,
-  "en": "+0.75s Wraithfire Blast Stun Duration",
-  "cn": "+0.75秒 冥火爆击眩晕",
+  "en": "+0.4s Wraithfire Blast Stun Duration",
+  "cn": "+0.4秒 冥火爆击眩晕",
   "en_template": "+{s:bonus_blast_stun_duration}s Wraithfire Blast Stun Duration",
   "cn_template": "+{s:bonus_blast_stun_duration}秒 冥火爆击眩晕",
   "values": {
-   "bonus_blast_stun_duration": 0.75
+   "bonus_blast_stun_duration": 0.4
   },
   "resolved": true
  },
@@ -7406,9 +7408,9 @@
   "hero_id": 42,
   "hero_key": "npc_dota_hero_skeleton_king",
   "tier": 2,
-  "tier_source": "inferred",
-  "od_tier": null,
-  "replaced": "special_bonus_hp_350",
+  "tier_source": "opendota",
+  "od_tier": 2,
+  "replaced": null,
   "unlock_levels": [
    15,
    28
@@ -7424,8 +7426,8 @@
   "resolved": true
  },
  {
-  "id": 6020,
-  "key": "special_bonus_attack_speed_50",
+  "id": 6210,
+  "key": "special_bonus_attack_speed_40",
   "hero_id": 42,
   "hero_key": "npc_dota_hero_skeleton_king",
   "tier": 3,
@@ -7437,12 +7439,12 @@
    29
   ],
   "index": 4,
-  "en": "+50 Attack Speed",
-  "cn": "+50 攻击速度",
+  "en": "+40 Attack Speed",
+  "cn": "+40 攻击速度",
   "en_template": "+{s:value} Attack Speed",
   "cn_template": "+{s:value} 攻击速度",
   "values": {
-   "value": 50
+   "value": 40
   },
   "resolved": true
  },
@@ -7514,8 +7516,8 @@
   "resolved": true
  },
  {
-  "id": 1458,
-  "key": "special_bonus_unique_death_prophet_silence_aoe",
+  "id": 5960,
+  "key": "special_bonus_attack_damage_20",
   "hero_id": 43,
   "hero_key": "npc_dota_hero_death_prophet",
   "tier": 1,
@@ -7527,12 +7529,12 @@
    27
   ],
   "index": 0,
-  "en": "+75 Silence AoE",
-  "cn": "+75 沉默魔法范围",
-  "en_template": "+{s:bonus_radius} Silence AoE",
-  "cn_template": "+{s:bonus_radius} 沉默魔法范围",
+  "en": "+20 Damage",
+  "cn": "+20 攻击力",
+  "en_template": "+{s:value} Damage",
+  "cn_template": "+{s:value} 攻击力",
   "values": {
-   "bonus_radius": 75
+   "value": 20
   },
   "resolved": true
  },
@@ -7560,8 +7562,8 @@
   "resolved": true
  },
  {
-  "id": 6020,
-  "key": "special_bonus_attack_speed_50",
+  "id": 1458,
+  "key": "special_bonus_unique_death_prophet_silence_aoe",
   "hero_id": 43,
   "hero_key": "npc_dota_hero_death_prophet",
   "tier": 2,
@@ -7573,18 +7575,18 @@
    28
   ],
   "index": 2,
-  "en": "+50 Attack Speed",
-  "cn": "+50 攻击速度",
-  "en_template": "+{s:value} Attack Speed",
-  "cn_template": "+{s:value} 攻击速度",
+  "en": "+125 Silence AoE",
+  "cn": "+125 沉默魔法范围",
+  "en_template": "+{s:bonus_radius} Silence AoE",
+  "cn_template": "+{s:bonus_radius} 沉默魔法范围",
   "values": {
-   "value": 50
+   "bonus_radius": 125
   },
   "resolved": true
  },
  {
-  "id": 6367,
-  "key": "special_bonus_unique_death_prophet_2",
+  "id": 698,
+  "key": "special_bonus_unique_death_prophet_5",
   "hero_id": 43,
   "hero_key": "npc_dota_hero_death_prophet",
   "tier": 2,
@@ -7596,12 +7598,12 @@
    28
   ],
   "index": 3,
-  "en": "-2.5s Crypt Swarm Cooldown",
-  "cn": "-2.5秒 地穴虫群冷却",
-  "en_template": "-{s:bonus_AbilityCooldown}s Crypt Swarm Cooldown",
-  "cn_template": "-{s:bonus_AbilityCooldown}秒 地穴虫群冷却",
+  "en": "-8s Spirit Siphon Replenish Time",
+  "cn": "-8秒 吸魂巫术充能",
+  "en_template": "-{s:bonus_AbilityChargeRestoreTime}s Spirit Siphon Replenish Time",
+  "cn_template": "-{s:bonus_AbilityChargeRestoreTime}秒 吸魂巫术充能",
   "values": {
-   "bonus_AbilityCooldown": 2.5
+   "bonus_AbilityChargeRestoreTime": 8
   },
   "resolved": true
  },
@@ -7629,8 +7631,8 @@
   "resolved": true
  },
  {
-  "id": 6628,
-  "key": "special_bonus_unique_death_prophet_3",
+  "id": 1284,
+  "key": "special_bonus_unique_death_prophet_crypt_swarm_damage",
   "hero_id": 43,
   "hero_key": "npc_dota_hero_death_prophet",
   "tier": 3,
@@ -7642,18 +7644,18 @@
    29
   ],
   "index": 5,
-  "en": "+30 Spirit Siphon Damage/Heal",
-  "cn": "+30 吸魂巫术伤害/治疗",
-  "en_template": "+{s:bonus_damage} Spirit Siphon Damage/Heal",
-  "cn_template": "+{s:bonus_damage} 吸魂巫术伤害/治疗",
+  "en": "+110 Crypt Swarm Damage",
+  "cn": "+110 地穴虫群伤害",
+  "en_template": "+{s:bonus_damage} Crypt Swarm Damage",
+  "cn_template": "+{s:bonus_damage} 地穴虫群伤害",
   "values": {
-   "bonus_damage": 30
+   "bonus_damage": 110
   },
   "resolved": true
  },
  {
-  "id": 698,
-  "key": "special_bonus_unique_death_prophet_5",
+  "id": 6805,
+  "key": "special_bonus_unique_death_prophet_4",
   "hero_id": 43,
   "hero_key": "npc_dota_hero_death_prophet",
   "tier": 4,
@@ -7665,18 +7667,16 @@
    30
   ],
   "index": 6,
-  "en": "-22s Spirit Siphon Replenish Time",
-  "cn": "-22秒 吸魂巫术充能",
-  "en_template": "-{s:bonus_AbilityChargeRestoreTime}s Spirit Siphon Replenish Time",
-  "cn_template": "-{s:bonus_AbilityChargeRestoreTime}秒 吸魂巫术充能",
-  "values": {
-   "bonus_AbilityChargeRestoreTime": 22
-  },
+  "en": "Unslowable During Exorcism",
+  "cn": "驱使恶灵期间不会减速",
+  "en_template": "Unslowable During Exorcism",
+  "cn_template": "驱使恶灵期间不会减速",
+  "values": {},
   "resolved": true
  },
  {
-  "id": 1810,
-  "key": "special_bonus_unique_death_prophet_exorcism_duration_on_kill",
+  "id": 6367,
+  "key": "special_bonus_unique_death_prophet_2",
   "hero_id": 43,
   "hero_key": "npc_dota_hero_death_prophet",
   "tier": 4,
@@ -7688,12 +7688,12 @@
    30
   ],
   "index": 7,
-  "en": "Deaths During Exorcism Extend Duration By +8s",
-  "cn": "驱使恶灵期间死亡延长+8秒持续时间",
-  "en_template": "Deaths During Exorcism Extend Duration By +{s:bonus_duration_increase_per_kill}s",
-  "cn_template": "驱使恶灵期间死亡延长+{s:bonus_duration_increase_per_kill}秒持续时间",
+  "en": "+1 Witchcraft Spirit",
+  "cn": "+1 巫术精研恶灵",
+  "en_template": "+{s:bonus_spirits} Witchcraft Spirit",
+  "cn_template": "+{s:bonus_spirits} 巫术精研恶灵",
   "values": {
-   "bonus_duration_increase_per_kill": 8
+   "bonus_spirits": 1
   },
   "resolved": true
  },
@@ -7711,12 +7711,12 @@
    27
   ],
   "index": 0,
-  "en": "+0.8s Phantom Strike Duration",
-  "cn": "+0.8秒 幻影突袭持续时间",
+  "en": "+0.5s Phantom Strike Duration",
+  "cn": "+0.5秒 幻影突袭持续时间",
   "en_template": "+{s:bonus_duration}s Phantom Strike Duration",
   "cn_template": "+{s:bonus_duration}秒 幻影突袭持续时间",
   "values": {
-   "bonus_duration": 0.8
+   "bonus_duration": 0.5
   },
   "resolved": true
  },
@@ -7734,12 +7734,12 @@
    27
   ],
   "index": 1,
-  "en": "-2s Stifling Dagger Cooldown",
-  "cn": "-2秒 窒碍短匕冷却",
+  "en": "-2.5s Stifling Dagger Cooldown",
+  "cn": "-2.5秒 窒碍短匕冷却",
   "en_template": "-{s:bonus_AbilityCooldown}s Stifling Dagger Cooldown",
   "cn_template": "-{s:bonus_AbilityCooldown}秒 窒碍短匕冷却",
   "values": {
-   "bonus_AbilityCooldown": 2
+   "bonus_AbilityCooldown": 2.5
   },
   "resolved": true
  },
@@ -7757,12 +7757,12 @@
    28
   ],
   "index": 2,
-  "en": "+20% Immaterial Evasion",
-  "cn": "+20% 飘忽不定闪避",
+  "en": "+15% Immaterial Evasion",
+  "cn": "+15% 飘忽不定闪避",
   "en_template": "+{s:bonus_evasion}% Immaterial Evasion",
   "cn_template": "+{s:bonus_evasion}% 飘忽不定闪避",
   "values": {
-   "bonus_evasion": 20
+   "bonus_evasion": 15
   },
   "resolved": true
  },
@@ -7780,12 +7780,12 @@
    28
   ],
   "index": 3,
-  "en": "+15% Stifling Dagger Damage",
-  "cn": "+15% 窒碍短匕伤害",
+  "en": "+20% Stifling Dagger Damage",
+  "cn": "+20% 窒碍短匕伤害",
   "en_template": "+{s:bonus_attack_factor}% Stifling Dagger Damage",
   "cn_template": "+{s:bonus_attack_factor}% 窒碍短匕伤害",
   "values": {
-   "bonus_attack_factor": 15
+   "bonus_attack_factor": 20
   },
   "resolved": true
  },
@@ -7903,8 +7903,8 @@
   "resolved": true
  },
  {
-  "id": 6859,
-  "key": "special_bonus_unique_pugna_6",
+  "id": 5959,
+  "key": "special_bonus_hp_200",
   "hero_id": 45,
   "hero_key": "npc_dota_hero_pugna",
   "tier": 1,
@@ -7916,12 +7916,12 @@
    27
   ],
   "index": 1,
-  "en": "+2 Nether Ward Health",
-  "cn": "+2 幽冥守卫生命",
-  "en_template": "+{s:bonus_attacks_to_destroy} Nether Ward Health",
-  "cn_template": "+{s:bonus_attacks_to_destroy} 幽冥守卫生命",
+  "en": "+200 Health",
+  "cn": "+200 生命",
+  "en_template": "+{s:value} Health",
+  "cn_template": "+{s:value} 生命",
   "values": {
-   "bonus_attacks_to_destroy": 2
+   "value": 200
   },
   "resolved": true
  },
@@ -7949,8 +7949,8 @@
   "resolved": true
  },
  {
-  "id": 5903,
-  "key": "special_bonus_hp_250",
+  "id": 6859,
+  "key": "special_bonus_unique_pugna_6",
   "hero_id": 45,
   "hero_key": "npc_dota_hero_pugna",
   "tier": 2,
@@ -7962,12 +7962,12 @@
    28
   ],
   "index": 3,
-  "en": "+250 Health",
-  "cn": "+250 生命",
-  "en_template": "+{s:value} Health",
-  "cn_template": "+{s:value} 生命",
+  "en": "-3s Life Drain Cooldown",
+  "cn": "-3秒 生命汲取冷却",
+  "en_template": "-{s:bonus_AbilityCooldown}s Life Drain Cooldown",
+  "cn_template": "-{s:bonus_AbilityCooldown}秒 生命汲取冷却",
   "values": {
-   "value": 250
+   "bonus_AbilityCooldown": 3
   },
   "resolved": true
  },
@@ -7985,12 +7985,12 @@
    29
   ],
   "index": 4,
-  "en": "+15% Life Drain Heal",
-  "cn": "+15% 生命汲取回复",
-  "en_template": "+{s:bonus_bonus_heal_pct}% Life Drain Heal",
-  "cn_template": "+{s:bonus_bonus_heal_pct}% 生命汲取回复",
+  "en": "+50 Life Drain Drain Per Second",
+  "cn": "+50 生命汲取每秒吸取",
+  "en_template": "+{s:bonus_life_drain} Life Drain Drain Per Second",
+  "cn_template": "+{s:bonus_life_drain} 生命汲取每秒吸取",
   "values": {
-   "bonus_bonus_heal_pct": 15
+   "bonus_life_drain": 50
   },
   "resolved": true
  },
@@ -8305,13 +8305,13 @@
    28
   ],
   "index": 2,
-  "en": "+20/40 Nethertoxin Min/Max Damage",
-  "cn": "+20/40 幽冥剧毒最低/最高伤害",
+  "en": "+20/50 Nethertoxin Min/Max Damage",
+  "cn": "+20/50 幽冥剧毒最低/最高伤害",
   "en_template": "+{s:bonus_min_damage}/{s:bonus_max_damage} Nethertoxin Min/Max Damage",
   "cn_template": "+{s:bonus_min_damage}/{s:bonus_max_damage} 幽冥剧毒最低/最高伤害",
   "values": {
    "bonus_min_damage": 20,
-   "bonus_max_damage": 40
+   "bonus_max_damage": 50
   },
   "resolved": true
  },
@@ -8607,16 +8607,18 @@
    30
   ],
   "index": 7,
-  "en": "Lucent Beam Hits An Additional Target",
-  "cn": "月光额外打击一个目标",
-  "en_template": "Lucent Beam Hits An Additional Target",
-  "cn_template": "月光额外打击一个目标",
-  "values": {},
+  "en": "Lucent Beam Hits 2 Additional Targets",
+  "cn": "月光额外击中2 目标",
+  "en_template": "Lucent Beam Hits {s:bonus_lucent_beam_additional_targets} Additional Targets",
+  "cn_template": "月光额外击中{s:bonus_lucent_beam_additional_targets} 目标",
+  "values": {
+   "bonus_lucent_beam_additional_targets": 2
+  },
   "resolved": true
  },
  {
-  "id": 5938,
-  "key": "special_bonus_attack_damage_15",
+  "id": 6159,
+  "key": "special_bonus_attack_damage_12",
   "hero_id": 49,
   "hero_key": "npc_dota_hero_dragon_knight",
   "tier": 1,
@@ -8628,12 +8630,12 @@
    27
   ],
   "index": 0,
-  "en": "+15 Damage",
-  "cn": "+15 攻击力",
+  "en": "+12 Damage",
+  "cn": "+12 攻击力",
   "en_template": "+{s:value} Damage",
   "cn_template": "+{s:value} 攻击力",
   "values": {
-   "value": 15
+   "value": 12
   },
   "resolved": true
  },
@@ -8674,12 +8676,12 @@
    28
   ],
   "index": 2,
-  "en": "+0.4s Dragon Tail Stun",
-  "cn": "+0.4秒 神龙摆尾眩晕",
+  "en": "+0.3s Dragon Tail Stun",
+  "cn": "+0.3秒 神龙摆尾眩晕",
   "en_template": "+{s:bonus_stun_duration}s Dragon Tail Stun",
   "cn_template": "+{s:bonus_stun_duration}秒 神龙摆尾眩晕",
   "values": {
-   "bonus_stun_duration": 0.4
+   "bonus_stun_duration": 0.3
   },
   "resolved": true
  },
@@ -8720,12 +8722,12 @@
    29
   ],
   "index": 4,
-  "en": "+150 Elder Dragon Form Attack Range",
-  "cn": "+150 古龙形态攻击距离",
+  "en": "+125 Elder Dragon Form Attack Range",
+  "cn": "+125 古龙形态攻击距离",
   "en_template": "+{s:bonus_bonus_attack_range} Elder Dragon Form Attack Range",
   "cn_template": "+{s:bonus_bonus_attack_range} 古龙形态攻击距离",
   "values": {
-   "bonus_bonus_attack_range": 150
+   "bonus_bonus_attack_range": 125
   },
   "resolved": true
  },
@@ -8743,12 +8745,12 @@
    29
   ],
   "index": 5,
-  "en": "+220 Breathe Fire Damage",
-  "cn": "+220 火焰气息伤害",
+  "en": "+180 Breathe Fire Damage",
+  "cn": "+180 火焰气息伤害",
   "en_template": "+{s:bonus_damage} Breathe Fire Damage",
   "cn_template": "+{s:bonus_damage} 火焰气息伤害",
   "values": {
-   "bonus_damage": 220
+   "bonus_damage": 180
   },
   "resolved": true
  },
@@ -8799,8 +8801,8 @@
   "resolved": true
  },
  {
-  "id": 1018,
-  "key": "special_bonus_unique_dazzle_poison_touch_attack_range_bonus",
+  "id": 6049,
+  "key": "special_bonus_unique_dazzle_1",
   "hero_id": 50,
   "hero_key": "npc_dota_hero_dazzle",
   "tier": 1,
@@ -8812,18 +8814,18 @@
    27
   ],
   "index": 0,
-  "en": "+200 Poison Touch Attack Range",
-  "cn": "+200 剧毒之触攻击距离",
-  "en_template": "+{s:bonus_attack_range_bonus} Poison Touch Attack Range",
-  "cn_template": "+{s:bonus_attack_range_bonus} 剧毒之触攻击距离",
+  "en": "+15% Poison Touch Slow",
+  "cn": "+15% 剧毒之触减速",
+  "en_template": "+{s:bonus_slow}% Poison Touch Slow",
+  "cn_template": "+{s:bonus_slow}% 剧毒之触减速",
   "values": {
-   "bonus_attack_range_bonus": 200
+   "bonus_slow": 15
   },
   "resolved": true
  },
  {
-  "id": 6926,
-  "key": "special_bonus_mp_regen_175",
+  "id": 8255,
+  "key": "special_bonus_unique_dazzle_shadow_wave_cast_range",
   "hero_id": 50,
   "hero_key": "npc_dota_hero_dazzle",
   "tier": 1,
@@ -8835,12 +8837,35 @@
    27
   ],
   "index": 1,
-  "en": "+1.75 Mana Regen",
-  "cn": "+1.75 魔法恢复",
-  "en_template": "+{s:value} Mana Regen",
-  "cn_template": "+{s:value} 魔法恢复",
+  "en": "+100 Shadow Wave Cast Range",
+  "cn": "+100 暗影波施法距离",
+  "en_template": "+{s:bonus_AbilityCastRange} Shadow Wave Cast Range",
+  "cn_template": "+{s:bonus_AbilityCastRange} 暗影波施法距离",
   "values": {
-   "value": 1.75
+   "bonus_AbilityCastRange": 100
+  },
+  "resolved": true
+ },
+ {
+  "id": 6528,
+  "key": "special_bonus_unique_dazzle_3",
+  "hero_id": 50,
+  "hero_key": "npc_dota_hero_dazzle",
+  "tier": 2,
+  "tier_source": "opendota",
+  "od_tier": 2,
+  "replaced": null,
+  "unlock_levels": [
+   15,
+   28
+  ],
+  "index": 2,
+  "en": "+50 Poison Touch DPS",
+  "cn": "+50 剧毒之触每秒伤害",
+  "en_template": "+{s:bonus_damage} Poison Touch DPS",
+  "cn_template": "+{s:bonus_damage} 剧毒之触每秒伤害",
+  "values": {
+   "bonus_damage": 50
   },
   "resolved": true
  },
@@ -8857,36 +8882,13 @@
    15,
    28
   ],
-  "index": 2,
+  "index": 3,
   "en": "+45 Shadow Wave Heal / Damage",
   "cn": "+45 暗影波治疗/伤害",
   "en_template": "+{s:bonus_damage} Shadow Wave Heal / Damage",
   "cn_template": "+{s:bonus_damage} 暗影波治疗/伤害",
   "values": {
    "bonus_damage": 45
-  },
-  "resolved": true
- },
- {
-  "id": 1613,
-  "key": "special_bonus_unique_dazzle_nothl_projection_duration",
-  "hero_id": 50,
-  "hero_key": "npc_dota_hero_dazzle",
-  "tier": 2,
-  "tier_source": "opendota",
-  "od_tier": 2,
-  "replaced": null,
-  "unlock_levels": [
-   15,
-   28
-  ],
-  "index": 3,
-  "en": "+5s Nothl Projection Duration",
-  "cn": "+5秒 虚无投影持续时间",
-  "en_template": "+{s:bonus_max_duration}s Nothl Projection Duration",
-  "cn_template": "+{s:bonus_max_duration}秒 虚无投影持续时间",
-  "values": {
-   "bonus_max_duration": 5
   },
   "resolved": true
  },
@@ -8914,8 +8916,8 @@
   "resolved": true
  },
  {
-  "id": 6528,
-  "key": "special_bonus_unique_dazzle_3",
+  "id": 1919,
+  "key": "special_bonus_unique_dazzle_nothl_projection_cooldown",
   "hero_id": 50,
   "hero_key": "npc_dota_hero_dazzle",
   "tier": 3,
@@ -8927,18 +8929,18 @@
    29
   ],
   "index": 5,
-  "en": "+75 Poison Touch DPS",
-  "cn": "+75 剧毒之触每秒伤害",
-  "en_template": "+{s:bonus_damage} Poison Touch DPS",
-  "cn_template": "+{s:bonus_damage} 剧毒之触每秒伤害",
+  "en": "-15s Nothl Projection Cooldown",
+  "cn": "-15秒 虚无投影冷却",
+  "en_template": "-{s:bonus_AbilityCooldown}s Nothl Projection Cooldown",
+  "cn_template": "-{s:bonus_AbilityCooldown}秒 虚无投影冷却",
   "values": {
-   "bonus_damage": 75
+   "bonus_AbilityCooldown": 15
   },
   "resolved": true
  },
  {
-  "id": 6049,
-  "key": "special_bonus_unique_dazzle_1",
+  "id": 1918,
+  "key": "special_bonus_unique_dazzle_poison_touch_undispellable",
   "hero_id": 50,
   "hero_key": "npc_dota_hero_dazzle",
   "tier": 4,
@@ -8950,18 +8952,16 @@
    30
   ],
   "index": 6,
-  "en": "+40% Poison Touch Slow",
-  "cn": "+40% 剧毒之触减速",
-  "en_template": "+{s:bonus_slow}% Poison Touch Slow",
-  "cn_template": "+{s:bonus_slow}% 剧毒之触减速",
-  "values": {
-   "bonus_slow": 40
-  },
+  "en": "Poison Touch Undispellable",
+  "cn": "剧毒之触不可驱散",
+  "en_template": "Poison Touch Undispellable",
+  "cn_template": "剧毒之触不可驱散",
+  "values": {},
   "resolved": true
  },
  {
-  "id": 6626,
-  "key": "special_bonus_unique_dazzle_4",
+  "id": 1934,
+  "key": "special_bonus_unique_dazzle_shallow_grave_duration",
   "hero_id": 50,
   "hero_key": "npc_dota_hero_dazzle",
   "tier": 4,
@@ -8973,18 +8973,18 @@
    30
   ],
   "index": 7,
-  "en": "+1 Weave Armor Reduction/Increase",
-  "cn": "+1 编织降低/提升护甲",
-  "en_template": "+{s:bonus_armor_change} Weave Armor Reduction/Increase",
-  "cn_template": "+{s:bonus_armor_change} 编织降低/提升护甲",
+  "en": "+1s Shallow Grave Duration",
+  "cn": "+1秒 薄葬持续时间",
+  "en_template": "+{s:bonus_duration}s Shallow Grave Duration",
+  "cn_template": "+{s:bonus_duration}秒 薄葬持续时间",
   "values": {
-   "bonus_armor_change": 1
+   "bonus_duration": 1
   },
   "resolved": true
  },
  {
-  "id": 7132,
-  "key": "special_bonus_mp_regen_150",
+  "id": 1925,
+  "key": "special_bonus_unique_clockwerk_battery_assault_duration",
   "hero_id": 51,
   "hero_key": "npc_dota_hero_rattletrap",
   "tier": 1,
@@ -8996,12 +8996,12 @@
    27
   ],
   "index": 0,
-  "en": "+1.5 Mana Regen",
-  "cn": "+1.5 魔法恢复",
-  "en_template": "+{s:value} Mana Regen",
-  "cn_template": "+{s:value} 魔法恢复",
+  "en": "+2.5s Battery Assault Duration",
+  "cn": "+2.5秒 弹幕冲击持续时间",
+  "en_template": "+{s:bonus_duration}s Battery Assault Duration",
+  "cn_template": "+{s:bonus_duration}秒 弹幕冲击持续时间",
   "values": {
-   "value": 1.5
+   "bonus_duration": 2.5
   },
   "resolved": true
  },
@@ -9257,8 +9257,8 @@
   "resolved": true
  },
  {
-  "id": 9418,
-  "key": "special_bonus_unique_leshrac_7",
+  "id": 6063,
+  "key": "special_bonus_unique_leshrac_1",
   "hero_id": 52,
   "hero_key": "npc_dota_hero_leshrac",
   "tier": 3,
@@ -9270,11 +9270,13 @@
    29
   ],
   "index": 4,
-  "en": "Diabolic Edict Hits An Additional Target",
-  "cn": "恶魔敕令额外击中一个目标",
-  "en_template": "Diabolic Edict Hits An Additional Target",
-  "cn_template": "恶魔敕令额外击中一个目标",
-  "values": {},
+  "en": "+10 Diabolic Edict Explosions",
+  "cn": "+10 恶魔敕令爆炸次数",
+  "en_template": "+{s:bonus_num_explosions} Diabolic Edict Explosions",
+  "cn_template": "+{s:bonus_num_explosions} 恶魔敕令爆炸次数",
+  "values": {
+   "bonus_num_explosions": 10
+  },
   "resolved": true
  },
  {
@@ -9301,8 +9303,8 @@
   "resolved": true
  },
  {
-  "id": 6063,
-  "key": "special_bonus_unique_leshrac_1",
+  "id": 9418,
+  "key": "special_bonus_unique_leshrac_7",
   "hero_id": 52,
   "hero_key": "npc_dota_hero_leshrac",
   "tier": 4,
@@ -9314,13 +9316,11 @@
    30
   ],
   "index": 6,
-  "en": "+20 Diabolic Edict Explosions",
-  "cn": "+20 恶魔敕令爆炸次数",
-  "en_template": "+{s:bonus_num_explosions} Diabolic Edict Explosions",
-  "cn_template": "+{s:bonus_num_explosions} 恶魔敕令爆炸次数",
-  "values": {
-   "bonus_num_explosions": 20
-  },
+  "en": "Diabolic Edict Hits An Additional Target",
+  "cn": "恶魔敕令额外击中一个目标",
+  "en_template": "Diabolic Edict Hits An Additional Target",
+  "cn_template": "恶魔敕令额外击中一个目标",
+  "values": {},
   "resolved": true
  },
  {
@@ -9359,9 +9359,9 @@
   ],
   "index": 0,
   "en": "-10s Nature's Call Cooldown",
-  "cn": "-10秒 自然的呼唤冷却",
+  "cn": "-10秒 自然感召冷却",
   "en_template": "-{s:bonus_AbilityCooldown}s Nature's Call Cooldown",
-  "cn_template": "-{s:bonus_AbilityCooldown}秒 自然的呼唤冷却",
+  "cn_template": "-{s:bonus_AbilityCooldown}秒 自然感召冷却",
   "values": {
    "bonus_AbilityCooldown": 10
   },
@@ -9381,12 +9381,12 @@
    27
   ],
   "index": 1,
-  "en": "+25 Wrath of Nature Base Damage",
-  "cn": "+25 自然之怒基础伤害",
+  "en": "+30 Wrath of Nature Base Damage",
+  "cn": "+30 自然之怒基础伤害",
   "en_template": "+{s:bonus_damage} Wrath of Nature Base Damage",
   "cn_template": "+{s:bonus_damage} 自然之怒基础伤害",
   "values": {
-   "bonus_damage": 25
+   "bonus_damage": 30
   },
   "resolved": true
  },
@@ -9405,17 +9405,17 @@
   ],
   "index": 2,
   "en": "+50 Treant Movement Speed",
-  "cn": "+50 自然的呼唤树人移速",
+  "cn": "+50 自然感召树人移速",
   "en_template": "+{s:bonus_treant_movespeed} Treant Movement Speed",
-  "cn_template": "+{s:bonus_treant_movespeed} 自然的呼唤树人移速",
+  "cn_template": "+{s:bonus_treant_movespeed} 自然感召树人移速",
   "values": {
    "bonus_treant_movespeed": 50
   },
   "resolved": true
  },
  {
-  "id": 1300,
-  "key": "special_bonus_unique_furion_teleportation_barrier",
+  "id": 5993,
+  "key": "special_bonus_hp_300",
   "hero_id": 53,
   "hero_key": "npc_dota_hero_furion",
   "tier": 2,
@@ -9427,12 +9427,12 @@
    28
   ],
   "index": 3,
-  "en": "+100 Teleportation Barrier",
-  "cn": "+100 传送护盾",
-  "en_template": "+{s:bonus_barrier} Teleportation Barrier",
-  "cn_template": "+{s:bonus_barrier} 传送护盾",
+  "en": "+300 Health",
+  "cn": "+300 生命",
+  "en_template": "+{s:value} Health",
+  "cn_template": "+{s:value} 生命",
   "values": {
-   "bonus_barrier": 100
+   "value": 300
   },
   "resolved": true
  },
@@ -9460,8 +9460,8 @@
   "resolved": true
  },
  {
-  "id": 6702,
-  "key": "special_bonus_unique_furion_4",
+  "id": 1920,
+  "key": "special_bonus_unique_furion_force_of_nature_treants",
   "hero_id": 53,
   "hero_key": "npc_dota_hero_furion",
   "tier": 3,
@@ -9473,12 +9473,12 @@
    29
   ],
   "index": 5,
-  "en": "+240 Sprout Damage",
-  "cn": "+240 发芽伤害",
-  "en_template": "+{s:bonus_sprout_damage} Sprout Damage",
-  "cn_template": "+{s:bonus_sprout_damage} 发芽伤害",
+  "en": "+2 Nature's Call Treants",
+  "cn": "+2 自然感召树人",
+  "en_template": "+{s:bonus_max_treants} Nature's Call Treants",
+  "cn_template": "+{s:bonus_max_treants} 自然感召树人",
   "values": {
-   "bonus_sprout_damage": 240
+   "bonus_max_treants": 2
   },
   "resolved": true
  },
@@ -9555,9 +9555,9 @@
   "hero_id": 54,
   "hero_key": "npc_dota_hero_life_stealer",
   "tier": 1,
-  "tier_source": "inferred",
-  "od_tier": null,
-  "replaced": "special_bonus_movement_speed_20",
+  "tier_source": "opendota",
+  "od_tier": 1,
+  "replaced": null,
   "unlock_levels": [
    10,
    27
@@ -9734,8 +9734,8 @@
   "resolved": true
  },
  {
-  "id": 420,
-  "key": "special_bonus_unique_dark_seer_5",
+  "id": 5931,
+  "key": "special_bonus_armor_4",
   "hero_id": 55,
   "hero_key": "npc_dota_hero_dark_seer",
   "tier": 1,
@@ -9747,12 +9747,12 @@
    27
   ],
   "index": 1,
-  "en": "+65 Ion Shell Radius",
-  "cn": "+65 离子外壳范围",
-  "en_template": "+{s:bonus_radius} Ion Shell Radius",
-  "cn_template": "+{s:bonus_radius} 离子外壳范围",
+  "en": "+4 Armor",
+  "cn": "+4 护甲",
+  "en_template": "+{s:value} Armor",
+  "cn_template": "+{s:value} 护甲",
   "values": {
-   "bonus_radius": 65
+   "value": 4
   },
   "resolved": true
  },
@@ -9770,12 +9770,12 @@
    28
   ],
   "index": 2,
-  "en": "+75 Vacuum AoE",
-  "cn": "+75 真空范围",
-  "en_template": "+{s:bonus_radius} Vacuum AoE",
-  "cn_template": "+{s:bonus_radius} 真空范围",
+  "en": "-4s Vacuum Cooldown",
+  "cn": "-4秒 真空冷却",
+  "en_template": "-{s:bonus_AbilityCooldown}s Vacuum Cooldown",
+  "cn_template": "-{s:bonus_AbilityCooldown}秒 真空冷却",
   "values": {
-   "bonus_radius": 75
+   "bonus_AbilityCooldown": 4
   },
   "resolved": true
  },
@@ -9964,8 +9964,8 @@
   "resolved": true
  },
  {
-  "id": 554,
-  "key": "special_bonus_unique_clinkz_9",
+  "id": 495,
+  "key": "special_bonus_unique_clinkz_8",
   "hero_id": 56,
   "hero_key": "npc_dota_hero_clinkz",
   "tier": 2,
@@ -9977,12 +9977,12 @@
    28
   ],
   "index": 3,
-  "en": "-10s Death Pact Charge Restore Time",
-  "cn": "-10秒 死亡契约充能",
-  "en_template": "-{s:bonus_AbilityChargeRestoreTime}s Death Pact Charge Restore Time",
-  "cn_template": "-{s:bonus_AbilityChargeRestoreTime}秒 死亡契约充能",
+  "en": "+300 Death Pact Bonus Health",
+  "cn": "+300 死亡契约额外生命",
+  "en_template": "+{s:bonus_health_gain} Death Pact Bonus Health",
+  "cn_template": "+{s:bonus_health_gain} 死亡契约额外生命",
   "values": {
-   "bonus_AbilityChargeRestoreTime": 10
+   "bonus_health_gain": 300
   },
   "resolved": true
  },
@@ -10010,8 +10010,8 @@
   "resolved": true
  },
  {
-  "id": 495,
-  "key": "special_bonus_unique_clinkz_8",
+  "id": 1923,
+  "key": "special_bonus_unique_clinkz_skeletons",
   "hero_id": 56,
   "hero_key": "npc_dota_hero_clinkz",
   "tier": 3,
@@ -10023,12 +10023,12 @@
    29
   ],
   "index": 5,
-  "en": "+400 Death Pact Bonus Health",
-  "cn": "+400 死亡契约额外生命",
-  "en_template": "+{s:bonus_health_gain} Death Pact Bonus Health",
-  "cn_template": "+{s:bonus_health_gain} 死亡契约额外生命",
+  "en": "+2 Skeleton Walk Skeletons",
+  "cn": "+2 骨隐步骷髅数量",
+  "en_template": "+{s:bonus_skeleton_count} Skeleton Walk Skeletons",
+  "cn_template": "+{s:bonus_skeleton_count} 骨隐步骷髅数量",
   "values": {
-   "bonus_health_gain": 400
+   "bonus_skeleton_count": 2
   },
   "resolved": true
  },
@@ -10389,13 +10389,13 @@
    29
   ],
   "index": 5,
-  "en": "+150 Health / +25 Damage for Enchantress and her units",
-  "cn": "魅惑魔女及其单位+150 生命/+25 攻击力",
+  "en": "+200 Health / +30 Damage for Enchantress and her units",
+  "cn": "魅惑魔女及其单位+200 生命/+30 攻击力",
   "en_template": "+{s:bonus_bonus_health} Health / +{s:bonus_bonus_damage} Damage for Enchantress and her units",
   "cn_template": "魅惑魔女及其单位+{s:bonus_bonus_health} 生命/+{s:bonus_bonus_damage} 攻击力",
   "values": {
-   "bonus_bonus_health": 150,
-   "bonus_bonus_damage": 25
+   "bonus_bonus_health": 200,
+   "bonus_bonus_damage": 30
   },
   "resolved": true
  },
@@ -10666,12 +10666,12 @@
    27
   ],
   "index": 1,
-  "en": "+10 Crippling Fear DPS",
-  "cn": "+10 伤残恐惧每秒伤害",
+  "en": "+15 Crippling Fear DPS",
+  "cn": "+15 伤残恐惧每秒伤害",
   "en_template": "+{s:bonus_dps} Crippling Fear DPS",
   "cn_template": "+{s:bonus_dps} 伤残恐惧每秒伤害",
   "values": {
-   "bonus_dps": 10
+   "bonus_dps": 15
   },
   "resolved": true
  },
@@ -10883,8 +10883,8 @@
   "resolved": true
  },
  {
-  "id": 1039,
-  "key": "special_bonus_unique_broodmother_7",
+  "id": 6362,
+  "key": "special_bonus_unique_broodmother_4",
   "hero_id": 61,
   "hero_key": "npc_dota_hero_broodmother",
   "tier": 2,
@@ -10896,12 +10896,12 @@
    28
   ],
   "index": 3,
-  "en": "+175 Spiderlings Health",
-  "cn": "+175 小蜘蛛生命",
-  "en_template": "+{s:bonus_hp_bonus} Spiderlings Health",
-  "cn_template": "+{s:bonus_hp_bonus} 小蜘蛛生命",
+  "en": "+15% Incapacitating Bite Slow/Miss Chance",
+  "cn": "+15% 麻痹之咬减速/落空",
+  "en_template": "+{s:bonus_miss_chance}% Incapacitating Bite Slow/Miss Chance",
+  "cn_template": "+{s:bonus_miss_chance}% 麻痹之咬减速/落空",
   "values": {
-   "bonus_hp_bonus": 175
+   "bonus_miss_chance": 15
   },
   "resolved": true
  },
@@ -10929,8 +10929,8 @@
   "resolved": true
  },
  {
-  "id": 6362,
-  "key": "special_bonus_unique_broodmother_4",
+  "id": 1039,
+  "key": "special_bonus_unique_broodmother_7",
   "hero_id": 61,
   "hero_key": "npc_dota_hero_broodmother",
   "tier": 3,
@@ -10942,12 +10942,12 @@
    29
   ],
   "index": 5,
-  "en": "+20% Incapacitating Bite Slow/Miss Chance",
-  "cn": "+20% 麻痹之咬减速/落空",
-  "en_template": "+{s:bonus_miss_chance}% Incapacitating Bite Slow/Miss Chance",
-  "cn_template": "+{s:bonus_miss_chance}% 麻痹之咬减速/落空",
+  "en": "+350 Spiderlings Health",
+  "cn": "+350 小蜘蛛生命",
+  "en_template": "+{s:bonus_hp_bonus} Spiderlings Health",
+  "cn_template": "+{s:bonus_hp_bonus} 小蜘蛛生命",
   "values": {
-   "bonus_miss_chance": 20
+   "bonus_hp_bonus": 350
   },
   "resolved": true
  },
@@ -11057,12 +11057,12 @@
    28
   ],
   "index": 2,
-  "en": "-30% Damage Taken in Shadow Walk",
-  "cn": "-30% 暗影步期间承受伤害",
+  "en": "-20% Damage Taken in Shadow Walk",
+  "cn": "-20% 暗影步期间承受伤害",
   "en_template": "-{s:bonus_damage_reduction_pct}% Damage Taken in Shadow Walk",
   "cn_template": "-{s:bonus_damage_reduction_pct}% 暗影步期间承受伤害",
   "values": {
-   "bonus_damage_reduction_pct": 30
+   "bonus_damage_reduction_pct": 20
   },
   "resolved": true
  },
@@ -11094,21 +11094,21 @@
   "key": "special_bonus_unique_bounty_hunter_2",
   "hero_id": 62,
   "hero_key": "npc_dota_hero_bounty_hunter",
-  "tier": 4,
+  "tier": 3,
   "tier_source": "opendota",
-  "od_tier": 4,
+  "od_tier": 3,
   "replaced": null,
   "unlock_levels": [
-   25,
-   30
+   20,
+   29
   ],
   "index": 4,
-  "en": "+190 Shuriken Toss Damage",
-  "cn": "+190 投掷飞镖伤害",
+  "en": "+160 Shuriken Toss Damage",
+  "cn": "+160 投掷飞镖伤害",
   "en_template": "+{s:bonus_bonus_damage} Shuriken Toss Damage",
   "cn_template": "+{s:bonus_bonus_damage} 投掷飞镖伤害",
   "values": {
-   "bonus_bonus_damage": 190
+   "bonus_bonus_damage": 160
   },
   "resolved": true
  },
@@ -11140,13 +11140,13 @@
   "key": "special_bonus_unique_bounty_hunter_8",
   "hero_id": 62,
   "hero_key": "npc_dota_hero_bounty_hunter",
-  "tier": 3,
+  "tier": 4,
   "tier_source": "opendota",
-  "od_tier": 3,
+  "od_tier": 4,
   "replaced": null,
   "unlock_levels": [
-   20,
-   29
+   25,
+   30
   ],
   "index": 6,
   "en": "Track Grants Shared Vision",
@@ -11201,8 +11201,8 @@
   "resolved": true
  },
  {
-  "id": 6115,
-  "key": "special_bonus_strength_7",
+  "id": 1929,
+  "key": "special_bonus_unique_weaver_threads_of_fate_damage",
   "hero_id": 63,
   "hero_key": "npc_dota_hero_weaver",
   "tier": 1,
@@ -11214,12 +11214,12 @@
    27
   ],
   "index": 1,
-  "en": "+7 Strength",
-  "cn": "+7 力量",
-  "en_template": "+{s:value} Strength",
-  "cn_template": "+{s:value} 力量",
+  "en": "+5% Threads of Fate Damage Per Thread",
+  "cn": "+5% 命运之线每根伤害",
+  "en_template": "+{s:bonus_damage_per_thread_hero}% Threads of Fate Damage Per Thread",
+  "cn_template": "+{s:bonus_damage_per_thread_hero}% 命运之线每根伤害",
   "values": {
-   "value": 7
+   "bonus_damage_per_thread_hero": 5
   },
   "resolved": true
  },
@@ -11260,12 +11260,12 @@
    28
   ],
   "index": 3,
-  "en": "+2 Swarm Attacks to Kill",
-  "cn": "+2 虫群可被攻击次数",
-  "en_template": "+{s:bonus_destroy_attacks} Swarm Attacks to Kill",
-  "cn_template": "+{s:bonus_destroy_attacks} 虫群可被攻击次数",
+  "en": "+1 Swarm Pip Health",
+  "cn": "+1 虫群生命格数",
+  "en_template": "+{s:bonus_destroy_attacks} Swarm Pip Health",
+  "cn_template": "+{s:bonus_destroy_attacks} 虫群生命格数",
   "values": {
-   "bonus_destroy_attacks": 2
+   "bonus_destroy_attacks": 1
   },
   "resolved": true
  },
@@ -11628,12 +11628,12 @@
    28
   ],
   "index": 3,
-  "en": "+0.75% Sticky Napalm Movement Slow",
-  "cn": "+0.75% 粘性燃油减速",
-  "en_template": "+{s:bonus_movement_speed_pct}% Sticky Napalm Movement Slow",
-  "cn_template": "+{s:bonus_movement_speed_pct}% 粘性燃油减速",
+  "en": "+2% Sticky Napalm Movement Slow Per Stack",
+  "cn": "+2% 粘性燃油每层减速",
+  "en_template": "+{s:bonus_movement_speed_pct}% Sticky Napalm Movement Slow Per Stack",
+  "cn_template": "+{s:bonus_movement_speed_pct}% 粘性燃油每层减速",
   "values": {
-   "bonus_movement_speed_pct": 0.75
+   "bonus_movement_speed_pct": 2
   },
   "resolved": true
  },
@@ -11718,12 +11718,12 @@
    30
   ],
   "index": 7,
-  "en": "Flamebreak applies 4 Sticky Napalm Stacks",
-  "cn": "烈焰破击施加4层粘性燃油",
+  "en": "Flamebreak applies 3 Sticky Napalm Stacks",
+  "cn": "烈焰破击施加3层粘性燃油",
   "en_template": "Flamebreak applies {s:bonus_napalm_stacks} Sticky Napalm Stacks",
   "cn_template": "烈焰破击施加{s:bonus_napalm_stacks}层粘性燃油",
   "values": {
-   "bonus_napalm_stacks": 4
+   "bonus_napalm_stacks": 3
   },
   "resolved": true
  },
@@ -11764,10 +11764,10 @@
    27
   ],
   "index": 1,
-  "en": "+25% Zealot Health/Damage",
-  "cn": "+25% 狂热者生命值/攻击力",
-  "en_template": "+{s:bonus_damage}% Zealot Health/Damage",
-  "cn_template": "+{s:bonus_damage}% 狂热者生命值/攻击力",
+  "en": "Anointed Zealot gains +25% Health/Damage",
+  "cn": "祝圣狂热者获得+25%生命/攻击力",
+  "en_template": "Anointed Zealot gains +{s:bonus_damage}% Health/Damage",
+  "cn_template": "祝圣狂热者获得+{s:bonus_damage}%生命/攻击力",
   "values": {
    "bonus_damage": 25
   },
@@ -11787,10 +11787,10 @@
    28
   ],
   "index": 2,
-  "en": "+12% Holy Persuasion Damage",
-  "cn": "+12% 神圣劝化伤害",
-  "en_template": "+{s:bonus_damage_bonus}% Holy Persuasion Damage",
-  "cn_template": "+{s:bonus_damage_bonus}% 神圣劝化伤害",
+  "en": "+12% Zealot Controlled Unit Damage/Spell Amp",
+  "cn": "+12% 狂热者控制单位攻击力/技能增强",
+  "en_template": "+{s:bonus_damage_bonus}% Zealot Controlled Unit Damage/Spell Amp",
+  "cn_template": "+{s:bonus_damage_bonus}% 狂热者控制单位攻击力/技能增强",
   "values": {
    "bonus_damage_bonus": 12
   },
@@ -11856,10 +11856,10 @@
    29
   ],
   "index": 5,
-  "en": "+1300 Holy Persuasion Minimum Health",
-  "cn": "+1300 神圣劝化最低生命",
-  "en_template": "+{s:bonus_health_min} Holy Persuasion Minimum Health",
-  "cn_template": "+{s:bonus_health_min} 神圣劝化最低生命",
+  "en": "+1300 Zealot Controlled Unit Minimum Health",
+  "cn": "+1300 狂热者控制单位最低生命",
+  "en_template": "+{s:bonus_health_min} Zealot Controlled Unit Minimum Health",
+  "cn_template": "+{s:bonus_health_min} 狂热者控制单位最低生命",
   "values": {
    "bonus_health_min": 1300
   },
@@ -11944,12 +11944,12 @@
    27
   ],
   "index": 1,
-  "en": "+12 Desolate Damage",
-  "cn": "+12 荒芜伤害",
+  "en": "+10 Desolate Damage",
+  "cn": "+10 荒芜伤害",
   "en_template": "+{s:bonus_bonus_damage} Desolate Damage",
   "cn_template": "+{s:bonus_bonus_damage} 荒芜伤害",
   "values": {
-   "bonus_bonus_damage": 12
+   "bonus_bonus_damage": 10
   },
   "resolved": true
  },
@@ -11967,12 +11967,12 @@
    28
   ],
   "index": 2,
-  "en": "+1s Shadow Step Duration",
-  "cn": "+1秒 如影随形持续时间",
+  "en": "+0.75s Shadow Step Duration",
+  "cn": "+0.75秒 如影随形持续时间",
   "en_template": "+{s:bonus_duration}s Shadow Step Duration",
   "cn_template": "+{s:bonus_duration}秒 如影随形持续时间",
   "values": {
-   "bonus_duration": 1
+   "bonus_duration": 0.75
   },
   "resolved": true
  },
@@ -12005,9 +12005,9 @@
   "hero_id": 67,
   "hero_key": "npc_dota_hero_spectre",
   "tier": 3,
-  "tier_source": "inferred",
-  "od_tier": null,
-  "replaced": "special_bonus_hp_325",
+  "tier_source": "opendota",
+  "od_tier": 3,
+  "replaced": null,
   "unlock_levels": [
    20,
    29
@@ -12036,12 +12036,12 @@
    29
   ],
   "index": 5,
-  "en": "+15% Spectral Dagger Slow/Bonus",
-  "cn": "+15% 幽鬼之刃减速/加速",
+  "en": "+12% Spectral Dagger Slow/Bonus",
+  "cn": "+12% 幽鬼之刃减速/加速",
   "en_template": "+{s:bonus_bonus_movespeed}% Spectral Dagger Slow/Bonus",
   "cn_template": "+{s:bonus_bonus_movespeed}% 幽鬼之刃减速/加速",
   "values": {
-   "bonus_bonus_movespeed": 15
+   "bonus_bonus_movespeed": 12
   },
   "resolved": true
  },
@@ -12115,8 +12115,8 @@
   "resolved": true
  },
  {
-  "id": 1819,
-  "key": "special_bonus_unique_ancient_apparition_cold_feet_dps",
+  "id": 1820,
+  "key": "special_bonus_unique_ancient_apparition_cold_feet_distance",
   "hero_id": 68,
   "hero_key": "npc_dota_hero_ancient_apparition",
   "tier": 1,
@@ -12128,18 +12128,18 @@
    27
   ],
   "index": 1,
-  "en": "+30 Cold Feet Damage Per Second",
-  "cn": "+30 寒霜之足每秒伤害",
-  "en_template": "+{s:bonus_damage_per_second} Cold Feet Damage Per Second",
-  "cn_template": "+{s:bonus_damage_per_second} 寒霜之足每秒伤害",
+  "en": "+150 Cold Feet Break Distance",
+  "cn": "+150 寒霜之足失效距离",
+  "en_template": "+{s:bonus_break_distance} Cold Feet Break Distance",
+  "cn_template": "+{s:bonus_break_distance} 寒霜之足失效距离",
   "values": {
-   "bonus_damage_per_second": 30
+   "bonus_break_distance": 150
   },
   "resolved": true
  },
  {
-  "id": 6352,
-  "key": "special_bonus_unique_ancient_apparition_3",
+  "id": 1904,
+  "key": "special_bonus_unique_ancient_apparition_bone_chill",
   "hero_id": 68,
   "hero_key": "npc_dota_hero_ancient_apparition",
   "tier": 2,
@@ -12151,18 +12151,18 @@
    28
   ],
   "index": 2,
-  "en": "-2s Ice Vortex Cooldown",
-  "cn": "-2秒 冰霜漩涡冷却",
-  "en_template": "-{s:bonus_AbilityCooldown}s Ice Vortex Cooldown",
-  "cn_template": "-{s:bonus_AbilityCooldown}秒 冰霜漩涡冷却",
+  "en": "Bone Chill Slows by 2%",
+  "cn": "刺骨严寒减速2%",
+  "en_template": "Bone Chill Slows by {s:bonus_movement_slow_pct}%",
+  "cn_template": "刺骨严寒减速{s:bonus_movement_slow_pct}%",
   "values": {
-   "bonus_AbilityCooldown": 2
+   "bonus_movement_slow_pct": 2
   },
   "resolved": true
  },
  {
-  "id": 1820,
-  "key": "special_bonus_unique_ancient_apparition_cold_feet_distance",
+  "id": 6291,
+  "key": "special_bonus_unique_ancient_apparition_2",
   "hero_id": 68,
   "hero_key": "npc_dota_hero_ancient_apparition",
   "tier": 2,
@@ -12174,12 +12174,12 @@
    28
   ],
   "index": 3,
-  "en": "+250 Cold Feet Break Distance",
-  "cn": "+250 寒霜之足失效距离",
-  "en_template": "+{s:bonus_break_distance} Cold Feet Break Distance",
-  "cn_template": "+{s:bonus_break_distance} 寒霜之足失效距离",
+  "en": "+65 Chilling Touch Damage",
+  "cn": "+65 极寒之触伤害",
+  "en_template": "+{s:bonus_damage} Chilling Touch Damage",
+  "cn_template": "+{s:bonus_damage} 极寒之触伤害",
   "values": {
-   "bonus_break_distance": 250
+   "bonus_damage": 65
   },
   "resolved": true
  },
@@ -12207,8 +12207,8 @@
   "resolved": true
  },
  {
-  "id": 6291,
-  "key": "special_bonus_unique_ancient_apparition_2",
+  "id": 6352,
+  "key": "special_bonus_unique_ancient_apparition_3",
   "hero_id": 68,
   "hero_key": "npc_dota_hero_ancient_apparition",
   "tier": 3,
@@ -12220,13 +12220,11 @@
    29
   ],
   "index": 5,
-  "en": "+100 Chilling Touch Damage",
-  "cn": "+100 极寒之触伤害",
-  "en_template": "+{s:bonus_damage} Chilling Touch Damage",
-  "cn_template": "+{s:bonus_damage} 极寒之触伤害",
-  "values": {
-   "bonus_damage": 100
-  },
+  "en": "Cold Feet Leashes",
+  "cn": "寒霜之足束缚目标",
+  "en_template": "Cold Feet Leashes",
+  "cn_template": "寒霜之足束缚目标",
+  "values": {},
   "resolved": true
  },
  {
@@ -12281,9 +12279,9 @@
   "hero_id": 69,
   "hero_key": "npc_dota_hero_doom_bringer",
   "tier": 1,
-  "tier_source": "inferred",
-  "od_tier": null,
-  "replaced": "special_bonus_unique_doom_3",
+  "tier_source": "opendota",
+  "od_tier": 1,
+  "replaced": null,
   "unlock_levels": [
    10,
    27
@@ -12349,13 +12347,13 @@
   "key": "special_bonus_unique_doom_1",
   "hero_id": 69,
   "hero_key": "npc_dota_hero_doom_bringer",
-  "tier": 3,
+  "tier": 2,
   "tier_source": "opendota",
-  "od_tier": 3,
+  "od_tier": 2,
   "replaced": null,
   "unlock_levels": [
-   20,
-   29
+   15,
+   28
   ],
   "index": 3,
   "en": "+1.5% Infernal Blade Max HP As Damage",
@@ -12395,13 +12393,13 @@
   "key": "special_bonus_attack_damage_66",
   "hero_id": 69,
   "hero_key": "npc_dota_hero_doom_bringer",
-  "tier": 2,
+  "tier": 3,
   "tier_source": "opendota",
-  "od_tier": 2,
+  "od_tier": 3,
   "replaced": null,
   "unlock_levels": [
-   15,
-   28
+   20,
+   29
   ],
   "index": 5,
   "en": "+66 Damage",
@@ -12448,11 +12446,13 @@
    30
   ],
   "index": 7,
-  "en": "Permanent Scorched Earth",
-  "cn": "永久焦土",
-  "en_template": "Permanent Scorched Earth",
-  "cn_template": "永久焦土",
-  "values": {},
+  "en": "Permanent Scorched Earth with 66 Damage",
+  "cn": "永久焦土，66伤害",
+  "en_template": "Permanent Scorched Earth with {s:bonus_damage_per_second_talent_tooltip} Damage",
+  "cn_template": "永久焦土，{s:bonus_damage_per_second_talent_tooltip}伤害",
+  "values": {
+   "bonus_damage_per_second_talent_tooltip": 66
+  },
   "resolved": true
  },
  {
@@ -12722,12 +12722,12 @@
    28
   ],
   "index": 3,
-  "en": "+60 Charge of Darkness Bonus Speed",
-  "cn": "+60 暗影冲刺移速加成",
+  "en": "+50 Charge of Darkness Bonus Speed",
+  "cn": "+50 暗影冲刺移速加成",
   "en_template": "+{s:bonus_movement_speed} Charge of Darkness Bonus Speed",
   "cn_template": "+{s:bonus_movement_speed} 暗影冲刺移速加成",
   "values": {
-   "bonus_movement_speed": 60
+   "bonus_movement_speed": 50
   },
   "resolved": true
  },
@@ -12848,8 +12848,8 @@
   "resolved": true
  },
  {
-  "id": 5902,
-  "key": "special_bonus_hp_150",
+  "id": 6034,
+  "key": "special_bonus_hp_175",
   "hero_id": 72,
   "hero_key": "npc_dota_hero_gyrocopter",
   "tier": 1,
@@ -12861,12 +12861,12 @@
    27
   ],
   "index": 1,
-  "en": "+150 Health",
-  "cn": "+150 生命",
+  "en": "+175 Health",
+  "cn": "+175 生命",
   "en_template": "+{s:value} Health",
   "cn_template": "+{s:value} 生命",
   "values": {
-   "value": 150
+   "value": 175
   },
   "resolved": true
  },
@@ -12894,8 +12894,8 @@
   "resolved": true
  },
  {
-  "id": 1012,
-  "key": "special_bonus_unique_gyrocopter_flak_cannon_bonus_damage",
+  "id": 6654,
+  "key": "special_bonus_unique_gyrocopter_5",
   "hero_id": 72,
   "hero_key": "npc_dota_hero_gyrocopter",
   "tier": 2,
@@ -12907,12 +12907,12 @@
    28
   ],
   "index": 3,
-  "en": "+25 Flak Cannon Damage",
-  "cn": "+25 高射火炮攻击力",
-  "en_template": "+{s:bonus_bonus_damage} Flak Cannon Damage",
-  "cn_template": "+{s:bonus_bonus_damage} 高射火炮攻击力",
+  "en": "-10s Call Down Cooldown",
+  "cn": "-10秒 召唤飞弹冷却",
+  "en_template": "-{s:bonus_AbilityCooldown}s Call Down Cooldown",
+  "cn_template": "-{s:bonus_AbilityCooldown}秒 召唤飞弹冷却",
   "values": {
-   "bonus_bonus_damage": 25
+   "bonus_AbilityCooldown": 10
   },
   "resolved": true
  },
@@ -12986,8 +12986,8 @@
   "resolved": true
  },
  {
-  "id": 6654,
-  "key": "special_bonus_unique_gyrocopter_5",
+  "id": 6653,
+  "key": "special_bonus_unique_gyrocopter_4",
   "hero_id": 72,
   "hero_key": "npc_dota_hero_gyrocopter",
   "tier": 4,
@@ -12999,12 +12999,12 @@
    30
   ],
   "index": 7,
-  "en": "-40s Call Down Cooldown",
-  "cn": "-40秒 召唤飞弹冷却",
-  "en_template": "-{s:bonus_AbilityCooldown}s Call Down Cooldown",
-  "cn_template": "-{s:bonus_AbilityCooldown}秒 召唤飞弹冷却",
+  "en": "2x Afterburner Movespeed",
+  "cn": "2倍 加力燃烧器移速",
+  "en_template": "{s:bonus_bonus_movement_speed_per_hit}x Afterburner Movespeed",
+  "cn_template": "{s:bonus_bonus_movement_speed_per_hit}倍 加力燃烧器移速",
   "values": {
-   "bonus_AbilityCooldown": 40
+   "bonus_bonus_movement_speed_per_hit": 2
   },
   "resolved": true
  },
@@ -13013,13 +13013,13 @@
   "key": "special_bonus_unique_alchemist_weaponry_power",
   "hero_id": 73,
   "hero_key": "npc_dota_hero_alchemist",
-  "tier": 2,
+  "tier": 1,
   "tier_source": "opendota",
-  "od_tier": 2,
+  "od_tier": 1,
   "replaced": null,
   "unlock_levels": [
-   15,
-   28
+   10,
+   27
   ],
   "index": 0,
   "en": "+1% Corrosive Weaponry Slow / Damage Reduction Per Stack",
@@ -13059,13 +13059,13 @@
   "key": "special_bonus_unique_alchemist_5",
   "hero_id": 73,
   "hero_key": "npc_dota_hero_alchemist",
-  "tier": 1,
+  "tier": 2,
   "tier_source": "opendota",
-  "od_tier": 1,
+  "od_tier": 2,
   "replaced": null,
   "unlock_levels": [
-   10,
-   27
+   15,
+   28
   ],
   "index": 2,
   "en": "+1 Acid Spray Armor Reduction",
@@ -13206,12 +13206,12 @@
    27
   ],
   "index": 0,
-  "en": "+50 Ice Wall DPS",
-  "cn": "+50 寒冰之墙每秒伤害",
+  "en": "+40 Ice Wall DPS",
+  "cn": "+40 寒冰之墙每秒伤害",
   "en_template": "+{s:bonus_damage_per_second} Ice Wall DPS",
   "cn_template": "+{s:bonus_damage_per_second} 寒冰之墙每秒伤害",
   "values": {
-   "bonus_damage_per_second": 50
+   "bonus_damage_per_second": 40
   },
   "resolved": true
  },
@@ -13285,8 +13285,8 @@
   "resolved": true
  },
  {
-  "id": 5762,
-  "key": "special_bonus_unique_invoker_additional_chaos_meteors",
+  "id": 724,
+  "key": "special_bonus_unique_invoker_13",
   "hero_id": 74,
   "hero_key": "npc_dota_hero_invoker",
   "tier": 3,
@@ -13298,12 +13298,12 @@
    29
   ],
   "index": 4,
-  "en": "+2 Chaos Meteors",
-  "cn": "+2 混沌陨石",
-  "en_template": "+{s:bonus_meteor_count} Chaos Meteors",
-  "cn_template": "+{s:bonus_meteor_count} 混沌陨石",
+  "en": "2x Quas/Wex/Exort Active Bonuses",
+  "cn": "2倍 冰/雷/火活跃效果",
+  "en_template": "{s:bonus_move_speed_per_instance}x Quas/Wex/Exort Active Bonuses",
+  "cn_template": "{s:bonus_move_speed_per_instance}倍 冰/雷/火活跃效果",
   "values": {
-   "bonus_meteor_count": 2
+   "bonus_move_speed_per_instance": 2
   },
   "resolved": true
  },
@@ -13313,9 +13313,9 @@
   "hero_id": 74,
   "hero_key": "npc_dota_hero_invoker",
   "tier": 3,
-  "tier_source": "inferred",
-  "od_tier": null,
-  "replaced": "special_bonus_unique_invoker_orb_levels",
+  "tier_source": "opendota",
+  "od_tier": 3,
+  "replaced": null,
   "unlock_levels": [
    20,
    29
@@ -13350,8 +13350,8 @@
   "resolved": true
  },
  {
-  "id": 724,
-  "key": "special_bonus_unique_invoker_13",
+  "id": 5762,
+  "key": "special_bonus_unique_invoker_additional_chaos_meteors",
   "hero_id": 74,
   "hero_key": "npc_dota_hero_invoker",
   "tier": 4,
@@ -13363,12 +13363,12 @@
    30
   ],
   "index": 7,
-  "en": "2x Quas/Wex/Exort Active Bonuses",
-  "cn": "2倍 冰/雷/火活跃效果",
-  "en_template": "{s:bonus_move_speed_per_instance}x Quas/Wex/Exort Active Bonuses",
-  "cn_template": "{s:bonus_move_speed_per_instance}倍 冰/雷/火活跃效果",
+  "en": "+2 Chaos Meteors",
+  "cn": "+2 混沌陨石",
+  "en_template": "+{s:bonus_meteor_count} Chaos Meteors",
+  "cn_template": "+{s:bonus_meteor_count} 混沌陨石",
   "values": {
-   "bonus_move_speed_per_instance": 2
+   "bonus_meteor_count": 2
   },
   "resolved": true
  },
@@ -13663,12 +13663,12 @@
    29
   ],
   "index": 4,
-  "en": "-10s Objurgation Cooldown",
-  "cn": "-10秒 责难冷却",
+  "en": "-7s Objurgation Cooldown",
+  "cn": "-7秒 责难冷却",
   "en_template": "-{s:bonus_AbilityCooldown}s Objurgation Cooldown",
   "cn_template": "-{s:bonus_AbilityCooldown}秒 责难冷却",
   "values": {
-   "bonus_AbilityCooldown": 10
+   "bonus_AbilityCooldown": 7
   },
   "resolved": true
  },
@@ -13870,12 +13870,12 @@
    29
   ],
   "index": 5,
-  "en": "+25% Feral Impulse Damage",
-  "cn": "+25% 野性驱使攻击力",
-  "en_template": "+{s:bonus_bonus_damage}% Feral Impulse Damage",
-  "cn_template": "+{s:bonus_bonus_damage}% 野性驱使攻击力",
+  "en": "+2% Pack Hunter Bonus Damage Per Stack",
+  "cn": "+2% 狼群猎手每层额外伤害",
+  "en_template": "+{s:bonus_bonus_damage}% Pack Hunter Bonus Damage Per Stack",
+  "cn_template": "+{s:bonus_bonus_damage}% 狼群猎手每层额外伤害",
   "values": {
-   "bonus_bonus_damage": 25
+   "bonus_bonus_damage": 2
   },
   "resolved": true
  },
@@ -13937,12 +13937,12 @@
    27
   ],
   "index": 0,
-  "en": "+13 Brewlings Base Damage",
-  "cn": "+13 元素战士基础攻击力",
+  "en": "+10 Brewlings Base Damage",
+  "cn": "+10 元素战士基础攻击力",
   "en_template": "+{s:bonus_bonus_damage} Brewlings Base Damage",
   "cn_template": "+{s:bonus_bonus_damage} 元素战士基础攻击力",
   "values": {
-   "bonus_bonus_damage": 13
+   "bonus_bonus_damage": 10
   },
   "resolved": true
  },
@@ -14158,9 +14158,9 @@
   "hero_id": 79,
   "hero_key": "npc_dota_hero_shadow_demon",
   "tier": 2,
-  "tier_source": "inferred",
-  "od_tier": null,
-  "replaced": "special_bonus_movement_speed_25",
+  "tier_source": "opendota",
+  "od_tier": 2,
+  "replaced": null,
   "unlock_levels": [
    15,
    28
@@ -14655,8 +14655,8 @@
   "resolved": true
  },
  {
-  "id": 6115,
-  "key": "special_bonus_strength_7",
+  "id": 6048,
+  "key": "special_bonus_strength_6",
   "hero_id": 82,
   "hero_key": "npc_dota_hero_meepo",
   "tier": 1,
@@ -14668,12 +14668,12 @@
    27
   ],
   "index": 0,
-  "en": "+7 Strength",
-  "cn": "+7 力量",
+  "en": "+6 Strength",
+  "cn": "+6 力量",
   "en_template": "+{s:value} Strength",
   "cn_template": "+{s:value} 力量",
   "values": {
-   "value": 7
+   "value": 6
   },
   "resolved": true
  },
@@ -14682,13 +14682,13 @@
   "key": "special_bonus_unique_meepo_3",
   "hero_id": 82,
   "hero_key": "npc_dota_hero_meepo",
-  "tier": 2,
+  "tier": 1,
   "tier_source": "opendota",
-  "od_tier": 2,
+  "od_tier": 1,
   "replaced": null,
   "unlock_levels": [
-   15,
-   28
+   10,
+   27
   ],
   "index": 1,
   "en": "-1.5s Earthbind Cooldown",
@@ -14728,13 +14728,13 @@
   "key": "special_bonus_unique_meepo_2",
   "hero_id": 82,
   "hero_key": "npc_dota_hero_meepo",
-  "tier": 1,
+  "tier": 2,
   "tier_source": "opendota",
-  "od_tier": 1,
+  "od_tier": 2,
   "replaced": null,
   "unlock_levels": [
-   10,
-   27
+   15,
+   28
   ],
   "index": 3,
   "en": "+40 Poof Damage",
@@ -14988,12 +14988,12 @@
    30
   ],
   "index": 6,
-  "en": "-3s Leech Seed Cooldown",
-  "cn": "-3秒 寄生种子冷却",
+  "en": "-5s Leech Seed Cooldown",
+  "cn": "-5秒 寄生种子冷却",
   "en_template": "-{s:bonus_AbilityCooldown}s Leech Seed Cooldown",
   "cn_template": "-{s:bonus_AbilityCooldown}秒 寄生种子冷却",
   "values": {
-   "bonus_AbilityCooldown": 3
+   "bonus_AbilityCooldown": 5
   },
   "resolved": true
  },
@@ -15057,12 +15057,12 @@
    27
   ],
   "index": 1,
-  "en": "+2/0.01 Dumb Luck Mana/Mana Regen Per Strength",
-  "cn": "+2/0.01 傻福力量提供魔法/魔法恢复",
+  "en": "+3/0.01 Dumb Luck Mana/Mana Regen Per Strength",
+  "cn": "+3/0.01 傻福力量提供魔法/魔法恢复",
   "en_template": "+{s:bonus_mana_per_str}/{s:bonus_mana_regen_per_str} Dumb Luck Mana/Mana Regen Per Strength",
   "cn_template": "+{s:bonus_mana_per_str}/{s:bonus_mana_regen_per_str} 傻福力量提供魔法/魔法恢复",
   "values": {
-   "bonus_mana_per_str": 2,
+   "bonus_mana_per_str": 3,
    "bonus_mana_regen_per_str": 0.01
   },
   "resolved": true
@@ -15115,8 +15115,8 @@
   "resolved": true
  },
  {
-  "id": 6708,
-  "key": "special_bonus_strength_30",
+  "id": 5984,
+  "key": "special_bonus_strength_25",
   "hero_id": 84,
   "hero_key": "npc_dota_hero_ogre_magi",
   "tier": 3,
@@ -15128,12 +15128,12 @@
    29
   ],
   "index": 4,
-  "en": "+30 Strength",
-  "cn": "+30 力量",
+  "en": "+25 Strength",
+  "cn": "+25 力量",
   "en_template": "+{s:value} Strength",
   "cn_template": "+{s:value} 力量",
   "values": {
-   "value": 30
+   "value": 25
   },
   "resolved": true
  },
@@ -15151,12 +15151,12 @@
    29
   ],
   "index": 5,
-  "en": "+175 Fireblast Damage",
-  "cn": "+175 火焰爆轰伤害",
+  "en": "+125 Fireblast Damage",
+  "cn": "+125 火焰爆轰伤害",
   "en_template": "+{s:bonus_fireblast_damage} Fireblast Damage",
   "cn_template": "+{s:bonus_fireblast_damage} 火焰爆轰伤害",
   "values": {
-   "bonus_fireblast_damage": 175
+   "bonus_fireblast_damage": 125
   },
   "resolved": true
  },
@@ -15335,10 +15335,10 @@
    29
   ],
   "index": 5,
-  "en": "+4 Tombstone Attacks to Destroy",
-  "cn": "+4 墓碑可攻击次数",
-  "en_template": "+{s:bonus_hits_to_destroy_tooltip} Tombstone Attacks to Destroy",
-  "cn_template": "+{s:bonus_hits_to_destroy_tooltip} 墓碑可攻击次数",
+  "en": "+4 Tombstone Pip Health",
+  "cn": "+4 墓碑生命格数",
+  "en_template": "+{s:bonus_hits_to_destroy_tooltip} Tombstone Pip Health",
+  "cn_template": "+{s:bonus_hits_to_destroy_tooltip} 墓碑生命格数",
   "values": {
    "bonus_hits_to_destroy_tooltip": 4
   },
@@ -15563,12 +15563,12 @@
    30
   ],
   "index": 7,
-  "en": "+40% Spell Amp For Stolen Spells",
-  "cn": "窃取的技能+40% 技能增强",
+  "en": "+30% Spell Amp For Stolen Spells",
+  "cn": "窃取的技能+30% 技能增强",
   "en_template": "+{s:bonus_spell_amp_percent}% Spell Amp For Stolen Spells",
   "cn_template": "窃取的技能+{s:bonus_spell_amp_percent}% 技能增强",
   "values": {
-   "bonus_spell_amp_percent": 40
+   "bonus_spell_amp_percent": 30
   },
   "resolved": true
  },
@@ -15840,12 +15840,12 @@
    28
   ],
   "index": 3,
-  "en": "-3s Mind Flare Cooldown",
-  "cn": "-3秒 神智爆裂冷却",
+  "en": "-2s Mind Flare Cooldown",
+  "cn": "-2秒 神智爆裂冷却",
   "en_template": "-{s:bonus_AbilityCooldown}s Mind Flare Cooldown",
   "cn_template": "-{s:bonus_AbilityCooldown}秒 神智爆裂冷却",
   "values": {
-   "bonus_AbilityCooldown": 3
+   "bonus_AbilityCooldown": 2
   },
   "resolved": true
  },
@@ -15896,8 +15896,8 @@
   "resolved": true
  },
  {
-  "id": 6130,
-  "key": "special_bonus_unique_nyx",
+  "id": 1905,
+  "key": "special_bonus_unique_nyx_assassin_scarab_metabolism",
   "hero_id": 88,
   "hero_key": "npc_dota_hero_nyx_assassin",
   "tier": 4,
@@ -15909,12 +15909,12 @@
    30
   ],
   "index": 6,
-  "en": "600 Mind Flare Radius",
-  "cn": "600 范围型神智爆裂",
-  "en_template": "{s:bonus_aoe} Mind Flare Radius",
-  "cn_template": "{s:bonus_aoe} 范围型神智爆裂",
+  "en": "Permanent 2x Scarab Metabolism",
+  "cn": "永久2倍圣甲虫代谢",
+  "en_template": "Permanent {s:bonus_multiplier}x Scarab Metabolism",
+  "cn_template": "永久{s:bonus_multiplier}倍圣甲虫代谢",
   "values": {
-   "bonus_aoe": 600
+   "bonus_multiplier": 2
   },
   "resolved": true
  },
@@ -16009,8 +16009,8 @@
   "resolved": true
  },
  {
-  "id": 6701,
-  "key": "special_bonus_unique_naga_siren_3",
+  "id": 1938,
+  "key": "special_bonus_unique_naga_siren_eelskin_evasion",
   "hero_id": 89,
   "hero_key": "npc_dota_hero_naga_siren",
   "tier": 2,
@@ -16022,12 +16022,12 @@
    28
   ],
   "index": 3,
-  "en": "-75% Mirror Image Illusion Damage Taken",
-  "cn": "-75% 镜像承受伤害",
-  "en_template": "-{s:bonus_incoming_damage}% Mirror Image Illusion Damage Taken",
-  "cn_template": "-{s:bonus_incoming_damage}% 镜像承受伤害",
+  "en": "+3% Eelskin Evasion Per Naga",
+  "cn": "+3% 每个娜迦提供鳗鱼皮闪避",
+  "en_template": "+{s:bonus_evasion_per_naga}% Eelskin Evasion Per Naga",
+  "cn_template": "+{s:bonus_evasion_per_naga}% 每个娜迦提供鳗鱼皮闪避",
   "values": {
-   "bonus_incoming_damage": 75
+   "bonus_evasion_per_naga": 3
   },
   "resolved": true
  },
@@ -16055,8 +16055,8 @@
   "resolved": true
  },
  {
-  "id": 6205,
-  "key": "special_bonus_unique_naga_siren",
+  "id": 761,
+  "key": "special_bonus_unique_naga_siren_6",
   "hero_id": 89,
   "hero_key": "npc_dota_hero_naga_siren",
   "tier": 3,
@@ -16068,18 +16068,18 @@
    29
   ],
   "index": 5,
-  "en": "+1 Mirror Image Illusion",
-  "cn": "+1 镜像幻象",
-  "en_template": "+{s:bonus_images_count} Mirror Image Illusion",
-  "cn_template": "+{s:bonus_images_count} 镜像幻象",
+  "en": "-6s Mirror Image Cooldown",
+  "cn": "-6秒 镜像冷却",
+  "en_template": "-{s:bonus_AbilityCooldown}s Mirror Image Cooldown",
+  "cn_template": "-{s:bonus_AbilityCooldown}秒 镜像冷却",
   "values": {
-   "bonus_images_count": 1
+   "bonus_AbilityCooldown": 6
   },
   "resolved": true
  },
  {
-  "id": 761,
-  "key": "special_bonus_unique_naga_siren_6",
+  "id": 6205,
+  "key": "special_bonus_unique_naga_siren",
   "hero_id": 89,
   "hero_key": "npc_dota_hero_naga_siren",
   "tier": 4,
@@ -16091,12 +16091,12 @@
    30
   ],
   "index": 6,
-  "en": "-10s Mirror Image Cooldown",
-  "cn": "-10秒 镜像冷却",
-  "en_template": "-{s:bonus_AbilityCooldown}s Mirror Image Cooldown",
-  "cn_template": "-{s:bonus_AbilityCooldown}秒 镜像冷却",
+  "en": "+1 Mirror Image Illusion",
+  "cn": "+1 镜像幻象",
+  "en_template": "+{s:bonus_images_count} Mirror Image Illusion",
+  "cn_template": "+{s:bonus_images_count} 镜像幻象",
   "values": {
-   "bonus_AbilityCooldown": 10
+   "bonus_images_count": 1
   },
   "resolved": true
  },
@@ -16252,12 +16252,12 @@
    29
   ],
   "index": 5,
-  "en": "+10% Solar Bind Magic Resistance Reduction",
-  "cn": "+10% 炎阳之缚降低魔抗",
+  "en": "+8% Solar Bind Magic Resistance Reduction",
+  "cn": "+8% 炎阳之缚降低魔抗",
   "en_template": "+{s:bonus_magic_resistance}% Solar Bind Magic Resistance Reduction",
   "cn_template": "+{s:bonus_magic_resistance}% 炎阳之缚降低魔抗",
   "values": {
-   "bonus_magic_resistance": 10
+   "bonus_magic_resistance": 8
   },
   "resolved": true
  },
@@ -16296,12 +16296,12 @@
    30
   ],
   "index": 7,
-  "en": "+200 Illuminate Damage",
-  "cn": "+200 冲击波伤害",
+  "en": "+175 Illuminate Damage",
+  "cn": "+175 冲击波伤害",
   "en_template": "+{s:bonus_total_damage} Illuminate Damage",
   "cn_template": "+{s:bonus_total_damage} 冲击波伤害",
   "values": {
-   "bonus_total_damage": 200
+   "bonus_total_damage": 175
   },
   "resolved": true
  },
@@ -16319,12 +16319,12 @@
    27
   ],
   "index": 0,
-  "en": "+1.5s Overcharge Duration",
-  "cn": "+1.5秒 过载持续时间",
+  "en": "+1s Overcharge Duration",
+  "cn": "+1秒 过载持续时间",
   "en_template": "+{s:bonus_duration}s Overcharge Duration",
   "cn_template": "+{s:bonus_duration}秒 过载持续时间",
   "values": {
-   "bonus_duration": 1.5
+   "bonus_duration": 1
   },
   "resolved": true
  },
@@ -16770,13 +16770,13 @@
   "key": "special_bonus_unique_slark_4",
   "hero_id": 93,
   "hero_key": "npc_dota_hero_slark",
-  "tier": 4,
+  "tier": 3,
   "tier_source": "opendota",
-  "od_tier": 4,
+  "od_tier": 3,
   "replaced": null,
   "unlock_levels": [
-   25,
-   30
+   20,
+   29
   ],
   "index": 4,
   "en": "+20s Essence Shift Duration",
@@ -16825,12 +16825,12 @@
    30
   ],
   "index": 6,
-  "en": "+1.5s Shadow Dance Duration",
-  "cn": "+1.5秒 暗影之舞持续时间",
+  "en": "+1.25s Shadow Dance Duration",
+  "cn": "+1.25秒 暗影之舞持续时间",
   "en_template": "+{s:bonus_duration}s Shadow Dance Duration",
   "cn_template": "+{s:bonus_duration}秒 暗影之舞持续时间",
   "values": {
-   "bonus_duration": 1.5
+   "bonus_duration": 1.25
   },
   "resolved": true
  },
@@ -16839,13 +16839,13 @@
   "key": "special_bonus_unique_slark_5",
   "hero_id": 93,
   "hero_key": "npc_dota_hero_slark",
-  "tier": 3,
+  "tier": 4,
   "tier_source": "opendota",
-  "od_tier": 3,
+  "od_tier": 4,
   "replaced": null,
   "unlock_levels": [
-   20,
-   29
+   25,
+   30
   ],
   "index": 7,
   "en": "+1 Agility gain/stolen per Essence Shift Stack",
@@ -16858,8 +16858,8 @@
   "resolved": true
  },
  {
-  "id": 1561,
-  "key": "special_bonus_unique_medusa_gorgons_grasp_radius",
+  "id": 1906,
+  "key": "special_bonus_unique_medusa_gorgons_grasp_duration",
   "hero_id": 94,
   "hero_key": "npc_dota_hero_medusa",
   "tier": 1,
@@ -16871,12 +16871,12 @@
    27
   ],
   "index": 0,
-  "en": "+20% Gorgon's Grasp Radius",
-  "cn": "+20% 罗网箭阵范围",
-  "en_template": "+{s:bonus_radius}% Gorgon's Grasp Radius",
-  "cn_template": "+{s:bonus_radius}% 罗网箭阵范围",
+  "en": "+0.4s Gorgon's Grasp Duration",
+  "cn": "+0.4秒 罗网箭阵持续时间",
+  "en_template": "+{s:bonus_duration}s Gorgon's Grasp Duration",
+  "cn_template": "+{s:bonus_duration}秒 罗网箭阵持续时间",
   "values": {
-   "bonus_radius": 20
+   "bonus_duration": 0.4
   },
   "resolved": true
  },
@@ -16904,8 +16904,8 @@
   "resolved": true
  },
  {
-  "id": 1574,
-  "key": "special_bonus_unique_medusa_gorgons_grasp_volleys",
+  "id": 1561,
+  "key": "special_bonus_unique_medusa_gorgons_grasp_radius",
   "hero_id": 94,
   "hero_key": "npc_dota_hero_medusa",
   "tier": 2,
@@ -16917,12 +16917,12 @@
    28
   ],
   "index": 2,
-  "en": "+1 Gorgon's Grasp Volley",
-  "cn": "+1 罗网箭阵",
-  "en_template": "+{s:bonus_volley_count} Gorgon's Grasp Volley",
-  "cn_template": "+{s:bonus_volley_count} 罗网箭阵",
+  "en": "+50 Gorgon's Grasp Initial Radius",
+  "cn": "+50 罗网箭阵初始范围",
+  "en_template": "+{s:bonus_radius} Gorgon's Grasp Initial Radius",
+  "cn_template": "+{s:bonus_radius} 罗网箭阵初始范围",
   "values": {
-   "bonus_volley_count": 1
+   "bonus_radius": 50
   },
   "resolved": true
  },
@@ -17009,12 +17009,12 @@
    30
   ],
   "index": 6,
-  "en": "+2.5s Stone Gaze Duration",
-  "cn": "+2.5秒 石化凝视持续时间",
+  "en": "+3s Stone Gaze Duration",
+  "cn": "+3秒 石化凝视持续时间",
   "en_template": "+{s:bonus_duration}s Stone Gaze Duration",
   "cn_template": "+{s:bonus_duration}秒 石化凝视持续时间",
   "values": {
-   "bonus_duration": 2.5
+   "bonus_duration": 3
   },
   "resolved": true
  },
@@ -17220,25 +17220,25 @@
   "resolved": true
  },
  {
-  "id": 5909,
-  "key": "special_bonus_hp_regen_4",
+  "id": 1956,
+  "key": "special_bonus_hp_regen_4_5",
   "hero_id": 96,
   "hero_key": "npc_dota_hero_centaur",
   "tier": 1,
-  "tier_source": "opendota",
-  "od_tier": 1,
-  "replaced": null,
+  "tier_source": "inferred",
+  "od_tier": null,
+  "replaced": "special_bonus_hp_regen_4",
   "unlock_levels": [
    10,
    27
   ],
   "index": 0,
-  "en": "+4 Health Regen",
-  "cn": "+4 生命恢复",
+  "en": "+4.5 Health Regen",
+  "cn": "+4.5 生命恢复",
   "en_template": "+{s:value} Health Regen",
   "cn_template": "+{s:value} 生命恢复",
   "values": {
-   "value": 4
+   "value": 4.5
   },
   "resolved": true
  },
@@ -17302,12 +17302,12 @@
    28
   ],
   "index": 3,
-  "en": "+30% Double Edge Strength Damage",
-  "cn": "+30% 双刃剑力量伤害",
+  "en": "+25% Double Edge Strength Damage",
+  "cn": "+25% 双刃剑力量伤害",
   "en_template": "+{s:bonus_strength_damage}% Double Edge Strength Damage",
   "cn_template": "+{s:bonus_strength_damage}% 双刃剑力量伤害",
   "values": {
-   "bonus_strength_damage": 30
+   "bonus_strength_damage": 25
   },
   "resolved": true
  },
@@ -17348,12 +17348,12 @@
    29
   ],
   "index": 5,
-  "en": "-25s Stampede Cooldown",
-  "cn": "-25秒 奔袭冲撞冷却",
+  "en": "-30s Stampede Cooldown",
+  "cn": "-30秒 奔袭冲撞冷却",
   "en_template": "-{s:bonus_AbilityCooldown}s Stampede Cooldown",
   "cn_template": "-{s:bonus_AbilityCooldown}秒 奔袭冲撞冷却",
   "values": {
-   "bonus_AbilityCooldown": 25
+   "bonus_AbilityCooldown": 30
   },
   "resolved": true
  },
@@ -17736,12 +17736,12 @@
    30
   ],
   "index": 6,
-  "en": "+75 Whirling Death Tree Bonus Damage",
-  "cn": "+75 死亡旋风树倒额外伤害",
+  "en": "+65 Whirling Death Tree Bonus Damage",
+  "cn": "+65 死亡旋风树倒额外伤害",
   "en_template": "+{s:bonus_tree_damage_scale} Whirling Death Tree Bonus Damage",
   "cn_template": "+{s:bonus_tree_damage_scale} 死亡旋风树倒额外伤害",
   "values": {
-   "bonus_tree_damage_scale": 75
+   "bonus_tree_damage_scale": 65
   },
   "resolved": true
  },
@@ -17921,12 +17921,12 @@
    30
   ],
   "index": 6,
-  "en": "-30 Bristleback Damage Threshold",
-  "cn": "-30 钢毛后背伤害临界值",
+  "en": "-35 Bristleback Damage Threshold",
+  "cn": "-35 钢毛后背伤害临界值",
   "en_template": "-{s:bonus_quill_release_threshold} Bristleback Damage Threshold",
   "cn_template": "-{s:bonus_quill_release_threshold} 钢毛后背伤害临界值",
   "values": {
-   "bonus_quill_release_threshold": 30
+   "bonus_quill_release_threshold": 35
   },
   "resolved": true
  },
@@ -18139,8 +18139,8 @@
   "resolved": true
  },
  {
-  "id": 7132,
-  "key": "special_bonus_mp_regen_150",
+  "id": 1927,
+  "key": "special_bonus_unique_skywrath_scion_shield_barrier",
   "hero_id": 101,
   "hero_key": "npc_dota_hero_skywrath_mage",
   "tier": 1,
@@ -18152,12 +18152,12 @@
    27
   ],
   "index": 0,
-  "en": "+1.5 Mana Regen",
-  "cn": "+1.5 魔法恢复",
-  "en_template": "+{s:value} Mana Regen",
-  "cn_template": "+{s:value} 魔法恢复",
+  "en": "+5 Shield Of The Scion Barrier",
+  "cn": "+5 天裔之盾护盾",
+  "en_template": "+{s:bonus_damage_barrier} Shield Of The Scion Barrier",
+  "cn_template": "+{s:bonus_damage_barrier} 天裔之盾护盾",
   "values": {
-   "value": 1.5
+   "bonus_damage_barrier": 5
   },
   "resolved": true
  },
@@ -18198,12 +18198,12 @@
    28
   ],
   "index": 2,
-  "en": "-6s Ancient Seal Cooldown",
-  "cn": "-6秒 上古封印冷却",
+  "en": "-5s Ancient Seal Cooldown",
+  "cn": "-5秒 上古封印冷却",
   "en_template": "-{s:bonus_AbilityCooldown}s Ancient Seal Cooldown",
   "cn_template": "-{s:bonus_AbilityCooldown}秒 上古封印冷却",
   "values": {
-   "bonus_AbilityCooldown": 6
+   "bonus_AbilityCooldown": 5
   },
   "resolved": true
  },
@@ -18221,12 +18221,12 @@
    28
   ],
   "index": 3,
-  "en": "+20% Concussive Shot Slow",
-  "cn": "+20% 震荡光弹减速",
+  "en": "+25% Concussive Shot Slow",
+  "cn": "+25% 震荡光弹减速",
   "en_template": "+{s:bonus_movement_speed_pct}% Concussive Shot Slow",
   "cn_template": "+{s:bonus_movement_speed_pct}% 震荡光弹减速",
   "values": {
-   "bonus_movement_speed_pct": 20
+   "bonus_movement_speed_pct": 25
   },
   "resolved": true
  },
@@ -18265,12 +18265,12 @@
    29
   ],
   "index": 5,
-  "en": "+10% Ancient Seal Increased Magic Damage",
-  "cn": "+10% 上古封印加深魔法伤害",
+  "en": "+8% Ancient Seal Increased Magic Damage",
+  "cn": "+8% 上古封印加深魔法伤害",
   "en_template": "+{s:bonus_resist_debuff}% Ancient Seal Increased Magic Damage",
   "cn_template": "+{s:bonus_resist_debuff}% 上古封印加深魔法伤害",
   "values": {
-   "bonus_resist_debuff": 10
+   "bonus_resist_debuff": 8
   },
   "resolved": true
  },
@@ -18311,12 +18311,12 @@
    30
   ],
   "index": 7,
-  "en": "+400 Mystic Flare Damage",
-  "cn": "+400 神秘之耀伤害",
+  "en": "+350 Mystic Flare Damage",
+  "cn": "+350 神秘之耀伤害",
   "en_template": "+{s:bonus_damage} Mystic Flare Damage",
   "cn_template": "+{s:bonus_damage} 神秘之耀伤害",
   "values": {
-   "bonus_damage": 400
+   "bonus_damage": 350
   },
   "resolved": true
  },
@@ -18334,12 +18334,12 @@
    27
   ],
   "index": 0,
-  "en": "+30 Curse of Avernus DPS",
-  "cn": "+30 魔霭诅咒每秒伤害",
+  "en": "+20 Curse of Avernus DPS",
+  "cn": "+20 魔霭诅咒每秒伤害",
   "en_template": "+{s:bonus_curse_dps} Curse of Avernus DPS",
   "cn_template": "+{s:bonus_curse_dps} 魔霭诅咒每秒伤害",
   "values": {
-   "bonus_curse_dps": 30
+   "bonus_curse_dps": 20
   },
   "resolved": true
  },
@@ -18357,12 +18357,35 @@
    27
   ],
   "index": 1,
-  "en": "Aphotic Shield provides +8 HP Regen",
-  "cn": "无光之盾提供+8 生命恢复",
-  "en_template": "Aphotic Shield provides +{s:bonus_regen} HP Regen",
-  "cn_template": "无光之盾提供+{s:bonus_regen} 生命恢复",
+  "en": "+125 Mist Coil Cast Range",
+  "cn": "+125 迷雾缠绕施法距离",
+  "en_template": "+{s:bonus_AbilityCastRange} Mist Coil Cast Range",
+  "cn_template": "+{s:bonus_AbilityCastRange} 迷雾缠绕施法距离",
   "values": {
-   "bonus_regen": 8
+   "bonus_AbilityCastRange": 125
+  },
+  "resolved": true
+ },
+ {
+  "id": 972,
+  "key": "special_bonus_unique_abaddon_6",
+  "hero_id": 102,
+  "hero_key": "npc_dota_hero_abaddon",
+  "tier": 2,
+  "tier_source": "opendota",
+  "od_tier": 2,
+  "replaced": null,
+  "unlock_levels": [
+   15,
+   28
+  ],
+  "index": 2,
+  "en": "+10% Withering Mist Health Restoration Reduction",
+  "cn": "+10% 凋零迷雾降低生命回复",
+  "en_template": "+{s:bonus_min_heal_reduction_pct}% Withering Mist Health Restoration Reduction",
+  "cn_template": "+{s:bonus_min_heal_reduction_pct}% 凋零迷雾降低生命回复",
+  "values": {
+   "bonus_min_heal_reduction_pct": 10
   },
   "resolved": true
  },
@@ -18379,36 +18402,13 @@
    15,
    28
   ],
-  "index": 2,
+  "index": 3,
   "en": "-10s Borrowed Time Cooldown",
   "cn": "-10秒 回光返照冷却",
   "en_template": "-{s:bonus_AbilityCooldown}s Borrowed Time Cooldown",
   "cn_template": "-{s:bonus_AbilityCooldown}秒 回光返照冷却",
   "values": {
    "bonus_AbilityCooldown": 10
-  },
-  "resolved": true
- },
- {
-  "id": 6601,
-  "key": "special_bonus_unique_abaddon_2",
-  "hero_id": 102,
-  "hero_key": "npc_dota_hero_abaddon",
-  "tier": 2,
-  "tier_source": "opendota",
-  "od_tier": 2,
-  "replaced": null,
-  "unlock_levels": [
-   15,
-   28
-  ],
-  "index": 3,
-  "en": "+35 Mist Coil Damage / Heal",
-  "cn": "+35 迷雾缠绕伤害/治疗",
-  "en_template": "+{s:bonus_damage_heal} Mist Coil Damage / Heal",
-  "cn_template": "+{s:bonus_damage_heal} 迷雾缠绕伤害/治疗",
-  "values": {
-   "bonus_damage_heal": 35
   },
   "resolved": true
  },
@@ -18436,8 +18436,8 @@
   "resolved": true
  },
  {
-  "id": 8251,
-  "key": "special_bonus_unique_abaddon_immolation",
+  "id": 7335,
+  "key": "special_bonus_unique_abaddon_4",
   "hero_id": 102,
   "hero_key": "npc_dota_hero_abaddon",
   "tier": 3,
@@ -18449,12 +18449,12 @@
    29
   ],
   "index": 5,
-  "en": "100 Borrowed Time Immolation DPS",
-  "cn": "100 回光返照献祭每秒伤害",
-  "en_template": "{s:bonus_immolate_damage} Borrowed Time Immolation DPS",
-  "cn_template": "{s:bonus_immolate_damage} 回光返照献祭每秒伤害",
+  "en": "+2s Borrowed Time Duration",
+  "cn": "+2秒 回光返照持续时间",
+  "en_template": "+{s:bonus_duration}s Borrowed Time Duration",
+  "cn_template": "+{s:bonus_duration}秒 回光返照持续时间",
   "values": {
-   "bonus_immolate_damage": 100
+   "bonus_duration": 2
   },
   "resolved": true
  },
@@ -18472,18 +18472,18 @@
    30
   ],
   "index": 6,
-  "en": "+65 Curse of Avernus Attack Speed Bonus",
-  "cn": "+65 魔霭诅咒攻速加成",
+  "en": "+50 Curse of Avernus Attack Speed Bonus",
+  "cn": "+50 魔霭诅咒攻速加成",
   "en_template": "+{s:bonus_curse_attack_speed} Curse of Avernus Attack Speed Bonus",
   "cn_template": "+{s:bonus_curse_attack_speed} 魔霭诅咒攻速加成",
   "values": {
-   "bonus_curse_attack_speed": 65
+   "bonus_curse_attack_speed": 50
   },
   "resolved": true
  },
  {
-  "id": 7335,
-  "key": "special_bonus_unique_abaddon_4",
+  "id": 6601,
+  "key": "special_bonus_unique_abaddon_2",
   "hero_id": 102,
   "hero_key": "npc_dota_hero_abaddon",
   "tier": 4,
@@ -18495,18 +18495,18 @@
    30
   ],
   "index": 7,
-  "en": "350 AoE Mist Coil",
-  "cn": "350 范围型迷雾缠绕",
-  "en_template": "{s:bonus_effect_radius} AoE Mist Coil",
-  "cn_template": "{s:bonus_effect_radius} 范围型迷雾缠绕",
+  "en": "2 Aphotic Shield Charges",
+  "cn": "2 无光之盾能量点数",
+  "en_template": "{s:bonus_AbilityCharges} Aphotic Shield Charges",
+  "cn_template": "{s:bonus_AbilityCharges} 无光之盾能量点数",
   "values": {
-   "bonus_effect_radius": 350
+   "bonus_AbilityCharges": 2
   },
   "resolved": true
  },
  {
-  "id": 917,
-  "key": "special_bonus_unique_elder_titan_bonus_spirit_speed",
+  "id": 7200,
+  "key": "special_bonus_cleave_40",
   "hero_id": 103,
   "hero_key": "npc_dota_hero_elder_titan",
   "tier": 1,
@@ -18518,18 +18518,18 @@
    27
   ],
   "index": 0,
-  "en": "+2.5% Astral Spirit Bonus Move Speed Per Hero",
-  "cn": "+2.5% 灵体游魂触碰英雄移速",
-  "en_template": "+{s:bonus_move_pct_heroes}% Astral Spirit Bonus Move Speed Per Hero",
-  "cn_template": "+{s:bonus_move_pct_heroes}% 灵体游魂触碰英雄移速",
+  "en": "+40% Cleave",
+  "cn": "+40% 分裂",
+  "en_template": "+{s:value}% Cleave",
+  "cn_template": "+{s:value}% 分裂",
   "values": {
-   "bonus_move_pct_heroes": 2.5
+   "value": 40
   },
   "resolved": true
  },
  {
-  "id": 7350,
-  "key": "special_bonus_unique_elder_titan_4",
+  "id": 6378,
+  "key": "special_bonus_unique_elder_titan_2",
   "hero_id": 103,
   "hero_key": "npc_dota_hero_elder_titan",
   "tier": 1,
@@ -18541,18 +18541,18 @@
    27
   ],
   "index": 1,
-  "en": "+150 Echo Stomp Wake Damage",
-  "cn": "+150 回音重踏唤醒伤害",
-  "en_template": "+{s:bonus_wake_damage_limit} Echo Stomp Wake Damage",
-  "cn_template": "+{s:bonus_wake_damage_limit} 回音重踏唤醒伤害",
+  "en": "+65 Echo Stomp Damage",
+  "cn": "+65 回音重踏伤害",
+  "en_template": "+{s:bonus_stomp_damage} Echo Stomp Damage",
+  "cn_template": "+{s:bonus_stomp_damage} 回音重踏伤害",
   "values": {
-   "bonus_wake_damage_limit": 150
+   "bonus_stomp_damage": 65
   },
   "resolved": true
  },
  {
-  "id": 6378,
-  "key": "special_bonus_unique_elder_titan_2",
+  "id": 917,
+  "key": "special_bonus_unique_elder_titan_bonus_spirit_speed",
   "hero_id": 103,
   "hero_key": "npc_dota_hero_elder_titan",
   "tier": 2,
@@ -18564,18 +18564,18 @@
    28
   ],
   "index": 2,
-  "en": "+75 Echo Stomp Damage",
-  "cn": "+75 回音重踏伤害",
-  "en_template": "+{s:bonus_stomp_damage} Echo Stomp Damage",
-  "cn_template": "+{s:bonus_stomp_damage} 回音重踏伤害",
+  "en": "+3.5% Astral Spirit Bonus Move Speed Per Hero",
+  "cn": "+3.5% 灵体游魂触碰英雄移速",
+  "en_template": "+{s:bonus_move_pct_heroes}% Astral Spirit Bonus Move Speed Per Hero",
+  "cn_template": "+{s:bonus_move_pct_heroes}% 灵体游魂触碰英雄移速",
   "values": {
-   "bonus_stomp_damage": 75
+   "bonus_move_pct_heroes": 3.5
   },
   "resolved": true
  },
  {
-  "id": 1836,
-  "key": "special_bonus_unique_elder_titan_momentum_attack_speed",
+  "id": 7350,
+  "key": "special_bonus_unique_elder_titan_4",
   "hero_id": 103,
   "hero_key": "npc_dota_hero_elder_titan",
   "tier": 2,
@@ -18587,12 +18587,12 @@
    28
   ],
   "index": 3,
-  "en": "20% of Bonus Movement Speed as Attack Speed",
-  "cn": "20%移速加成转为攻速",
-  "en_template": "{s:bonus_attack_speed_from_movespeed}% of Bonus Movement Speed as Attack Speed",
-  "cn_template": "{s:bonus_attack_speed_from_movespeed}%移速加成转为攻速",
+  "en": "+210 Echo Stomp Wake Damage",
+  "cn": "+210 回音重踏唤醒伤害",
+  "en_template": "+{s:bonus_wake_damage_limit} Echo Stomp Wake Damage",
+  "cn_template": "+{s:bonus_wake_damage_limit} 回音重踏唤醒伤害",
   "values": {
-   "bonus_attack_speed_from_movespeed": 20
+   "bonus_wake_damage_limit": 210
   },
   "resolved": true
  },
@@ -18666,8 +18666,8 @@
   "resolved": true
  },
  {
-  "id": 6827,
-  "key": "special_bonus_cleave_100",
+  "id": 1836,
+  "key": "special_bonus_unique_elder_titan_momentum_attack_speed",
   "hero_id": 103,
   "hero_key": "npc_dota_hero_elder_titan",
   "tier": 4,
@@ -18679,18 +18679,18 @@
    30
   ],
   "index": 7,
-  "en": "+100% Cleave",
-  "cn": "+100% 分裂",
-  "en_template": "+{s:value}% Cleave",
-  "cn_template": "+{s:value}% 分裂",
+  "en": "40% of Bonus Movement Speed as Attack Speed",
+  "cn": "40%移速加成转为攻速",
+  "en_template": "{s:bonus_attack_speed_from_movespeed}% of Bonus Movement Speed as Attack Speed",
+  "cn_template": "{s:bonus_attack_speed_from_movespeed}%移速加成转为攻速",
   "values": {
-   "value": 100
+   "bonus_attack_speed_from_movespeed": 40
   },
   "resolved": true
  },
  {
-  "id": 1113,
-  "key": "special_bonus_unique_legion_commander_9",
+  "id": 1939,
+  "key": "special_bonus_unique_legion_commander_overwhelming_odds_attack_speed",
   "hero_id": 104,
   "hero_key": "npc_dota_hero_legion_commander",
   "tier": 1,
@@ -18702,12 +18702,12 @@
    27
   ],
   "index": 0,
-  "en": "-2s Overwhelming Odds Cooldown",
-  "cn": "-2秒 压倒性优势冷却",
-  "en_template": "-{s:bonus_AbilityCooldown}s Overwhelming Odds Cooldown",
-  "cn_template": "-{s:bonus_AbilityCooldown}秒 压倒性优势冷却",
+  "en": "+30 Overwhelming Odds Attack Speed",
+  "cn": "+30 压倒性优势攻速",
+  "en_template": "+{s:bonus_bonus_attack_speed} Overwhelming Odds Attack Speed",
+  "cn_template": "+{s:bonus_bonus_attack_speed} 压倒性优势攻速",
   "values": {
-   "bonus_AbilityCooldown": 2
+   "bonus_bonus_attack_speed": 30
   },
   "resolved": true
  },
@@ -18726,9 +18726,9 @@
   ],
   "index": 1,
   "en": "+1 Outfight Them! Armor",
-  "cn": "+1 迎难而上！护甲",
+  "cn": "+1 迎难而战！护甲",
   "en_template": "+{s:bonus_armor} Outfight Them! Armor",
-  "cn_template": "+{s:bonus_armor} 迎难而上！护甲",
+  "cn_template": "+{s:bonus_armor} 迎难而战！护甲",
   "values": {
    "bonus_armor": 1
   },
@@ -18827,8 +18827,8 @@
   "resolved": true
  },
  {
-  "id": 880,
-  "key": "special_bonus_unique_legion_commander_7",
+  "id": 1932,
+  "key": "special_bonus_unique_legion_commander_moment_of_courage_crit",
   "hero_id": 104,
   "hero_key": "npc_dota_hero_legion_commander",
   "tier": 4,
@@ -18840,12 +18840,12 @@
    30
   ],
   "index": 6,
-  "en": "+100% Moment of Courage Lifesteal",
-  "cn": "+100% 勇气之霎吸血",
-  "en_template": "+{s:bonus_hp_leech_percent}% Moment of Courage Lifesteal",
-  "cn_template": "+{s:bonus_hp_leech_percent}% 勇气之霎吸血",
+  "en": "Moment of Courage Has a 180% Critical Strike",
+  "cn": "勇气之霎具有180%暴击",
+  "en_template": "Moment of Courage Has a {s:bonus_crit_mult}% Critical Strike",
+  "cn_template": "勇气之霎具有{s:bonus_crit_mult}%暴击",
   "values": {
-   "bonus_hp_leech_percent": 100
+   "bonus_crit_mult": 180
   },
   "resolved": true
  },
@@ -18863,41 +18863,41 @@
    30
   ],
   "index": 7,
-  "en": "Duel Advances Cooldown by 30s On Victory",
-  "cn": "决斗胜利时减少30秒冷却",
+  "en": "Duel Advances Cooldown by 25s On Victory",
+  "cn": "决斗胜利时减少25秒冷却",
   "en_template": "Duel Advances Cooldown by {s:bonus_duel_refresh_on_victory}s On Victory",
   "cn_template": "决斗胜利时减少{s:bonus_duel_refresh_on_victory}秒冷却",
   "values": {
-   "bonus_duel_refresh_on_victory": 30
+   "bonus_duel_refresh_on_victory": 25
   },
   "resolved": true
  },
  {
-  "id": 6138,
-  "key": "special_bonus_magic_resistance_15",
+  "id": 1940,
+  "key": "special_bonus_unique_techies_6",
   "hero_id": 105,
   "hero_key": "npc_dota_hero_techies",
   "tier": 1,
-  "tier_source": "inferred",
-  "od_tier": null,
-  "replaced": "special_bonus_magic_resistance_20",
+  "tier_source": "opendota",
+  "od_tier": 1,
+  "replaced": null,
   "unlock_levels": [
    10,
    27
   ],
   "index": 0,
-  "en": "+15% Magic Resistance",
-  "cn": "+15% 魔法抗性",
-  "en_template": "+{s:value}% Magic Resistance",
-  "cn_template": "+{s:value}% 魔法抗性",
+  "en": "+1 Proximity Mines Max Charges",
+  "cn": "+1 感应地雷最大能量点数",
+  "en_template": "+{s:bonus_AbilityCharges} Proximity Mines Max Charges",
+  "cn_template": "+{s:bonus_AbilityCharges} 感应地雷最大能量点数",
   "values": {
-   "value": 15
+   "bonus_AbilityCharges": 1
   },
   "resolved": true
  },
  {
-  "id": 6997,
-  "key": "special_bonus_unique_techies_3",
+  "id": 5905,
+  "key": "special_bonus_mp_150",
   "hero_id": 105,
   "hero_key": "npc_dota_hero_techies",
   "tier": 1,
@@ -18909,12 +18909,12 @@
    27
   ],
   "index": 1,
-  "en": "-2s Proximity Mines Cooldown",
-  "cn": "-2秒 感应地雷充能",
-  "en_template": "-{s:bonus_AbilityChargeRestoreTime}s Proximity Mines Cooldown",
-  "cn_template": "-{s:bonus_AbilityChargeRestoreTime}秒 感应地雷充能",
+  "en": "+150 Mana",
+  "cn": "+150 魔法",
+  "en_template": "+{s:value} Mana",
+  "cn_template": "+{s:value} 魔法",
   "values": {
-   "bonus_AbilityChargeRestoreTime": 2
+   "value": 150
   },
   "resolved": true
  },
@@ -19047,12 +19047,12 @@
    30
   ],
   "index": 7,
-  "en": "-0.8s Proximity Mines Activation Delay",
-  "cn": "-0.8秒 感应地雷启动延迟",
-  "en_template": "-{s:bonus_activation_delay}s Proximity Mines Activation Delay",
-  "cn_template": "-{s:bonus_activation_delay}秒 感应地雷启动延迟",
+  "en": "Sticky Bomb 1.5s Stun on Explosion",
+  "cn": "粘性炸弹爆炸时眩晕1.5秒",
+  "en_template": "Sticky Bomb {s:bonus_explosion_stun_duration}s Stun on Explosion",
+  "cn_template": "粘性炸弹爆炸时眩晕{s:bonus_explosion_stun_duration}秒",
   "values": {
-   "bonus_activation_delay": 0.8
+   "bonus_explosion_stun_duration": 1.5
   },
   "resolved": true
  },
@@ -19116,12 +19116,12 @@
    28
   ],
   "index": 2,
-  "en": "+100% Flame Guard Damage Per Second",
-  "cn": "+100% 烈火罩每秒伤害",
+  "en": "+70% Flame Guard Damage Per Second",
+  "cn": "+70% 烈火罩每秒伤害",
   "en_template": "+{s:bonus_damage_per_second}% Flame Guard Damage Per Second",
   "cn_template": "+{s:bonus_damage_per_second}% 烈火罩每秒伤害",
   "values": {
-   "bonus_damage_per_second": 100
+   "bonus_damage_per_second": 70
   },
   "resolved": true
  },
@@ -19162,12 +19162,12 @@
    29
   ],
   "index": 4,
-  "en": "+50 Sleight of Fist Hero Damage",
-  "cn": "+50 无影拳对英雄伤害",
+  "en": "+45 Sleight of Fist Hero Damage",
+  "cn": "+45 无影拳对英雄伤害",
   "en_template": "+{s:bonus_bonus_hero_damage} Sleight of Fist Hero Damage",
   "cn_template": "+{s:bonus_bonus_hero_damage} 无影拳对英雄伤害",
   "values": {
-   "bonus_bonus_hero_damage": 50
+   "bonus_bonus_hero_damage": 45
   },
   "resolved": true
  },
@@ -19300,12 +19300,12 @@
    28
   ],
   "index": 2,
-  "en": "+0.3s Rolling Boulder Stun Duration",
-  "cn": "+0.3秒 巨石翻滚眩晕",
+  "en": "+0.4s Rolling Boulder Stun Duration",
+  "cn": "+0.4秒 巨石翻滚眩晕",
   "en_template": "+{s:bonus_stun_duration}s Rolling Boulder Stun Duration",
   "cn_template": "+{s:bonus_stun_duration}秒 巨石翻滚眩晕",
   "values": {
-   "bonus_stun_duration": 0.3
+   "bonus_stun_duration": 0.4
   },
   "resolved": true
  },
@@ -19360,21 +19360,21 @@
   "key": "special_bonus_unique_earth_spirit_5",
   "hero_id": 107,
   "hero_key": "npc_dota_hero_earth_spirit",
-  "tier": 4,
+  "tier": 3,
   "tier_source": "opendota",
-  "od_tier": 4,
+  "od_tier": 3,
   "replaced": null,
   "unlock_levels": [
-   25,
-   30
+   20,
+   29
   ],
   "index": 5,
-  "en": "+200 Geomagnetic Grip Remnant Damage",
-  "cn": "+200 地磁之握残岩伤害",
+  "en": "+225 Geomagnetic Grip Remnant Damage",
+  "cn": "+225 地磁之握残岩伤害",
   "en_template": "+{s:bonus_rock_damage} Geomagnetic Grip Remnant Damage",
   "cn_template": "+{s:bonus_rock_damage} 地磁之握残岩伤害",
   "values": {
-   "bonus_rock_damage": 200
+   "bonus_rock_damage": 225
   },
   "resolved": true
  },
@@ -19404,13 +19404,13 @@
   "key": "special_bonus_unique_earth_spirit",
   "hero_id": 107,
   "hero_key": "npc_dota_hero_earth_spirit",
-  "tier": 3,
+  "tier": 4,
   "tier_source": "opendota",
-  "od_tier": 3,
+  "od_tier": 4,
   "replaced": null,
   "unlock_levels": [
-   20,
-   29
+   25,
+   30
   ],
   "index": 7,
   "en": "+250% Rolling Boulder Damage from Strength",
@@ -19436,10 +19436,10 @@
    27
   ],
   "index": 0,
-  "en": "+5% Invading Force Movement Bonus/Damage Reduction",
-  "cn": "+5% 侵略大军移速加成/承伤降低",
-  "en_template": "+{s:bonus_bonus_ms}% Invading Force Movement Bonus/Damage Reduction",
-  "cn_template": "+{s:bonus_bonus_ms}% 侵略大军移速加成/承伤降低",
+  "en": "+5% Invading Force Movement Bonus/Barrier",
+  "cn": "+5% 侵略大军移速加成/护盾",
+  "en_template": "+{s:bonus_bonus_ms}% Invading Force Movement Bonus/Barrier",
+  "cn_template": "+{s:bonus_bonus_ms}% 侵略大军移速加成/护盾",
   "values": {
    "bonus_bonus_ms": 5
   },
@@ -19943,10 +19943,10 @@
    30
   ],
   "index": 6,
-  "en": "+2 Supernova Hit Count",
-  "cn": "+2 超新星可被攻击次数",
-  "en_template": "+{s:bonus_max_hero_attacks} Supernova Hit Count",
-  "cn_template": "+{s:bonus_max_hero_attacks} 超新星可被攻击次数",
+  "en": "+2 Supernova Pip Health",
+  "cn": "+2 超新星生命格数",
+  "en_template": "+{s:bonus_max_hero_attacks} Supernova Pip Health",
+  "cn_template": "+{s:bonus_max_hero_attacks} 超新星生命格数",
   "values": {
    "bonus_max_hero_attacks": 2
   },
@@ -20186,9 +20186,9 @@
   "hero_id": 112,
   "hero_key": "npc_dota_hero_winter_wyvern",
   "tier": 1,
-  "tier_source": "inferred",
-  "od_tier": null,
-  "replaced": "special_bonus_attack_damage_35",
+  "tier_source": "opendota",
+  "od_tier": 1,
+  "replaced": null,
   "unlock_levels": [
    10,
    27
@@ -20286,12 +20286,12 @@
    29
   ],
   "index": 5,
-  "en": "+100 Splinter Blast Damage",
-  "cn": "+100 碎裂冲击伤害",
+  "en": "+90 Splinter Blast Damage",
+  "cn": "+90 碎裂冲击伤害",
   "en_template": "+{s:bonus_damage} Splinter Blast Damage",
   "cn_template": "+{s:bonus_damage} 碎裂冲击伤害",
   "values": {
-   "bonus_damage": 100
+   "bonus_damage": 90
   },
   "resolved": true
  },
@@ -20438,13 +20438,13 @@
   "key": "special_bonus_unique_arc_warden_7",
   "hero_id": 113,
   "hero_key": "npc_dota_hero_arc_warden",
-  "tier": 4,
+  "tier": 3,
   "tier_source": "opendota",
-  "od_tier": 4,
+  "od_tier": 3,
   "replaced": null,
   "unlock_levels": [
-   25,
-   30
+   20,
+   29
   ],
   "index": 4,
   "en": "+30s Spark Wraith Duration",
@@ -20457,8 +20457,8 @@
   "resolved": true
  },
  {
-  "id": 1112,
-  "key": "special_bonus_unique_arc_warden_9",
+  "id": 6074,
+  "key": "special_bonus_all_stats_7",
   "hero_id": 113,
   "hero_key": "npc_dota_hero_arc_warden",
   "tier": 3,
@@ -20470,18 +20470,18 @@
    29
   ],
   "index": 5,
-  "en": "-4s Magnetic Field Cooldown",
-  "cn": "-4秒 磁场冷却",
-  "en_template": "-{s:bonus_AbilityCooldown}s Magnetic Field Cooldown",
-  "cn_template": "-{s:bonus_AbilityCooldown}秒 磁场冷却",
+  "en": "+7 All Attributes",
+  "cn": "+7 全属性",
+  "en_template": "+{s:value} All Attributes",
+  "cn_template": "+{s:value} 全属性",
   "values": {
-   "bonus_AbilityCooldown": 4
+   "value": 7
   },
   "resolved": true
  },
  {
-  "id": 1111,
-  "key": "special_bonus_unique_arc_warden_8",
+  "id": 1112,
+  "key": "special_bonus_unique_arc_warden_9",
   "hero_id": 113,
   "hero_key": "npc_dota_hero_arc_warden",
   "tier": 4,
@@ -20493,12 +20493,12 @@
    30
   ],
   "index": 6,
-  "en": "+1 Runic Infusion All Attributes Bonus",
-  "cn": "+1 神符灌注全属性",
-  "en_template": "+{s:bonus_all_attribute_bonus_per_stack} Runic Infusion All Attributes Bonus",
-  "cn_template": "+{s:bonus_all_attribute_bonus_per_stack} 神符灌注全属性",
+  "en": "-4s Magnetic Field Cooldown",
+  "cn": "-4秒 磁场冷却",
+  "en_template": "-{s:bonus_AbilityCooldown}s Magnetic Field Cooldown",
+  "cn_template": "-{s:bonus_AbilityCooldown}秒 磁场冷却",
   "values": {
-   "bonus_all_attribute_bonus_per_stack": 1
+   "bonus_AbilityCooldown": 4
   },
   "resolved": true
  },
@@ -20507,13 +20507,13 @@
   "key": "special_bonus_unique_arc_warden",
   "hero_id": 113,
   "hero_key": "npc_dota_hero_arc_warden",
-  "tier": 3,
+  "tier": 4,
   "tier_source": "opendota",
-  "od_tier": 3,
+  "od_tier": 4,
   "replaced": null,
   "unlock_levels": [
-   20,
-   29
+   25,
+   30
   ],
   "index": 7,
   "en": "+240 Spark Wraith Damage",
@@ -20539,12 +20539,12 @@
    27
   ],
   "index": 0,
-  "en": "+300 Tree Dance Cast Range",
-  "cn": "+300 丛林之舞施法距离",
+  "en": "+200 Tree Dance Cast Range",
+  "cn": "+200 丛林之舞施法距离",
   "en_template": "+{s:bonus_ground_jump_distance} Tree Dance Cast Range",
   "cn_template": "+{s:bonus_ground_jump_distance} 丛林之舞施法距离",
   "values": {
-   "bonus_ground_jump_distance": 300
+   "bonus_ground_jump_distance": 200
   },
   "resolved": true
  },
@@ -20562,12 +20562,12 @@
    27
   ],
   "index": 1,
-  "en": "+0.2s Boundless Strike Stun Duration",
-  "cn": "+0.2秒 擎天一击眩晕",
+  "en": "+0.25s Boundless Strike Stun Duration",
+  "cn": "+0.25秒 擎天一击眩晕",
   "en_template": "+{s:bonus_stun_duration}s Boundless Strike Stun Duration",
   "cn_template": "+{s:bonus_stun_duration}秒 擎天一击眩晕",
   "values": {
-   "bonus_stun_duration": 0.2
+   "bonus_stun_duration": 0.25
   },
   "resolved": true
  },
@@ -21177,12 +21177,12 @@
    29
   ],
   "index": 4,
-  "en": "+80% Stroke of Fate Damage",
-  "cn": "+80% 绝笔伤害",
+  "en": "+70% Stroke of Fate Damage",
+  "cn": "+70% 绝笔伤害",
   "en_template": "+{s:bonus_damage}% Stroke of Fate Damage",
   "cn_template": "+{s:bonus_damage}% 绝笔伤害",
   "values": {
-   "bonus_damage": 80
+   "bonus_damage": 70
   },
   "resolved": true
  },
@@ -21200,12 +21200,12 @@
    29
   ],
   "index": 5,
-  "en": "+2 Attacks to Destroy Phantom",
-  "cn": "+2 戾影可攻击次数",
-  "en_template": "+{s:bonus_destroy_attacks} Attacks to Destroy Phantom",
-  "cn_template": "+{s:bonus_destroy_attacks} 戾影可攻击次数",
+  "en": "+1 Phantom Pip Health",
+  "cn": "+1 戾影生命格数",
+  "en_template": "+{s:bonus_destroy_attacks} Phantom Pip Health",
+  "cn_template": "+{s:bonus_destroy_attacks} 戾影生命格数",
   "values": {
-   "bonus_destroy_attacks": 2
+   "bonus_destroy_attacks": 1
   },
   "resolved": true
  },
@@ -21279,8 +21279,8 @@
   "resolved": true
  },
  {
-  "id": 6034,
-  "key": "special_bonus_hp_175",
+  "id": 5959,
+  "key": "special_bonus_hp_200",
   "hero_id": 123,
   "hero_key": "npc_dota_hero_hoodwink",
   "tier": 1,
@@ -21292,12 +21292,12 @@
    27
   ],
   "index": 1,
-  "en": "+175 Health",
-  "cn": "+175 生命",
+  "en": "+200 Health",
+  "cn": "+200 生命",
   "en_template": "+{s:value} Health",
   "cn_template": "+{s:value} 生命",
   "values": {
-   "value": 175
+   "value": 200
   },
   "resolved": true
  },
@@ -21325,8 +21325,8 @@
   "resolved": true
  },
  {
-  "id": 6029,
-  "key": "special_bonus_agility_10",
+  "id": 5929,
+  "key": "special_bonus_agility_15",
   "hero_id": 123,
   "hero_key": "npc_dota_hero_hoodwink",
   "tier": 2,
@@ -21338,12 +21338,12 @@
    28
   ],
   "index": 3,
-  "en": "+10 Agility",
-  "cn": "+10 敏捷",
+  "en": "+15 Agility",
+  "cn": "+15 敏捷",
   "en_template": "+{s:value} Agility",
   "cn_template": "+{s:value} 敏捷",
   "values": {
-   "value": 10
+   "value": 15
   },
   "resolved": true
  },
@@ -21405,12 +21405,12 @@
    30
   ],
   "index": 6,
-  "en": "+400 Sharpshooter Max Damage",
-  "cn": "+400 一箭穿心最大伤害",
+  "en": "+350 Sharpshooter Max Damage",
+  "cn": "+350 一箭穿心最大伤害",
   "en_template": "+{s:bonus_max_damage} Sharpshooter Max Damage",
   "cn_template": "+{s:bonus_max_damage} 一箭穿心最大伤害",
   "values": {
-   "bonus_max_damage": 400
+   "bonus_max_damage": 350
   },
   "resolved": true
  },
@@ -21679,9 +21679,9 @@
    28
   ],
   "index": 2,
-  "en": "+2 Lil' Shredder attacks",
+  "en": "+2 Lil' Shredder Attacks",
   "cn": "+2 霹雳铁手攻击次数",
-  "en_template": "+{s:bonus_buffed_attacks} Lil' Shredder attacks",
+  "en_template": "+{s:bonus_buffed_attacks} Lil' Shredder Attacks",
   "cn_template": "+{s:bonus_buffed_attacks} 霹雳铁手攻击次数",
   "values": {
    "bonus_buffed_attacks": 2
@@ -21694,9 +21694,9 @@
   "hero_id": 128,
   "hero_key": "npc_dota_hero_snapfire",
   "tier": 2,
-  "tier_source": "inferred",
-  "od_tier": null,
-  "replaced": "special_bonus_unique_snapfire_3",
+  "tier_source": "opendota",
+  "od_tier": 2,
+  "replaced": null,
   "unlock_levels": [
    15,
    28
@@ -21735,8 +21735,8 @@
   "resolved": true
  },
  {
-  "id": 1628,
-  "key": "special_bonus_unique_snapfire_firesnap_cookie_additional_charge",
+  "id": 1907,
+  "key": "special_bonus_unique_snapfire_scatterblast_knockback",
   "hero_id": 128,
   "hero_key": "npc_dota_hero_snapfire",
   "tier": 3,
@@ -21748,12 +21748,12 @@
    29
   ],
   "index": 5,
-  "en": "2 Firesnap Cookie Charges",
-  "cn": "2 龙炎饼干能量点数",
-  "en_template": "{s:bonus_AbilityCharges} Firesnap Cookie Charges",
-  "cn_template": "{s:bonus_AbilityCharges} 龙炎饼干能量点数",
+  "en": "+1s Scatterblast Base Slow and Knockback",
+  "cn": "+1秒 电光石火基础减速和击退",
+  "en_template": "+{s:bonus_debuff_duration}s Scatterblast Base Slow and Knockback",
+  "cn_template": "+{s:bonus_debuff_duration}秒 电光石火基础减速和击退",
   "values": {
-   "bonus_AbilityCharges": 2
+   "bonus_debuff_duration": 1
   },
   "resolved": true
  },
@@ -21804,8 +21804,8 @@
   "resolved": true
  },
  {
-  "id": 1020,
-  "key": "special_bonus_unique_mars_rebuke_radius",
+  "id": 884,
+  "key": "special_bonus_unique_mars_bulwark_damage_reduction",
   "hero_id": 129,
   "hero_key": "npc_dota_hero_mars",
   "tier": 1,
@@ -21817,12 +21817,13 @@
    27
   ],
   "index": 0,
-  "en": "+100 God's Rebuke Distance",
-  "cn": "+100 神之谴戒距离",
-  "en_template": "+{s:bonus_radius} God's Rebuke Distance",
-  "cn_template": "+{s:bonus_radius} 神之谴戒距离",
+  "en": "+10%/+5% Bulwark Front/Side Damage Reduction",
+  "cn": "+10/+5% 护身甲盾正面/侧面减伤",
+  "en_template": "+{s:bonus_physical_damage_reduction}%/+{s:bonus_physical_damage_reduction_side}% Bulwark Front/Side Damage Reduction",
+  "cn_template": "+{s:bonus_physical_damage_reduction}/+{s:bonus_physical_damage_reduction_side}% 护身甲盾正面/侧面减伤",
   "values": {
-   "bonus_radius": 100
+   "bonus_physical_damage_reduction": 10,
+   "bonus_physical_damage_reduction_side": 5
   },
   "resolved": true
  },
@@ -21863,12 +21864,12 @@
    28
   ],
   "index": 2,
-  "en": "-2.5s God's Rebuke Cooldown",
-  "cn": "-2.5秒 神之谴戒冷却",
+  "en": "-1.5s God's Rebuke Cooldown",
+  "cn": "-1.5秒 神之谴戒冷却",
   "en_template": "-{s:bonus_AbilityCooldown}s God's Rebuke Cooldown",
   "cn_template": "-{s:bonus_AbilityCooldown}秒 神之谴戒冷却",
   "values": {
-   "bonus_AbilityCooldown": 2.5
+   "bonus_AbilityCooldown": 1.5
   },
   "resolved": true
  },
@@ -22089,12 +22090,12 @@
    29
   ],
   "index": 4,
-  "en": "+1s Impalement Arts Bleed and Slow Duration",
-  "cn": "+1秒 尖刀戏流血和减速时间",
+  "en": "+2s Impalement Arts Bleed and Slow Duration",
+  "cn": "+2秒 尖刀戏流血和减速时间",
   "en_template": "+{s:bonus_bleed_duration}s Impalement Arts Bleed and Slow Duration",
   "cn_template": "+{s:bonus_bleed_duration}秒 尖刀戏流血和减速时间",
   "values": {
-   "bonus_bleed_duration": 1
+   "bonus_bleed_duration": 2
   },
   "resolved": true
  },
@@ -22180,12 +22181,12 @@
    27
   ],
   "index": 0,
-  "en": "+25% Luminosity Critical Strike Damage",
-  "cn": "+25% 熠熠生辉暴击伤害",
+  "en": "+20% Luminosity Critical Strike Damage",
+  "cn": "+20% 熠熠生辉暴击伤害",
   "en_template": "+{s:bonus_bonus_damage}% Luminosity Critical Strike Damage",
   "cn_template": "+{s:bonus_bonus_damage}% 熠熠生辉暴击伤害",
   "values": {
-   "bonus_bonus_damage": 25
+   "bonus_bonus_damage": 20
   },
   "resolved": true
  },
@@ -22536,9 +22537,9 @@
   "hero_id": 137,
   "hero_key": "npc_dota_hero_primal_beast",
   "tier": 1,
-  "tier_source": "inferred",
-  "od_tier": null,
-  "replaced": "special_bonus_attack_damage_30",
+  "tier_source": "opendota",
+  "od_tier": 1,
+  "replaced": null,
   "unlock_levels": [
    10,
    27
@@ -22759,8 +22760,8 @@
   "resolved": true
  },
  {
-  "id": 1438,
-  "key": "special_bonus_unique_muerta_calling_hp_regen",
+  "id": 5758,
+  "key": "special_bonus_unique_muerta_the_calling_num_revenants",
   "hero_id": 138,
   "hero_key": "npc_dota_hero_muerta",
   "tier": 2,
@@ -22772,12 +22773,12 @@
    28
   ],
   "index": 2,
-  "en": "+3% Max HP Regen while inside The Calling",
-  "cn": "唤魂内+3% 最大生命值恢复",
-  "en_template": "+{s:bonus_hp_regen_pct}% Max HP Regen while inside The Calling",
-  "cn_template": "唤魂内+{s:bonus_hp_regen_pct}% 最大生命值恢复",
+  "en": "The Calling summons 2 additional revenants",
+  "cn": "唤魂额外召唤2个亡魂",
+  "en_template": "The Calling summons {s:bonus_num_revenants} additional revenants",
+  "cn_template": "唤魂额外召唤{s:bonus_num_revenants}个亡魂",
   "values": {
-   "bonus_hp_regen_pct": 3
+   "bonus_num_revenants": 2
   },
   "resolved": true
  },
@@ -22828,8 +22829,8 @@
   "resolved": true
  },
  {
-  "id": 5758,
-  "key": "special_bonus_unique_muerta_the_calling_num_revenants",
+  "id": 1931,
+  "key": "special_bonus_unique_muerta_the_calling_slow",
   "hero_id": 138,
   "hero_key": "npc_dota_hero_muerta",
   "tier": 3,
@@ -22841,12 +22842,12 @@
    29
   ],
   "index": 5,
-  "en": "The Calling summons 2 additional revenants",
-  "cn": "唤魂额外召唤2个亡魂",
-  "en_template": "The Calling summons {s:bonus_num_revenants} additional revenants",
-  "cn_template": "唤魂额外召唤{s:bonus_num_revenants}个亡魂",
+  "en": "+20% The Calling Movement Slow",
+  "cn": "+20% 唤魂减速",
+  "en_template": "+{s:bonus_aura_movespeed_slow}% The Calling Movement Slow",
+  "cn_template": "+{s:bonus_aura_movespeed_slow}% 唤魂减速",
   "values": {
-   "bonus_num_revenants": 2
+   "bonus_aura_movespeed_slow": 20
   },
   "resolved": true
  },
@@ -22864,12 +22865,12 @@
    30
   ],
   "index": 6,
-  "en": "+20% Gunslinger chance",
-  "cn": "+20% 神枪在手几率",
-  "en_template": "+{s:bonus_double_shot_chance}% Gunslinger chance",
+  "en": "+15% Gunslinger Chance",
+  "cn": "+15% 神枪在手几率",
+  "en_template": "+{s:bonus_double_shot_chance}% Gunslinger Chance",
   "cn_template": "+{s:bonus_double_shot_chance}% 神枪在手几率",
   "values": {
-   "bonus_double_shot_chance": 20
+   "bonus_double_shot_chance": 15
   },
   "resolved": true
  },
@@ -22902,9 +22903,9 @@
   "hero_id": 145,
   "hero_key": "npc_dota_hero_kez",
   "tier": 1,
-  "tier_source": "inferred",
-  "od_tier": null,
-  "replaced": "special_bonus_magic_resistance_12",
+  "tier_source": "opendota",
+  "od_tier": 1,
+  "replaced": null,
   "unlock_levels": [
    10,
    27
@@ -23178,13 +23179,13 @@
   "key": "special_bonus_unique_largo_8",
   "hero_id": 155,
   "hero_key": "npc_dota_hero_largo",
-  "tier": 4,
+  "tier": 3,
   "tier_source": "opendota",
-  "od_tier": 4,
+  "od_tier": 3,
   "replaced": null,
   "unlock_levels": [
-   25,
-   30
+   20,
+   29
   ],
   "index": 4,
   "en": "2 Catchy Lick Charges",
@@ -23245,13 +23246,13 @@
   "key": "special_bonus_unique_largo_5",
   "hero_id": 155,
   "hero_key": "npc_dota_hero_largo",
-  "tier": 3,
+  "tier": 4,
   "tier_source": "opendota",
-  "od_tier": 3,
+  "od_tier": 4,
   "replaced": null,
   "unlock_levels": [
-   20,
-   29
+   25,
+   30
   ],
   "index": 7,
   "en": "2x Frogstomp Stomps/Interval",
@@ -23261,6 +23262,158 @@
   "values": {
    "bonus_total_ticks": 2
   },
+  "resolved": true
+ },
+ {
+  "id": 5917,
+  "key": "special_bonus_movement_speed_15",
+  "hero_id": 80,
+  "hero_key": "npc_dota_hero_lone_druid",
+  "tier": 1,
+  "tier_source": "manual",
+  "od_tier": null,
+  "replaced": null,
+  "unlock_levels": [
+   10,
+   27
+  ],
+  "index": 10,
+  "tree": "bear",
+  "en": "+15 Movement Speed",
+  "cn": "+15 移动速度",
+  "resolved": true
+ },
+ {
+  "id": 5937,
+  "key": "special_bonus_magic_resistance_10",
+  "hero_id": 80,
+  "hero_key": "npc_dota_hero_lone_druid",
+  "tier": 1,
+  "tier_source": "manual",
+  "od_tier": null,
+  "replaced": null,
+  "unlock_levels": [
+   10,
+   27
+  ],
+  "index": 11,
+  "tree": "bear",
+  "en": "+10% Magic Resistance",
+  "cn": "+10% 魔法抗性",
+  "resolved": true
+ },
+ {
+  "id": 1690,
+  "key": "special_bonus_unique_lone_druid_spirit_bear_return_cd",
+  "hero_id": 80,
+  "hero_key": "npc_dota_hero_lone_druid",
+  "tier": 2,
+  "tier_source": "manual",
+  "od_tier": null,
+  "replaced": null,
+  "unlock_levels": [
+   15,
+   28
+  ],
+  "index": 12,
+  "tree": "bear",
+  "en": "Return has No Cooldown and -0.5s Channel Time",
+  "cn": "回归无冷却时间，持续施法时间 -0.5 秒",
+  "resolved": true
+ },
+ {
+  "id": 5931,
+  "key": "special_bonus_armor_4",
+  "hero_id": 80,
+  "hero_key": "npc_dota_hero_lone_druid",
+  "tier": 2,
+  "tier_source": "manual",
+  "od_tier": null,
+  "replaced": null,
+  "unlock_levels": [
+   15,
+   28
+  ],
+  "index": 13,
+  "tree": "bear",
+  "en": "+4 Armor",
+  "cn": "+4 护甲",
+  "resolved": true
+ },
+ {
+  "id": 5939,
+  "key": "special_bonus_attack_damage_30",
+  "hero_id": 80,
+  "hero_key": "npc_dota_hero_lone_druid",
+  "tier": 3,
+  "tier_source": "manual",
+  "od_tier": null,
+  "replaced": null,
+  "unlock_levels": [
+   20,
+   29
+  ],
+  "index": 14,
+  "tree": "bear",
+  "en": "+30 Attack Damage",
+  "cn": "+30 攻击力",
+  "resolved": true
+ },
+ {
+  "id": 1687,
+  "key": "special_bonus_unique_lone_druid_spirit_bear_damage_against_entangled",
+  "hero_id": 80,
+  "hero_key": "npc_dota_hero_lone_druid",
+  "tier": 3,
+  "tier_source": "manual",
+  "od_tier": null,
+  "replaced": null,
+  "unlock_levels": [
+   20,
+   29
+  ],
+  "index": 15,
+  "tree": "bear",
+  "en": "+15% Damage to Entangled Units",
+  "cn": "对被缠绕单位伤害 +15%",
+  "resolved": true
+ },
+ {
+  "id": 1688,
+  "key": "special_bonus_unique_lone_druid_spirit_bear_demolish",
+  "hero_id": 80,
+  "hero_key": "npc_dota_hero_lone_druid",
+  "tier": 4,
+  "tier_source": "manual",
+  "od_tier": null,
+  "replaced": null,
+  "unlock_levels": [
+   25,
+   30
+  ],
+  "index": 16,
+  "tree": "bear",
+  "en": "+20% Demolish Bonus Building Damage",
+  "cn": "熊灵粉碎对建筑伤害 +20%",
+  "resolved": true
+ },
+ {
+  "id": 1689,
+  "key": "special_bonus_unique_lone_druid_spirit_bear_return_channel",
+  "hero_id": 80,
+  "hero_key": "npc_dota_hero_lone_druid",
+  "tier": 4,
+  "tier_source": "manual",
+  "od_tier": null,
+  "replaced": null,
+  "unlock_levels": [
+   25,
+   30
+  ],
+  "index": 17,
+  "tree": "bear",
+  "en": "-Return Channel Time",
+  "cn": "回归持续施法时间减少",
   "resolved": true
  },
  {
@@ -23281,157 +23434,5 @@
   ],
   "resolved": true,
   "note": "英文维基写 6 级起可点，中文维基写任意等级无限制；两版不一致，以客户端为准"
- },
- {
-  "id": 1688,
-  "key": "special_bonus_unique_lone_druid_spirit_bear_demolish",
-  "hero_id": 80,
-  "hero_key": "npc_dota_hero_lone_druid",
-  "tier": 4,
-  "tier_source": "manual",
-  "od_tier": null,
-  "replaced": null,
-  "unlock_levels": [
-   25,
-   30
-  ],
-  "index": 11,
-  "en": "+20% Demolish Bonus Building Damage",
-  "cn": "熊灵粉碎对建筑伤害 +20%",
-  "resolved": true,
-  "tree": "bear"
- },
- {
-  "id": 1690,
-  "key": "special_bonus_unique_lone_druid_spirit_bear_return_cd",
-  "hero_id": 80,
-  "hero_key": "npc_dota_hero_lone_druid",
-  "tier": 2,
-  "tier_source": "manual",
-  "od_tier": null,
-  "replaced": null,
-  "unlock_levels": [
-   15,
-   28
-  ],
-  "index": 13,
-  "en": "Return has No Cooldown and -0.5s Channel Time",
-  "cn": "回归无冷却时间，持续施法时间 -0.5 秒",
-  "resolved": true,
-  "tree": "bear"
- },
- {
-  "id": 1687,
-  "hero_id": 80,
-  "hero_key": "npc_dota_hero_lone_druid",
-  "tier_source": "manual",
-  "od_tier": null,
-  "replaced": null,
-  "resolved": true,
-  "key": "special_bonus_unique_lone_druid_spirit_bear_damage_against_entangled",
-  "tier": 3,
-  "unlock_levels": [
-   20,
-   29
-  ],
-  "cn": "对被缠绕单位伤害 +15%",
-  "en": "+15% Damage to Entangled Units",
-  "index": 10,
-  "tree": "bear"
- },
- {
-  "id": 1689,
-  "hero_id": 80,
-  "hero_key": "npc_dota_hero_lone_druid",
-  "tier_source": "manual",
-  "od_tier": null,
-  "replaced": null,
-  "resolved": true,
-  "key": "special_bonus_unique_lone_druid_spirit_bear_return_channel",
-  "tier": 4,
-  "unlock_levels": [
-   25,
-   30
-  ],
-  "cn": "回归持续施法时间减少",
-  "en": "-Return Channel Time",
-  "index": 12,
-  "tree": "bear"
- },
- {
-  "id": 5917,
-  "hero_id": 80,
-  "hero_key": "npc_dota_hero_lone_druid",
-  "tier_source": "manual",
-  "od_tier": null,
-  "replaced": null,
-  "resolved": true,
-  "index": 1021,
-  "key": "special_bonus_movement_speed_15",
-  "tier": 1,
-  "unlock_levels": [
-   10,
-   27
-  ],
-  "cn": "+15 移动速度",
-  "en": "+15 Movement Speed",
-  "tree": "bear"
- },
- {
-  "id": 5937,
-  "hero_id": 80,
-  "hero_key": "npc_dota_hero_lone_druid",
-  "tier_source": "manual",
-  "od_tier": null,
-  "replaced": null,
-  "resolved": true,
-  "index": 1022,
-  "key": "special_bonus_magic_resistance_10",
-  "tier": 1,
-  "unlock_levels": [
-   10,
-   27
-  ],
-  "cn": "+10% 魔法抗性",
-  "en": "+10% Magic Resistance",
-  "tree": "bear"
- },
- {
-  "id": 5931,
-  "hero_id": 80,
-  "hero_key": "npc_dota_hero_lone_druid",
-  "tier_source": "manual",
-  "od_tier": null,
-  "replaced": null,
-  "resolved": true,
-  "index": 1023,
-  "key": "special_bonus_armor_4",
-  "tier": 2,
-  "unlock_levels": [
-   15,
-   28
-  ],
-  "cn": "+4 护甲",
-  "en": "+4 Armor",
-  "tree": "bear"
- },
- {
-  "id": 5939,
-  "hero_id": 80,
-  "hero_key": "npc_dota_hero_lone_druid",
-  "tier_source": "manual",
-  "od_tier": null,
-  "replaced": null,
-  "resolved": true,
-  "index": 1024,
-  "key": "special_bonus_attack_damage_30",
-  "tier": 3,
-  "unlock_levels": [
-   20,
-   29
-  ],
-  "cn": "+30 攻击力",
-  "en": "+30 Attack Damage",
-  "tree": "bear"
  }
 ]

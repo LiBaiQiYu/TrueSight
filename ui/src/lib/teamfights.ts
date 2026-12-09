@@ -73,7 +73,9 @@ const GLOBAL_DAMAGE_ABILITIES = new Set([
   'furion_wrath_of_nature',
   'spectre_haunt',
   'ancient_apparition_ice_blast',
-  'dawnbreaker_solar_guardian'
+  'dawnbreaker_solar_guardian',
+  // 7.42 新先天技能：全地图施法距离，幻象一同冲锋并沿路造成伤害
+  'chaos_knight_armageddon'
 ])
 
 /** 可以从远处治疗/给团队增益的全球技能。 */

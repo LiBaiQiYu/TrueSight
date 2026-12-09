@@ -87,7 +87,6 @@
 | `juggernaut_blade_fury` | Blade Fury | 剑刃风暴 | 基础 |
 | `juggernaut_healing_ward` | Healing Ward | 治疗守卫 | 基础 |
 | `juggernaut_blade_dance` | Blade Dance | 剑舞 | 基础 |
-| `juggernaut_swift_slash` | Swiftslash | 迅风斩 | 基础 |
 | `juggernaut_bladeform` | Bladeform | 剑心犹在 | 先天 |
 | `juggernaut_omni_slash` | Omnislash | 无敌斩 | 终极 |
 
@@ -168,7 +167,7 @@
 |---|---|---|---|
 | `sandking_burrowstrike` | Burrowstrike | 掘地穿刺 | 基础 |
 | `sandking_sand_storm` | Sand Storm | 沙尘暴 | 基础 |
-| `sandking_scorpion_strike` | Stinger | 尾刺 | 基础 |
+| `sandking_scorpion_strike` | Stinger | 尾螫 | 基础 |
 | `sandking_caustic_finale` | Caustic Finale | 腐尸毒 | 先天 |
 | `sandking_epicenter` | Epicenter | 地震 | 终极 |
 
@@ -394,7 +393,7 @@
 | `beastmaster_summon_razorback` | Summon Razorback | 召唤刀背兽 | 基础 |
 | `beastmaster_summon_raptor` | Summon Raptors | 召唤猛禽 | 基础 |
 | `beastmaster_inner_beast` | Inner Beast | 野性之心 | 先天 |
-| `beastmaster_drums_of_slom` | Drums of Slom | 斯洛姆战鼓 | 基础 |
+| `beastmaster_summon_thunderhide` | Summon Ancient Thunderhide | 召唤远古雷肤兽 | 基础 |
 | `beastmaster_primal_roar` | Primal Roar | 原始咆哮 | 终极 |
 
 ## 痛苦女王 Queen of Pain（id 39）
@@ -519,6 +518,7 @@
 | `dazzle_poison_touch` | Poison Touch | 剧毒之触 | 基础 |
 | `dazzle_shallow_grave` | Shallow Grave | 薄葬 | 基础 |
 | `dazzle_shadow_wave` | Shadow Wave | 暗影波 | 基础 |
+| `dazzle_through_the_realm` | Through the Realm | 穿越绝境 | 基础 |
 | `dazzle_innate_weave` | Weave | 编织 | 先天 |
 | `dazzle_nothl_projection` | Nothl Projection | 虚无投影 | 终极 |
 
@@ -551,7 +551,7 @@
 |---|---|---|---|
 | `furion_sprout` | Sprout | 发芽 | 基础 |
 | `furion_teleportation` | Teleportation | 传送 | 基础 |
-| `furion_force_of_nature` | Nature's Call | 自然的呼唤 | 基础 |
+| `furion_force_of_nature` | Nature's Call | 自然感召 | 基础 |
 | `furion_curse_of_the_forest` | Curse of the Oldgrowth | 青森诅咒 | 基础 |
 | `furion_spirit_of_the_forest` | Spirit of the Forest | 丛林之魂 | 先天 |
 | `furion_wrath_of_nature` | Wrath of Nature | 自然之怒 | 终极 |
@@ -660,6 +660,7 @@
 | `weaver_the_swarm` | The Swarm | 虫群 | 基础 |
 | `weaver_shukuchi` | Shukuchi | 缩地 | 基础 |
 | `weaver_geminate_attack` | Geminate Attack | 连击 | 基础 |
+| `weaver_time_lapse_ally` | Time Lapse (Ally) | 时光倒流（友军） | 基础 |
 | `weaver_time_lapse` | Time Lapse | 时光倒流 | 终极 |
 | `weaver_threads_of_fate` | Threads of Fate | 命运之线 | 先天 |
 
@@ -814,7 +815,7 @@
 | `lycan_howl` | Howl | 嗥叫 | 基础 |
 | `lycan_feral_impulse` | Feral Impulse | 野性驱使 | 基础 |
 | `lycan_wolf_bite` | Wolf Bite | 饿狼撕咬 | 基础 |
-| `lycan_apex_predator` | Apex Predator | 顶级掠食者 | 先天 |
+| `lycan_pack_hunter` | Pack Hunter | 狼群猎手 | 先天 |
 | `lycan_shapeshift` | Shapeshift | 变身 | 终极 |
 
 ## 酒仙 Brewmaster（id 78）
@@ -855,8 +856,9 @@
 | `chaos_knight_chaos_bolt` | Chaos Bolt | 混乱之箭 | 基础 |
 | `chaos_knight_reality_rift` | Reality Rift | 实相裂隙 | 基础 |
 | `chaos_knight_chaos_strike` | Chaos Strike | 混沌一击 | 基础 |
-| `chaos_knight_fundamental_forging` | Fundamental Forging | 基本法则锻造 | 先天 |
+| `chaos_knight_armageddon` | Ahead, Armageddon | 天劫前进 | 先天 |
 | `chaos_knight_phantasm` | Phantasm | 混沌之军 | 终极 |
+| `chaos_knight_armageddons_flank_end` | Heel, Armageddon | 天劫止步 | 先天 |
 
 ## 米波 Meepo（id 82）
 
@@ -866,10 +868,9 @@
 | `meepo_poof` | Poof | 忽悠 | 基础 |
 | `meepo_ransack` | Ransack | 洗劫 | 基础 |
 | `meepo_petrify` | Dig | 掘地 | 基础 |
-| `meepo_megameepo` | MegaMeepo | 超大米波 | 基础 |
-| `meepo_divided_we_stand` | Divided We Stand | 分则能成 | 终极 |
 | `meepo_geomancy` | Geomancy | 地卜术 | 先天 |
-| `meepo_megameepo_fling` | MegaMeepo Fling | 超大米波摔扔 | 基础 |
+| `meepo_divided_we_stand` | Divided We Stand | 分则能成 | 终极 |
+| `meepo_fling_release` | Fling | 摔扔 | 基础 |
 
 ## 树精卫士 Treant Protector（id 83）
 
@@ -901,6 +902,7 @@
 | `undying_decay` | Decay | 腐朽 | 基础 |
 | `undying_soul_rip` | Soul Rip | 噬魂 | 基础 |
 | `undying_tombstone` | Tombstone | 墓碑 | 基础 |
+| `undying_bite` | Zombie Bite | 僵尸撕咬 | 基础 |
 | `undying_ceaseless_dirge` | Ceaseless Dirge | 挽歌犹唱 | 先天 |
 | `undying_flesh_golem` | Flesh Golem | 血肉傀儡 | 终极 |
 
@@ -933,7 +935,7 @@
 | `nyx_assassin_jolt` | Mind Flare | 神智爆裂 | 基础 |
 | `nyx_assassin_spiked_carapace` | Spiked Carapace | 尖刺外壳 | 基础 |
 | `nyx_assassin_burrow` | Burrow | 钻地 | 基础 |
-| `nyx_assassin_neuro_sting` | Mana Burn | 法力燃烧 | 先天 |
+| `nyx_assassin_scarab_metabolism` | Scarab Metabolism | 圣甲虫代谢 | 先天 |
 | `nyx_assassin_vendetta` | Vendetta | 复仇 | 终极 |
 
 ## 娜迦海妖 Naga Siren（id 89）
@@ -1377,4 +1379,4 @@
 | `largo_song_double_time` | Hotfeet Hustle | 疾步生风 | 基础 |
 | `largo_song_good_vibrations` | Island Elixir | 大屿灵药 | 基础 |
 
-共 734 个技能。
+共 736 个技能。

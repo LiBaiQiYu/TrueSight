@@ -26,7 +26,7 @@ STRATZ 在本项目里只用 `heroId`（数值），与这里的 ID 是同一套
 | 5 | `npc_dota_hero_crystal_maiden` | Crystal Maiden | 水晶室女 | 智力 | 简单 | 6 |
 | 6 | `npc_dota_hero_drow_ranger` | Drow Ranger | 卓尔游侠 | 敏捷 | 简单 | 6 |
 | 7 | `npc_dota_hero_earthshaker` | Earthshaker | 撼地者 | 力量 | 中等 | 5 |
-| 8 | `npc_dota_hero_juggernaut` | Juggernaut | 主宰 | 敏捷 | 简单 | 6 |
+| 8 | `npc_dota_hero_juggernaut` | Juggernaut | 主宰 | 敏捷 | 简单 | 5 |
 | 9 | `npc_dota_hero_mirana` | Mirana | 米拉娜 | 敏捷 | 中等 | 5 |
 | 10 | `npc_dota_hero_morphling` | Morphling | 变体精灵 | 敏捷 | 困难 | 6 |
 | 11 | `npc_dota_hero_nevermore` | Shadow Fiend | 影魔 | 敏捷 | 中等 | 5 |
@@ -67,7 +67,7 @@ STRATZ 在本项目里只用 `heroId`（数值），与这里的 ID 是同一套
 | 47 | `npc_dota_hero_viper` | Viper | 冥界亚龙 | 敏捷 | 简单 | 6 |
 | 48 | `npc_dota_hero_luna` | Luna | 露娜 | 敏捷 | 简单 | 5 |
 | 49 | `npc_dota_hero_dragon_knight` | Dragon Knight | 龙骑士 | 力量 | 简单 | 6 |
-| 50 | `npc_dota_hero_dazzle` | Dazzle | 戴泽 | 全才 | 简单 | 5 |
+| 50 | `npc_dota_hero_dazzle` | Dazzle | 戴泽 | 全才 | 简单 | 6 |
 | 51 | `npc_dota_hero_rattletrap` | Clockwerk | 发条技师 | 力量 | 中等 | 7 |
 | 52 | `npc_dota_hero_leshrac` | Leshrac | 拉席克 | 智力 | 简单 | 6 |
 | 53 | `npc_dota_hero_furion` | Nature's Prophet | 自然先知 | 全才 | 中等 | 6 |
@@ -80,7 +80,7 @@ STRATZ 在本项目里只用 `heroId`（数值），与这里的 ID 是同一套
 | 60 | `npc_dota_hero_night_stalker` | Night Stalker | 暗夜魔王 | 力量 | 简单 | 5 |
 | 61 | `npc_dota_hero_broodmother` | Broodmother | 育母蜘蛛 | 敏捷 | 中等 | 6 |
 | 62 | `npc_dota_hero_bounty_hunter` | Bounty Hunter | 赏金猎人 | 敏捷 | 简单 | 6 |
-| 63 | `npc_dota_hero_weaver` | Weaver | 编织者 | 敏捷 | 中等 | 5 |
+| 63 | `npc_dota_hero_weaver` | Weaver | 编织者 | 敏捷 | 中等 | 6 |
 | 64 | `npc_dota_hero_jakiro` | Jakiro | 杰奇洛 | 智力 | 简单 | 6 |
 | 65 | `npc_dota_hero_batrider` | Batrider | 蝙蝠骑士 | 全才 | 中等 | 5 |
 | 66 | `npc_dota_hero_chen` | Chen | 陈 | 智力 | 困难 | 5 |
@@ -98,11 +98,11 @@ STRATZ 在本项目里只用 `heroId`（数值），与这里的 ID 是同一套
 | 78 | `npc_dota_hero_brewmaster` | Brewmaster | 酒仙 | 全才 | 困难 | 5 |
 | 79 | `npc_dota_hero_shadow_demon` | Shadow Demon | 暗影恶魔 | 智力 | 中等 | 6 |
 | 80 | `npc_dota_hero_lone_druid` | Lone Druid | 独行德鲁伊 | 敏捷 | 困难 | 5 |
-| 81 | `npc_dota_hero_chaos_knight` | Chaos Knight | 混沌骑士 | 力量 | 简单 | 5 |
-| 82 | `npc_dota_hero_meepo` | Meepo | 米波 | 敏捷 | 困难 | 8 |
+| 81 | `npc_dota_hero_chaos_knight` | Chaos Knight | 混沌骑士 | 力量 | 简单 | 6 |
+| 82 | `npc_dota_hero_meepo` | Meepo | 米波 | 全才 | 困难 | 7 |
 | 83 | `npc_dota_hero_treant` | Treant Protector | 树精卫士 | 力量 | 中等 | 6 |
 | 84 | `npc_dota_hero_ogre_magi` | Ogre Magi | 食人魔魔法师 | 力量 | 简单 | 7 |
-| 85 | `npc_dota_hero_undying` | Undying | 不朽尸王 | 力量 | 简单 | 5 |
+| 85 | `npc_dota_hero_undying` | Undying | 不朽尸王 | 力量 | 简单 | 6 |
 | 86 | `npc_dota_hero_rubick` | Rubick | 拉比克 | 智力 | 困难 | 5 |
 | 87 | `npc_dota_hero_disruptor` | Disruptor | 干扰者 | 智力 | 中等 | 6 |
 | 88 | `npc_dota_hero_nyx_assassin` | Nyx Assassin | 司夜刺客 | 全才 | 中等 | 6 |

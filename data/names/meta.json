@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-03T18:21:28+08:00",
+ "generated_at": "2026-12-09T18:12:14+08:00",
  "sources": {
   "dota2_datafeed_zh": "https://www.dota2.com/datafeed/herolist|herodata|itemlist?language=schinese",
   "dota2_datafeed_en": "https://www.dota2.com/datafeed/herodata|itemlist?language=english",
@@ -9,24 +9,24 @@
  },
  "counts": {
   "heroes": 127,
-  "abilities": 734,
+  "abilities": 736,
   "talents": 1016,
-  "items": 545,
-  "items_in_opendota": 501,
-  "items_in_dota2": 544
+  "items": 567,
+  "items_in_opendota": 522,
+  "items_in_dota2": 566
  },
  "coverage": {
   "hero_cn": 127,
   "hero_en": 127,
-  "ability_cn": 734,
-  "ability_en": 734,
+  "ability_cn": 736,
+  "ability_en": 736,
   "talent_cn": 1016,
   "talent_en": 1016,
   "talent_value_resolved": 1011,
-  "item_cn_official": 507,
+  "item_cn_official": 529,
   "item_cn_derived": 30,
   "item_cn_missing": 8,
-  "item_en": 538
+  "item_en": 560
  },
  "conflicts": {
   "hero_en_vs_opendota": 2,

@@ -1,11 +1,16 @@
 {
-  "generated_at": "2026-11-10T11:52:26+0800",
+  "generated_at": "2026-12-09T18:13:40+0800",
   "source": "https://cdn.cloudflare.steamstatic.com",
-  "files": 1407,
-  "downloaded": 0,
-  "skipped": 1407,
-  "hero_icon_placeholders": 0,
+  "files": 1426,
+  "downloaded": 21,
+  "skipped": 1399,
+  "hero_icon_placeholders": 2,
   "pruned": 0,
-  "total_bytes": 45806306,
-  "failures": {}
+  "total_bytes": 46041293,
+  "failures": {
+    "items/item_berserkers_hood.png": "fail: HTTP Error 404: Not Found",
+    "items/item_stone_of_recall.png": "fail: HTTP Error 404: Not Found",
+    "items/item_nothl_sigil.png": "fail: HTTP Error 404: Not Found",
+    "items/item_claszian_timepiece.png": "fail: HTTP Error 404: Not Found"
+  }
 }

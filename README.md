@@ -306,7 +306,7 @@ You can set the provider ID, display name, API URL, protocol, API key, model ID,
 ### Local images
 
 - Location: `ui/public/assets/` (hero portraits, hero icons, ability icons, item icons).
-- Current snapshot: 2026-11-10, **1407 PNG files, ~43.7 MB**.
+- Current snapshot: 2026-12-09 (patch 7.42), **1430 PNG files, ~44.1 MB**.
 - `ui/public/assets/manifest.json` records the generation time, file count, and failures; the About page displays it.
 - All recipes share `recipe.png`.
 - A few innate abilities have no official CDN icon; the corresponding hero icon is used as a placeholder.

@@ -94,10 +94,11 @@ javac --release 21 -encoding UTF-8 -cp "classes;lib/*" -d classes java\MatchJson
 
 ## 当前版本要点
 
+- 游戏数据对齐 **7.42 / 7.42a**（2026-11-19 / 11-25）：127 英雄、736 技能、567 装备 key、1025 天赋；
 - 本地 Clarity 更新至 `53e60b1`（`clarity-5.0.1.jar`，跟随 master；`lib/clarity.commit` 记录 commit）；
 - 回放解析 schema 10：战斗事件（伤害类型/助攻/技能/物品）、1 秒 HP/MP/金钱/经验采样、5 秒时间轴、守卫插眼、德鲁伊小熊背包；
 - 时间轴：出装路线、真假眼拆分、FIFO 消耗、卷轴合成、此刻背包、双天赋树；
-- 名称/图标：中文名称库 + `ui/public/assets` 本地图片（1407 个 / 43.7 MB，缺失时回退官方 CDN）；
+- 名称/图标：中文名称库 + `ui/public/assets` 本地图片（1430 个 / 44.1 MB，缺失时回退官方 CDN）；
 - 战斗节点：以分析对象击杀/助攻/阵亡为锚点，展示技能、普攻、伤害类型、资源变化与承伤来源；
 - 官网：Apple 风格深浅双主题，截图随站点主题切换；README 英文默认 + 中文切换；
 - 品牌：TrueSight 水晶 logo/favicon，主题支持 TrueSight/标准、深/浅色。
